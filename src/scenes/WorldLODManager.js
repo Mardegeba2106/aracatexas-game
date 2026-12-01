@@ -42,6 +42,10 @@ const layerVisible = (layer, level) => {
   if (layer === "labels") return level === 0;
   if (layer === "roofDetails") return level === 0;
   if (layer === "properties") return level <= 2;
+  // Casas procedurais: mesmos 4 nÃ­veis; corpo e silhueta distante nunca aparecem juntos.
+  if (layer === "houseDetail") return level === 0;
+  if (layer === "houseBody") return level <= 2;
+  if (layer === "houseFar") return level === 3;
   if (layer === "foliage") return level <= 1;
   return true;
 };

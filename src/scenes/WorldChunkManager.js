@@ -4,6 +4,7 @@ import { WALL_CFG, buildRoadSegments, planLotWall, mixColor } from "./lotWalls.j
 import ChunkStreamingManager from "./ChunkStreamingManager.js";
 import WorldLODManager from "./WorldLODManager.js";
 import { ids as modIds, applyWallMods } from "./worldMods.js";
+import HouseRenderer from "./houses/HouseRenderer.js";
 
 const PPM = 16;
 const CHUNK_SIZE = 512;
@@ -292,6 +293,9 @@ export default class WorldChunkManager {
     this.buildBudgetMs = 6;
     this.maxBuildStepsPerFrame = 3;
     this.lodManager = new WorldLODManager();
+    // Casas procedurais (protÃ³tipo): ligadas por ?houses=1; desligado = nenhum custo nem mudanÃ§a.
+    this.houses = typeof window !== "undefined" &&
+      new URLSearchParams(window.location.search).get("houses") === "1" ? new HouseRenderer(this) : null;
     this.visibleKeys = new Set();
     this.prefetchKeys = new Set();
     this.streamTick = 0;
@@ -1737,6 +1741,7 @@ export default class WorldChunkManager {
   }
 
   drawBuildings(chunk, record, rect) {
+    this.houses?.drawChunk(chunk, record);
     chunk.buildingsRendered = false;
     if (!this.showBuildings || !record.buildings.length) return;
     chunk.buildingsRendered = true;
