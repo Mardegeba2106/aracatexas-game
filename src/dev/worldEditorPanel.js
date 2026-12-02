@@ -110,12 +110,23 @@ export class WorldEditorPanel {
 
     this.section("Seleção");
     const sel = s.selection;
-    if (!sel) {
+    if (s.selectedCount) {
+      const summary = document.createElement("div");
+      summary.className = "muted";
+      summary.textContent = s.selectedCount + " elementos selecionados por área.";
+      this.root.appendChild(summary);
+      const batch = document.createElement("div");
+      batch.style.marginTop = "6px";
+      batch.appendChild(this.btn("Ocultar seleção (H)", () => this.cb.onHide?.()));
+      batch.appendChild(this.btn("Remover seleção (Del)", () => this.cb.onRemove?.(), { danger: true }));
+      this.root.appendChild(batch);
+    }
+    if (!sel && !s.selectedCount) {
       const m = document.createElement("div");
       m.className = "muted";
-      m.textContent = "Clique num elemento. Clique de novo no mesmo ponto (ou Tab) para alternar entre sobrepostos.";
+      m.textContent = "Clique num elemento ou arraste para selecionar uma área. Shift adiciona à seleção; Ctrl alterna elementos.";
       this.root.appendChild(m);
-    } else {
+    } else if (sel) {
       for (const [k, v] of sel.rows) this.line(k, String(v));
       if (sel.candidates > 1) this.line("sobrepostos", `${sel.index + 1} de ${sel.candidates} (Tab)`);
 
@@ -125,7 +136,9 @@ export class WorldEditorPanel {
         act.appendChild(this.btn("Ocultar (H)", () => this.cb.onHide?.(), { disabled: sel.state.hidden || sel.state.removed }));
         act.appendChild(this.btn("Remover (Del)", () => this.cb.onRemove?.(), { danger: true, disabled: sel.state.removed }));
         act.appendChild(this.btn("Restaurar (U)", () => this.cb.onRestore?.(), { disabled: !sel.modified }));
-        act.appendChild(this.btn(`Colisão: ${sel.collisionOn ? "ligada" : "desligada"} (T)`, () => this.cb.onToggleCollision?.(), { on: !sel.collisionOn }));
+        if (sel.el.kind !== "house") {
+          act.appendChild(this.btn(`Colisão: ${sel.collisionOn ? "ligada" : "desligada"} (T)`, () => this.cb.onToggleCollision?.(), { on: !sel.collisionOn }));
+        }
         this.root.appendChild(act);
 
         if (sel.parts?.length) {
@@ -160,10 +173,11 @@ export class WorldEditorPanel {
           }
         };
         list("Construções", sel.assoc.buildings);
+        list("Casas procedurais", sel.assoc.houses || []);
         list("Muro", sel.assoc.wall);
         list("Portão", sel.assoc.gate);
         list("Árvores", sel.assoc.trees);
-        if (!sel.assoc.buildings.length && !sel.assoc.wall.length && !sel.assoc.gate.length && !sel.assoc.trees.length) {
+        if (!sel.assoc.buildings.length && !(sel.assoc.houses || []).length && !sel.assoc.wall.length && !sel.assoc.gate.length && !sel.assoc.trees.length) {
           this.line("", "nenhum elemento associado carregado");
         }
       }

@@ -11,7 +11,7 @@ import { ModStore, ModPersistence, ids, parentOf, STORAGE_KEY, parseMods, mapVer
 import defaultWorldMods from "../data/world-mods.default.json";
 import { screenToWorld } from "./inspectorCore.js";
 import {
-  EditorSession, pickCandidates, locateElement, lotAssociations, describeElement
+  EditorSession, pickCandidates, locateElement, lotAssociations, describeElement, selectElementsInRect
 } from "./worldEditorCore.js";
 import { ModeRegistry } from "./worldEditorModes.js";
 import { WorldEditorPanel } from "./worldEditorPanel.js";
@@ -38,6 +38,9 @@ export class WorldEditor {
     this.message = "";
     this.cand = []; this.candIndex = 0; this.lastClick = null;
     this.partFocus = null;
+    this.selectedIds = new Set();
+    this.pointerGesture = null;
+    this.marquee = null;
     this.hover = null;
     this._sig = ""; this._sinceHover = 0;
 
@@ -81,7 +84,11 @@ export class WorldEditor {
       keyboard.on?.("keydown", this.onKeyDown);
     }
     this.onPointerDown = this.onPointerDown.bind(this);
+    this.onPointerMove = this.onPointerMove.bind(this);
+    this.onPointerUp = this.onPointerUp.bind(this);
     scene.input?.on?.("pointerdown", this.onPointerDown);
+    scene.input?.on?.("pointermove", this.onPointerMove);
+    scene.input?.on?.("pointerup", this.onPointerUp);
     scene.events?.once?.("shutdown", () => this.destroy());
 
     this.layer = scene.add.graphics().setDepth(885);
@@ -105,7 +112,7 @@ export class WorldEditor {
   setOpen(open) {
     this.open = open;
     this.panel.setOpen(open);
-    if (!open) { this.hover = null; this.layer.clear(); this._sig = ""; }
+    if (!open) { this.hover = null; this.pointerGesture = null; this.marquee = null; this.layer.clear(); this._sig = ""; }
     this.refresh();
   }
 
@@ -129,10 +136,12 @@ export class WorldEditor {
   removeSelected() { return this.act({ removed: true }, "remover"); }
 
   act(patch, verb) {
-    const el = this.selection;
-    const targets = this.targetIds(el);
+    const batch = this.selectedIds.size > 0;
+    const elements = batch ? [...this.selectedIds] : this.targetIds(this.selection);
+    const targets = [...new Set(elements)];
     if (!targets.length) return null;
-    const r = this.session.apply(targets, patch, `${verb} ${el.label.toLowerCase()}`);
+    const label = batch ? `${verb} ${targets.length} elementos` : `${verb} ${this.selection.label.toLowerCase()}`;
+    const r = this.session.apply(targets, patch, label);
     this.message = r ? "" : "Nada mudou.";
     this.refresh();
     return r;
@@ -153,13 +162,14 @@ export class WorldEditor {
   }
 
   collisionDefault(el) {
-    // Comportamento original: tudo bloqueia, exceto o portão (abertura).
-    return el.kind === "gate" ? false : true;
+    // Casas procedurais são apenas visuais; não criam colisão própria.
+    // Comportamento original dos demais elementos: tudo bloqueia, exceto o portão.
+    return el.kind === "gate" || el.kind === "house" ? false : true;
   }
 
   toggleCollision() {
     const el = this.selection;
-    if (!el || el.kind === "lot") return null;
+    if (!el || el.kind === "lot" || el.kind === "house") return null;
     const original = this.collisionDefault(el);
     const current = this.store.collisionEnabled(el.id, original);
     const next = !current;
@@ -218,6 +228,7 @@ export class WorldEditor {
       cands.length && this.cand.length && cands[0].id === this.cand[0].id;
     this.candIndex = same ? (this.candIndex + 1) % cands.length : 0;
     this.cand = cands;
+    this.selectedIds.clear();
     this.lastClick = world;
     this.partFocus = null;
     this.refresh();
@@ -227,7 +238,7 @@ export class WorldEditor {
   selectId(id) {
     const el = locateElement(this.manager, id);
     if (!el) { this.message = "Elemento fora dos chunks carregados."; this.refresh(); return null; }
-    this.cand = [el]; this.candIndex = 0; this.partFocus = null; this.lastClick = null;
+    this.cand = [el]; this.candIndex = 0; this.partFocus = null; this.lastClick = null; this.selectedIds.clear();
     this.refresh();
     return el;
   }
@@ -253,7 +264,7 @@ export class WorldEditor {
       case "KeyT": this.toggleCollision(); break;
       case "KeyV": this.showGhosts = !this.showGhosts; this._sig = ""; this.refresh(); break;
       case "Tab": event.preventDefault?.(); this.cycle(); break;
-      case "Escape": this.cand = []; this.candIndex = 0; this.partFocus = null; this.refresh(); break;
+      case "Escape": this.cand = []; this.candIndex = 0; this.partFocus = null; this.selectedIds.clear(); this.pointerGesture = null; this.marquee = null; this.refresh(); break;
       default: break;
     }
   }
@@ -263,8 +274,59 @@ export class WorldEditor {
     if (over?.length) return;
     if (this.scene.mapOverlay?.visible) return;
     const world = screenToWorld(view(this.scene.cameras.main), pointer.x, pointer.y);
-    this.modes.active.onPointerDown(this, world, pointer);
+    this.pointerGesture = {
+      startX: pointer.x, startY: pointer.y, startWorld: world,
+      shift: Boolean(pointer.event?.shiftKey), ctrl: Boolean(pointer.event?.ctrlKey || pointer.event?.metaKey),
+      dragging: false
+    };
   }
+
+  onPointerMove(pointer) {
+    const g = this.pointerGesture;
+    if (!this.open || !g || !pointer.isDown) return;
+    if (!g.dragging && Math.hypot(pointer.x - g.startX, pointer.y - g.startY) >= 5) g.dragging = true;
+    if (!g.dragging) return;
+    const end = screenToWorld(view(this.scene.cameras.main), pointer.x, pointer.y);
+    this.marquee = {
+      minX: Math.min(g.startWorld.x, end.x), minY: Math.min(g.startWorld.y, end.y),
+      maxX: Math.max(g.startWorld.x, end.x), maxY: Math.max(g.startWorld.y, end.y),
+      crossing: pointer.x < g.startX
+    };
+    this._sig = "";
+    this.refreshOverlayOnly();
+  }
+
+  onPointerUp(pointer) {
+    const g = this.pointerGesture;
+    if (!this.open || !g) return;
+    this.pointerGesture = null;
+    if (!g.dragging) {
+      this.marquee = null;
+      this.modes.active.onPointerDown(this, g.startWorld, pointer);
+      return;
+    }
+    const end = screenToWorld(view(this.scene.cameras.main), pointer.x, pointer.y);
+    const rect = {
+      minX: Math.min(g.startWorld.x, end.x), minY: Math.min(g.startWorld.y, end.y),
+      maxX: Math.max(g.startWorld.x, end.x), maxY: Math.max(g.startWorld.y, end.y)
+    };
+    const hits = selectElementsInRect(this.manager, rect, { crossing: pointer.x < g.startX });
+    const next = new Set((g.shift || g.ctrl) ? this.selectedIds : []);
+    for (const el of hits) {
+      if (g.ctrl && next.has(el.id)) next.delete(el.id);
+      else next.add(el.id);
+    }
+    this.selectedIds = next;
+    this.cand = [];
+    this.candIndex = 0;
+    this.partFocus = null;
+    this.lastClick = null;
+    this.marquee = null;
+    this.message = hits.length ? `${next.size} elementos selecionados.` : "Nenhum elemento nessa área.";
+    this.refresh();
+  }
+
+  refreshOverlayOnly() { this.drawOverlay(this.scene.cameras.main.zoom); }
 
   // ------------------------------------------------------------------ painel
   buildState() {
@@ -301,7 +363,7 @@ export class WorldEditor {
     const top = this.session.history.undoStack.at(-1), redoTop = this.session.history.redoStack.at(-1);
     return {
       open: this.open, modeId: this.modes.activeId, modes: this.modes.list().map(m => ({ id: m.id, label: m.label, enabled: m.enabled, reason: m.reason })),
-      selection, canUndo: this.session.history.canUndo, canRedo: this.session.history.canRedo,
+      selection, selectedCount: this.selectedIds.size, canUndo: this.session.history.canUndo, canRedo: this.session.history.canRedo,
       undoLabel: top?.label, redoLabel: redoTop?.label, showGhosts: this.showGhosts,
       modCount: this.store.totalCount, hiddenList, message: this.message
     };
@@ -325,7 +387,7 @@ export class WorldEditor {
       this.hover = hit; hoverId = hit?.id ?? null;
     }
     const sel = this.selection;
-    const sig = `${sel?.id}|${this.candIndex}|${hoverId}|${cam.zoom.toFixed(2)}|${this.store.revision}|${this.showGhosts}|${this.partFocus}`;
+    const sig = `${sel?.id}|${this.candIndex}|${[...this.selectedIds].join(",")}|${hoverId}|${cam.zoom.toFixed(2)}|${this.store.revision}|${this.showGhosts}|${this.partFocus}|${this.marquee ? "drag" : ""}`;
     if (sig === this._sig) return;
     this._sig = sig;
     this.drawOverlay(cam.zoom);
@@ -353,21 +415,34 @@ export class WorldEditor {
         }
       }
     }
-    if (this.hover && this.hover.id !== this.selection?.id) this.drawShape(g, this.hover, COLOR.hover, w, 0.8);
+    if (this.hover && this.hover.id !== this.selection?.id && !this.selectedIds.has(this.hover.id)) this.drawShape(g, this.hover, COLOR.hover, w, 0.8);
+    for (const id of this.selectedIds) {
+      const selected = locateElement(this.manager, id);
+      if (selected) this.drawShape(g, selected, COLOR.selected, w * 1.6, 1);
+    }
     const sel = this.selection;
     if (sel) {
       const eff = this.store.effective(sel.id);
       const color = eff.removed ? COLOR.removed : eff.hidden ? COLOR.hidden : COLOR.selected;
-      this.drawShape(g, sel, color, w * 1.6, 1);
+      if (!this.selectedIds.size) this.drawShape(g, sel, color, w * 1.6, 1);
       if (sel.kind !== "lot" && !this.store.collisionEnabled(sel.id, this.collisionDefault(sel))) {
         this.drawShape(g, sel, COLOR.noCollision, w, 0.9);
       }
+    }
+    if (this.marquee) {
+      const r = this.marquee;
+      g.fillStyle(0x3399ff, 0.18);
+      g.fillRect(r.minX, r.minY, r.maxX - r.minX, r.maxY - r.minY);
+      g.lineStyle(w, 0x3399ff, 0.95);
+      g.strokeRect(r.minX, r.minY, r.maxX - r.minX, r.maxY - r.minY);
     }
   }
 
   destroy() {
     this.scene.input?.keyboard?.off?.("keydown", this.onKeyDown);
     this.scene.input?.off?.("pointerdown", this.onPointerDown);
+    this.scene.input?.off?.("pointermove", this.onPointerMove);
+    this.scene.input?.off?.("pointerup", this.onPointerUp);
     this.persistence?.dispose();
     this.session?.dispose();
     this.panel?.destroy();

@@ -23,6 +23,7 @@ export async function resolve(spec, ctx, next) {
 }`.replace('"PLACEHOLDER"', JSON.stringify(encodeURIComponent(STUB)))));
 
 const { default: WorldChunkManager } = await import("../src/scenes/WorldChunkManager.js");
+const { default: HouseRenderer } = await import("../src/scenes/houses/HouseRenderer.js");
 const mods = await import("../src/scenes/worldMods.js");
 const core = await import("../src/dev/worldEditorCore.js");
 const modes = await import("../src/dev/worldEditorModes.js");
@@ -30,7 +31,7 @@ const inspector = await import("../src/dev/inspectorCore.js");
 const { planLotWall, buildRoadSegments } = await import("../src/scenes/lotWalls.js");
 
 const { ModStore, ModPersistence, ids, applyWallMods, parseMods, mapVersionKey, MODS_FORMAT } = mods;
-const { EditorSession, pickCandidates, locateElement, lotAssociations, describeElement } = core;
+const { EditorSession, pickCandidates, locateElement, lotAssociations, describeElement, selectElementsInRect } = core;
 
 let failed = 0;
 const ok = (c, m) => { if (!c) { failed++; console.log("FALHOU:", m); } else console.log("ok:", m); };
@@ -147,6 +148,9 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
   s.set("building:x:0", { hidden: true });
   ok(!s.isRendered("building:x:0#roof") && !s.isRendered("building:x:0#structure"), "ocultar a construção afeta as partes");
   s.restore("building:x:0");
+  s.set(ids.house("lote_teste:0"), { removed: true });
+  ok(!s.isRendered(ids.house("lote_teste:0")), "casa procedural aceita remoção na mesma camada de modificações");
+  s.restore(ids.house("lote_teste:0"));
   s.set("building:x:0#roof", { hidden: true });
   ok(!s.isRendered("building:x:0#roof") && s.isRendered("building:x:0#structure") && s.isRendered("building:x:0"),
     "telhado oculto sozinho: estrutura e construção seguem visíveis");
@@ -164,6 +168,8 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
   throws(() => parseMods({ format: "outro", version: 1, mods: {} }), "arquivo de outro formato é recusado");
   throws(() => parseMods({ format: MODS_FORMAT, version: 99, mods: {} }), "versão futura é recusada");
   throws(() => parseMods({ format: MODS_FORMAT, version: 1, mods: { "casa:1": { hidden: true } } }), "ID de tipo desconhecido é recusado");
+  const houseMods = parseMods({ format: MODS_FORMAT, version: 1, mods: { [ids.house("lote_teste:0")]: { removed: true } } });
+  ok(houseMods.mods[ids.house("lote_teste:0")]?.removed, "IDs de casas procedurais são aceitos no JSON do editor");
   const legacyVersion = parseMods(
     { format: MODS_FORMAT, version: 1, mapVersion: 1, mods: {} },
     { expectedMapVersion: "cache-a" }
@@ -257,6 +263,23 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
   store.set(ids.wallPiece(lotKey, target), { hidden: true });
   const view = applyWallMods(wallLot.plan, lotKey, store);
   ok(view.tops.length === wallLot.plan.tops.length - 1 && view.faces.every(f => f.piece !== target), "ocultar um trecho remove só o topo/faces dele");
+  ok(wallLot.plan.pillars.every(p => Array.isArray(p.pieces)), "cada pilar do plano atual tem associação explícita aos trechos adjacentes");
+  const exclusivePillar = wallLot.plan.pillars.find(p => p.pieces?.length === 1);
+  if (exclusivePillar) {
+    const pillarStore = new ModStore();
+    pillarStore.set(ids.wallPiece(lotKey, exclusivePillar.pieces[0]), { removed: true });
+    const pillarView = applyWallMods(wallLot.plan, lotKey, pillarStore);
+    ok(!pillarView.pillars.includes(exclusivePillar), "remover um trecho também remove seu pilar exclusivo");
+    const sharedPillar = wallLot.plan.pillars.find(p => p.pieces?.length > 1);
+    if (sharedPillar) {
+      pillarStore.set(ids.wallPiece(lotKey, sharedPillar.pieces[0]), { removed: true });
+      const sharedView = applyWallMods(wallLot.plan, lotKey, pillarStore);
+      ok(sharedView.pillars.includes(sharedPillar), "pilar compartilhado permanece enquanto o trecho vizinho existir");
+      pillarStore.set(ids.wallPiece(lotKey, sharedPillar.pieces[1]), { removed: true });
+      const bothRemovedView = applyWallMods(wallLot.plan, lotKey, pillarStore);
+      ok(!bothRemovedView.pillars.includes(sharedPillar), "pilar compartilhado some quando todos os trechos adjacentes são removidos");
+    }
+  }
   ok(view.tops.every(t => wallLot.plan.tops.includes(t)), "os demais trechos são os MESMOS objetos do plano (nada recalculado)");
   ok(view.collisions.length === wallLot.plan.collisions.length, "ocultar não remove a colisão do trecho");
   store.set(ids.wallPiece(lotKey, target), { removed: true });
@@ -292,6 +315,9 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
   ok(trees.length >= 2, `chunk com árvores carregado (${trees.length})`);
   const before = { trees: trees.length, collisions: m.treeCollision.length };
   const target = trees[0], neighbor = trees[1];
+  const treeRect = { minX: target.point.x - target.radius - 1, maxX: target.point.x + target.radius + 1,
+    minY: target.point.y - target.radius - 5, maxY: target.point.y + target.radius - 3 };
+  ok(selectElementsInRect(m, treeRect).some(el => el.id === ids.tree(target.feature.id)), "seleção retangular encontra árvore dentro da janela");
   const session = new EditorSession(m, store);
 
   session.apply([ids.tree(target.feature.id)], { removed: true }, "remover árvore");
@@ -366,7 +392,11 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
   const session = new EditorSession(m, store);
   const wallFaceGraphics = () => scene.created.filter(o => o.depth === 33 && !o.destroyed);
 
-  const pieceId = ids.wallPiece(lot.key, lot.plan.collisions[0].piece);
+  const firstWall = lot.plan.collisions[0];
+  const pieceId = ids.wallPiece(lot.key, firstWall.piece);
+  const wallRect = { minX: Math.min(firstWall.a.x, firstWall.b.x) - 5, maxX: Math.max(firstWall.a.x, firstWall.b.x) + 5,
+    minY: Math.min(firstWall.a.y, firstWall.b.y) - 5, maxY: Math.max(firstWall.a.y, firstWall.b.y) + 5 };
+  ok(selectElementsInRect(m, wallRect).some(el => el.id === pieceId), "seleção retangular encontra trecho individual de muro");
   const neighborId = ids.wallPiece(lot.key, lot.plan.collisions[1].piece);
   session.apply([pieceId], { removed: true }, "remover trecho");
   ok(wallColl().length === baseSegs - 1, "remover um trecho: só um trecho a menos na colisão do chunk");
@@ -485,6 +515,42 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
   ok(store.added.length === 0 && store.totalCount === 0, "restaurar tudo também limpa e contabiliza objetos adicionados");
   ok(session.undo() && store.added.length === 1, "desfazer restaurar tudo devolve objetos adicionados");
   session.dispose();
+}
+
+// ============================================================ 3e) casas procedurais no World Editor
+{
+  const { m } = makeManager();
+  m.houses = new HouseRenderer(m);
+  let chunk = loadChunk(m, rawWalls);
+  const lotKey = chunk.houseKeys?.[0];
+  ok(Boolean(lotKey), "HouseRenderer registra casas do chunk para seleção no editor");
+  if (lotKey) {
+    const result = m.houses.specs.get(lotKey);
+    const houseId = ids.house(lotKey);
+    const center = result.spec.footprint.corners.reduce((sum, point) => ({ x: sum.x + point.x / 4, y: sum.y + point.y / 4 }), { x: 0, y: 0 });
+    const before = chunk.houseCount;
+    const locatedBefore = locateElement(m, houseId);
+    ok(Boolean(locatedBefore?.rebuildBounds), "casa informa a chunk dona para reconstrução mesmo quando a silhueta cruza a divisa");
+    const picked = pickCandidates(m, center, { includeLots: false }).find(el => el.id === houseId);
+    ok(picked?.kind === "house", "clique na área da casa procedural seleciona o modelo correto");
+    const houseRect = { minX: Math.min(...result.spec.silhouette.map(p => p.x)) - 1, maxX: Math.max(...result.spec.silhouette.map(p => p.x)) + 1,
+      minY: Math.min(...result.spec.silhouette.map(p => p.y)) - 1, maxY: Math.max(...result.spec.silhouette.map(p => p.y)) + 1 };
+    ok(selectElementsInRect(m, houseRect).some(el => el.id === houseId), "seleção retangular encontra casa procedural");
+    const store = new ModStore();
+    const session = new EditorSession(m, store);
+    session.apply([houseId], { removed: true }, "remover casa procedural");
+    ok(chunk.houseCount === before - 1, "remover casa reconstrói o chunk e retira só aquela residência");
+    ok(chunk.record.editorHidden.some(h => h.id === houseId && h.kind === "house"), "casa removida permanece como fantasma restaurável");
+    ok(pickCandidates(m, center, { includeLots: false }).some(el => el.id === houseId), "casa removida continua selecionável para restauração");
+    session.undo();
+    ok(chunk.houseCount === before && !chunk.record.editorHidden.some(h => h.id === houseId), "desfazer restaura a casa procedural");
+    session.redo();
+    ok(chunk.houseCount === before - 1, "refazer remove novamente a mesma casa");
+    m.destroyChunk(chunk);
+    chunk = loadChunk(m, rawWalls);
+    ok(chunk.houseCount === before - 1 && chunk.record.editorHidden.some(h => h.id === houseId), "remoção persiste após descarregar e recarregar o chunk");
+    session.dispose();
+  }
 }
 
 // ============================================================ 4) Inspector e sistemas existentes

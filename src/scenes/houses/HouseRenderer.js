@@ -116,6 +116,15 @@ export default class HouseRenderer {
         const spec = res.spec, set = this.facesFor(lotKey, spec);
         br.faces += performance.now() - tf;
 
+        // A identidade da casa deriva do lote, nunca do chunk ou da ordem de desenho.
+        // O editor guarda a remoção na camada worldMods e esta verificação é O(1).
+        chunk.houseKeys.push(lotKey);
+        const houseId = spec.id || `house:${lotKey}`;
+        if (!m.modRendered(houseId)) {
+          record.editorHidden.push({ id: houseId, kind: "house", ring: set.silhouette, modelId: spec.modelId });
+          continue;
+        }
+
         if (!far) {
           far = m.addWorldObject(chunk, m.scene.add.graphics().setDepth(31), "houseFar");
           if (!tex) {
@@ -135,7 +144,6 @@ export default class HouseRenderer {
         }
         br.paint += performance.now() - tg;
         chunk.houseCount++;
-        chunk.houseKeys.push(lotKey);
       }
     }
     if (tex && bodyQ.length) {

@@ -58,6 +58,27 @@ function buildingElement(item, polygonIndex, chunkKey, ghost = false) {
   };
 }
 
+// Casa procedural: identidade e geometria vêm do HouseSpec em cache, sem recalcular
+// o modelo durante seleção, undo/redo ou inspeção do editor.
+function houseElement(manager, lotKey, chunkKey = null) {
+  const result = manager.houses?.specs?.get(lotKey);
+  if (!result?.ok) return null;
+  const spec = result.spec;
+  const ring = spec.silhouette;
+  if (!ring || ring.length < 3) return null;
+  return {
+    id: spec.id || ids.house(lotKey), kind: "house",
+    label: `Casa procedural (${spec.modelId || "modelo"})`,
+    bounds: boundsOfPoints(ring, 8),
+    // A casa pode ultrapassar o retângulo da chunk dona. O renderer mantém o objeto
+    // inteiro na chunk âncora; edições precisam reconstruir essa chunk, não só a silhueta.
+    rebuildBounds: manager.makeRect?.(spec.owner.cx, spec.owner.cy) || null,
+    geometry: { type: "ring", ring },
+    parts: [], chunkKey: chunkKey || manager.key?.(spec.owner.cx, spec.owner.cy) || null,
+    lotKey, spec, modelId: spec.modelId
+  };
+}
+
 function wallElements(manager, lotKey, plan) {
   const out = [];
   for (const seg of plan.collisions) {
@@ -87,6 +108,15 @@ export function pickCandidates(manager, p, { wallTolerance = 7, includeLots = tr
   const seen = new Set();
   const add = el => { if (el && !seen.has(el.id)) { seen.add(el.id); out.push(el); } };
   const records = loadedRecords(manager);
+
+  // Casas procedurais (HouseRenderer): só percorre as chaves do chunk dono.
+  // Não varre o cache global nem recalcula HouseSpec a cada clique.
+  for (const { chunk } of records) {
+    for (const lotKey of chunk.houseKeys || []) {
+      const el = houseElement(manager, lotKey, chunk.key);
+      if (el && inBounds(el.bounds, p) && pointInPolygon(p, [el.geometry.ring])) add(el);
+    }
+  }
 
   // construções
   for (const { chunk, record } of records) {
@@ -167,6 +197,11 @@ export function locateElement(manager, id) {
   const kind = kindOf(id);
   const base = parentOf(id) || id;
   const records = loadedRecords(manager);
+  if (kind === "house") {
+    const lotKey = base.slice("house:".length);
+    const loadedChunk = [...manager.loaded.values()].find(chunk => (chunk.houseKeys || []).includes(lotKey));
+    return houseElement(manager, lotKey, loadedChunk?.key || null);
+  }
   if (kind === "tree") {
     const fid = base.slice(5);
     for (const { chunk, record } of records) {
@@ -214,14 +249,58 @@ export function locateElement(manager, id) {
   return null;
 }
 
+// Seleção retangular: enumera os IDs dos elementos carregados e compara suas geometrias.
+function selectionBounds(el) {
+  const g = el?.geometry;
+  if (g?.type === "segment") return boundsOfPoints([g.a, g.b], 4);
+  if (g?.type === "ring") return boundsOfPoints(g.ring, 0);
+  if (g?.type === "circle") return { minX: g.x - g.r, minY: g.y - g.r, maxX: g.x + g.r, maxY: g.y + g.r };
+  return el?.bounds || null;
+}
+
+export function selectElementsInRect(manager, rect, { crossing = false } = {}) {
+  const idsToCheck = new Set();
+  for (const { record, chunk } of loadedRecords(manager)) {
+    for (const lotKey of chunk.houseKeys || []) idsToCheck.add(ids.house(lotKey));
+    for (const item of record.buildings || []) {
+      for (let i = 0; i < (item.polygons || []).length; i++) idsToCheck.add(ids.building(item.feature.id, i));
+    }
+    for (const tree of record.trees || []) idsToCheck.add(ids.tree(tree.feature.id));
+    for (const ghost of record.editorHidden || []) if (ghost.id) idsToCheck.add(ghost.id);
+  }
+  for (const [lotKey, plan] of manager.lotWallPlans || []) {
+    for (const seg of plan?.collisions || []) {
+      if (seg.piece !== undefined && seg.piece !== "gate") idsToCheck.add(ids.wallPiece(lotKey, seg.piece));
+    }
+    if (plan?.gate) idsToCheck.add(ids.gate(lotKey));
+  }
+  const selected = [];
+  for (const id of idsToCheck) {
+    const el = locateElement(manager, id);
+    if (!el || el.kind === "lot") continue;
+    const b = selectionBounds(el);
+    if (!b) continue;
+    const overlaps = b.maxX >= rect.minX && b.minX <= rect.maxX && b.maxY >= rect.minY && b.minY <= rect.maxY;
+    const contained = b.minX >= rect.minX && b.maxX <= rect.maxX && b.minY >= rect.minY && b.maxY <= rect.maxY;
+    if (crossing ? overlaps : contained) selected.push(el);
+  }
+  return selected;
+}
+
 // Elementos associados a um lote: construções e árvores dentro dele, o muro e o portão.
 export function lotAssociations(manager, lotElement) {
   const lotKey = lotElement.id.slice(4); // lot:<id>:<poly> -> "<id>:<poly>"
   const polyIndex = lotElement.polygonIndex ?? 0;
   const ring = lotElement.geometry?.ring || [];
-  const out = { buildings: [], trees: [], wall: null, gate: null, wallPieces: [] };
+  const out = { buildings: [], houses: [], trees: [], wall: null, gate: null, wallPieces: [] };
   const records = loadedRecords(manager);
   for (const { chunk, record } of records) {
+    for (const lotKey of chunk.houseKeys || []) {
+      const house = houseElement(manager, lotKey, chunk.key);
+      if (!house) continue;
+      const center = polygonCentroid(house.spec.footprint.corners);
+      if (pointInPolygon(center, [ring])) out.houses.push(house);
+    }
     for (const item of record.buildings) {
       const lb = lotElement.bounds;
       if (item.bounds.maxX < lb.minX || item.bounds.minX > lb.maxX ||
@@ -263,7 +342,7 @@ export function describeElement(manager, store, el, partFocus = null) {
       add(`parte: ${part === "structure" ? "estrutura" : "telhado"}`, STATE_LABEL(store.effective(ids.part(el.id, part))));
     }
   }
-  if (el.kind !== "lot") {
+  if (el.kind !== "lot" && el.kind !== "house") {
     const original = el.kind === "gate" ? false : true;
     const on = store.collisionEnabled(el.id, original);
     const explicit = eff.collision !== undefined;
@@ -274,6 +353,12 @@ export function describeElement(manager, store, el, partFocus = null) {
     const m = worldToMeters({ x: (el.bounds.minX + el.bounds.maxX) / 2, y: (el.bounds.minY + el.bounds.maxY) / 2 });
     add("centro", `x ${m.x.toFixed(1)}  y ${m.y.toFixed(1)} m`);
     add("chunk", el.chunkKey || chunkCoordsAt((el.bounds.minX + el.bounds.maxX) / 2, (el.bounds.minY + el.bounds.maxY) / 2, manager.chunkSize).key);
+  }
+  if (el.kind === "house" && el.spec) {
+    add("modelo", el.spec.modelId);
+    add("categoria", el.spec.category);
+    add("dimensão", `${(el.spec.footprint.widthPx / PPM).toFixed(1)} x ${(el.spec.footprint.depthPx / PPM).toFixed(1)} m`);
+    add("telhado", `${el.spec.roof.type} / ${el.spec.roof.material}`);
   }
   if (el.feature) {
     for (const key of ["zone", "area_m2", "building_type", "name"]) if (el.feature[key] !== undefined) add(key, String(el.feature[key]));
@@ -324,7 +409,8 @@ export class EditorSession {
     let unknown = false;
     for (const id of idList) {
       const el = locateElement(this.manager, id);
-      if (el?.bounds) boundsList.push(el.bounds); else unknown = true;
+      const bounds = el?.rebuildBounds || el?.bounds;
+      if (bounds) boundsList.push(bounds); else unknown = true;
     }
     // Elemento fora dos chunks carregados não precisa de reconstrução imediata: o chunk
     // consultará a camada quando for (re)carregado. Só reconstrói tudo se for um ID

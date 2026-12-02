@@ -1616,8 +1616,8 @@ export default class WorldChunkManager {
     }
 
     if (roadside.length && this.scene.v4Preview) {
-      // Na prÃ©via V4, cada trecho da rua recebe sua prÃ³pria faixa texturizada.
-      // As pontas se sobrepÃµem um pouco para evitar falhas entre segmentos e chunks.
+      // Na pr?via V4, cada trecho da rua recebe sua pr?pria faixa texturizada.
+      // As pontas se sobrep?em um pouco para evitar falhas entre segmentos e chunks.
       const textureKey = "v4-surface-sidewalk";
       if (this.scene.textures.exists(textureKey)) {
         for (const entry of roadside) {
@@ -1650,7 +1650,7 @@ export default class WorldChunkManager {
         }
       }
     } else if (roadside.length) {
-      // O modo normal mantÃ©m a mÃ¡scara e as texturas da biblioteca V2.
+      // O modo normal mant?m a m?scara e as texturas da biblioteca V2.
       const maskGraphics = this.scene.add.graphics().setDepth(-3);
       for (const entry of roadside) {
         maskGraphics.lineStyle(entry.totalWidth, 0xffffff, 1);

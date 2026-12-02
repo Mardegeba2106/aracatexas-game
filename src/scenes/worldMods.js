@@ -47,6 +47,7 @@ export function mapVersionKey(mapData) {
 //   lot:<id>:<poligono>       (só seleção)
 export const ids = {
   building: (featureId, polygonIndex = 0) => `building:${featureId ?? "building"}:${polygonIndex}`,
+  house: lotKey => `house:${lotKey}`,
   tree: featureId => `tree:${featureId}`,
   lot: (featureId, polygonIndex = 0) => `lot:${featureId ?? "lote"}:${polygonIndex}`,
   wall: lotKey => `wall:${lotKey}`,
@@ -216,7 +217,7 @@ export function parseMods(payload, { expectedMapVersion = null } = {}) {
   if (!data.mods || typeof data.mods !== "object" || Array.isArray(data.mods)) throw new Error("Campo 'mods' ausente ou inválido.");
   const mods = {};
   for (const [id, entry] of Object.entries(data.mods)) {
-    if (!/^(building|tree|wall|gate|lot):/.test(id)) throw new Error(`ID de elemento inválido: "${id}".`);
+    if (!/^(building|house|tree|wall|gate|lot):/.test(id)) throw new Error(`ID de elemento inválido: "${id}".`);
     const clean = cleanEntry(entry);
     if (clean) mods[id] = clean;
   }
@@ -319,22 +320,18 @@ export function applyWallMods(plan, lotKey, store) {
 
   // Pilar: some se a aresta inteira (todos os trechos) está invisível; pilares do
   // portão seguem o portão. Pilares sem aresta (dados antigos) seguem o muro inteiro.
-  const piecesByEdge = new Map();
-  for (const c of plan.collisions) {
-    if (c.piece === undefined) continue;
-    const edge = String(c.piece).split(".")[0];
-    if (!piecesByEdge.has(edge)) piecesByEdge.set(edge, []);
-    piecesByEdge.get(edge).push(c.piece);
-  }
   const wallRendered = store.isRendered(wallId);
   const gateRendered = store.isRendered(gateId);
   const pillars = plan.pillars.filter(p => {
     if (!wallRendered) return false;
     if (p.gate) return gateRendered;
+    // Os planos atuais associam cada pilar aos trechos adjacentes.
+    if (Array.isArray(p.pieces)) return p.pieces.some(pieceRendered);
+    // Compatibilidade com planos antigos sem associação individual.
     if (p.edge === null || p.edge === undefined) return true;
-    const pieces = piecesByEdge.get(String(p.edge));
-    if (!pieces || !pieces.length) return true;
-    return pieces.some(pieceRendered);
+    const prefix = `${p.edge}.`;
+    const pieces = plan.collisions.filter(c => String(c.piece).startsWith(prefix)).map(c => c.piece);
+    return pieces.length ? pieces.some(pieceRendered) : false;
   });
 
   // Portão: por padrão é uma abertura. Com colisão explícita ligada, "fecha" a passagem.

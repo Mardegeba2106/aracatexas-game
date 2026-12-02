@@ -511,6 +511,21 @@ export function planLotWall(ringSrc, ctx) {
     }
   }
 
+  // Associa cada pilar aos trechos que realmente chegam até ele.
+  // Um pilar entre dois trechos pode pertencer aos dois; ele só some quando
+  // todos os trechos adjacentes forem removidos/ocultados.
+  for (const p of pillars) {
+    if (p.gate) {
+      p.pieces = [];
+      continue;
+    }
+    const prefix = `${p.edge}.`;
+    p.pieces = collisions
+      .filter(c => String(c.piece).startsWith(prefix) &&
+        (dist(p, c.a) <= 2 || dist(p, c.b) <= 2))
+      .map(c => c.piece);
+  }
+
   for (const p of pillars) p.sortY = p.y;
   faces.sort((a, b) => a.sortY - b.sortY);
   tops.sort((a, b) => a.sortY - b.sortY);
