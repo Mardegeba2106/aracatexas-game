@@ -1,0 +1,474 @@
+{
+ "frames": {
+  "porta_madeira": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 34,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 50
+   }
+  },
+  "porta_vidro": {
+   "frame": {
+    "x": 38,
+    "y": 2,
+    "w": 34,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 50
+   }
+  },
+  "porta_branca": {
+   "frame": {
+    "x": 74,
+    "y": 2,
+    "w": 34,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 50
+   }
+  },
+  "porta_loja_dupla": {
+   "frame": {
+    "x": 110,
+    "y": 2,
+    "w": 42,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 50
+   }
+  },
+  "portao_basculante_cinza": {
+   "frame": {
+    "x": 154,
+    "y": 2,
+    "w": 66,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 48
+   }
+  },
+  "portao_basculante_madeira": {
+   "frame": {
+    "x": 222,
+    "y": 2,
+    "w": 66,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 48
+   }
+  },
+  "portao_enrolar": {
+   "frame": {
+    "x": 290,
+    "y": 2,
+    "w": 50,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 46
+   }
+  },
+  "portao_grade_social": {
+   "frame": {
+    "x": 342,
+    "y": 2,
+    "w": 34,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 42
+   }
+  },
+  "vitrine_loja": {
+   "frame": {
+    "x": 378,
+    "y": 2,
+    "w": 66,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 40
+   }
+  },
+  "vitrine_mercado": {
+   "frame": {
+    "x": 446,
+    "y": 2,
+    "w": 66,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 40
+   }
+  },
+  "vitrine_variedades": {
+   "frame": {
+    "x": 514,
+    "y": 2,
+    "w": 66,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 40
+   }
+  },
+  "janela_panoramica": {
+   "frame": {
+    "x": 582,
+    "y": 2,
+    "w": 50,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 38
+   }
+  },
+  "janela_grade": {
+   "frame": {
+    "x": 634,
+    "y": 2,
+    "w": 34,
+    "h": 34
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 34
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 34
+   }
+  },
+  "janela_veneziana": {
+   "frame": {
+    "x": 670,
+    "y": 2,
+    "w": 26,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 26,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 32
+   }
+  },
+  "janela_correr": {
+   "frame": {
+    "x": 698,
+    "y": 2,
+    "w": 34,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 30
+   }
+  },
+  "janela_correr_larga": {
+   "frame": {
+    "x": 734,
+    "y": 2,
+    "w": 42,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 30
+   }
+  },
+  "toldo_vermelho_branco": {
+   "frame": {
+    "x": 778,
+    "y": 2,
+    "w": 74,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 74,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 74,
+    "h": 14
+   }
+  },
+  "toldo_azul_branco": {
+   "frame": {
+    "x": 854,
+    "y": 2,
+    "w": 74,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 74,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 74,
+    "h": 14
+   }
+  },
+  "toldo_verde_branco": {
+   "frame": {
+    "x": 930,
+    "y": 2,
+    "w": 74,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 74,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 74,
+    "h": 14
+   }
+  },
+  "toldo_amarelo_vermelho": {
+   "frame": {
+    "x": 2,
+    "y": 54,
+    "w": 74,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 74,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 74,
+    "h": 14
+   }
+  },
+  "janela_basculante": {
+   "frame": {
+    "x": 78,
+    "y": 54,
+    "w": 18,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 12
+   }
+  },
+  "guarda_corpo_sacada": {
+   "frame": {
+    "x": 98,
+    "y": 54,
+    "w": 34,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 12
+   }
+  },
+  "degrau_entrada": {
+   "frame": {
+    "x": 134,
+    "y": 54,
+    "w": 42,
+    "h": 6
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 6
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 6
+   }
+  }
+ },
+ "meta": {
+  "app": "Pixelbolt + gerador Ara\u00e7atexas",
+  "image": "02_partes_fachada.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1024,
+   "h": 70
+  },
+  "scale": "1"
+ }
+}

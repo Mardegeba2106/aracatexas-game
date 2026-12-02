@@ -44,8 +44,17 @@ const roadIndex = data("roads-index.json");
 const defaultWorldMods = JSON.parse(fs.readFileSync(path.join(root, "src", "data", "world-mods.default.json"), "utf8"));
 const currentMapVersion = mapVersionKey({ chunkManifest: manifest });
 ok(defaultWorldMods.mapVersion === currentMapVersion, "baseline oficial pertence exatamente à versão atual do mapa");
-ok(Object.keys(defaultWorldMods.mods).length === 0 && defaultWorldMods.defaultsVersion === 2,
-  "baseline oficial vazio: nenhum edifício antigo é mantido como remoção individual");
+const defaultModIds = Object.keys(defaultWorldMods.mods || {});
+const defaultKinds = defaultModIds.reduce((counts, id) => {
+  const kind = id.split(":", 1)[0];
+  counts[kind] = (counts[kind] || 0) + 1;
+  return counts;
+}, {});
+ok(defaultModIds.length === 386 && defaultKinds.wall === 299 &&
+  defaultKinds.gate === 63 && defaultKinds.house === 24 &&
+  defaultModIds.every(id => defaultWorldMods.mods[id]?.removed === true) &&
+  defaultWorldMods.defaultsVersion === 3,
+  "baseline oficial contém as 386 remoções do JSON aprovado (299 muros, 63 portões, 24 casas)");
 
 // ---- cena falsa: objetos que só registram o que foi desenhado --------------------
 function fakeObject(kind) {

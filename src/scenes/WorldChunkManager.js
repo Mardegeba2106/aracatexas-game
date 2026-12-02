@@ -5,6 +5,7 @@ import ChunkStreamingManager from "./ChunkStreamingManager.js";
 import WorldLODManager from "./WorldLODManager.js";
 import { ids as modIds, applyWallMods } from "./worldMods.js";
 import HouseRenderer from "./houses/HouseRenderer.js";
+import { getAssetMeta, getAssetOrigin, treeSpriteForSeed, samplePolyline } from "./environmentAssets.js";
 
 const PPM = 16;
 const CHUNK_SIZE = 512;
@@ -380,6 +381,7 @@ export default class WorldChunkManager {
     this.drawLabels(chunk, record);
     this.drawBuildings(chunk, record, rect);
     this.drawTrees(chunk, record);
+    this.drawStreetProps(chunk, record, rect);
     this.lodManager.applyChunk(chunk);
     return true;
   }
@@ -607,7 +609,8 @@ export default class WorldChunkManager {
       chunk => this.drawLotWalls(chunk, chunk.record, chunk.buildRect),
       chunk => this.drawLabels(chunk, chunk.record),
       chunk => this.drawBuildings(chunk, chunk.record, chunk.buildRect),
-      chunk => this.drawTrees(chunk, chunk.record)
+      chunk => this.drawTrees(chunk, chunk.record),
+      chunk => this.drawStreetProps(chunk, chunk.record, chunk.buildRect)
     ];
 
     while (this.buildQueue.length && steps < this.maxBuildStepsPerFrame &&
@@ -1432,7 +1435,7 @@ export default class WorldChunkManager {
   drawLotWalls(chunk, record, rect) {
     if (!this.scene.v4Preview || !record.lots.length || !this.wallRoadSegments.length) return;
 
-    const faces = [], tops = [], pillars = [], segments = [], debug = [];
+    const faces = [], tops = [], pillars = [], segments = [], debug = [], gates = [];
     for (const item of record.lots) {
       const wallSources = [];
       if (item.feature?.chunk_clipped === true) {
@@ -1461,6 +1464,9 @@ export default class WorldChunkManager {
         // World Editor: cada trecho/pilar/portão é filtrado individualmente; vizinhos não mudam.
         const lotKey = `${item.feature?.id ?? "lote"}:${polygonIndex}`;
         const view = applyWallMods(plan, lotKey, this.worldMods);
+        if (plan.gateSegment && view.pillars.some(pillar => pillar.gate)) {
+          gates.push({ segment: plan.gateSegment, lotKey });
+        }
         faces.push(...view.faces);
         tops.push(...view.tops);
         pillars.push(...view.pillars);
@@ -1472,7 +1478,7 @@ export default class WorldChunkManager {
         }
       }
     }
-    if (!faces.length && !tops.length && !pillars.length && !segments.length) return;
+    if (!faces.length && !tops.length && !pillars.length && !segments.length && !gates.length) return;
 
     if (segments.length) {
       const points = segments.flatMap(segment => [segment.a, segment.b]);
@@ -1551,6 +1557,31 @@ export default class WorldChunkManager {
       wallPillars.fillStyle(pal.capHi, 1).fillRect(x0 + 1, top - 6, 5, 1);
     }
 
+    // Portão social: só usa o sprite frontal quando a frente do lote é horizontal.
+    // Frentes inclinadas continuam com a abertura procedural, sem girar a arte inteira.
+    const gateCatalog = this.scene.cache?.json?.get("exp-asset-catalog") || [];
+    if (this.scene.textures.exists("exp-muros") && gateCatalog.length && gates.length) {
+      const catalog = gateCatalog;
+      for (const gate of gates) {
+        const { a, b } = gate.segment;
+        const dx = b.x - a.x, dy = b.y - a.y;
+        const length = Math.hypot(dx, dy);
+        const angle = Math.atan2(Math.abs(dy), Math.abs(dx)) * 180 / Math.PI;
+        if (length < 24 || angle > 8) continue;
+        const variants = ["portao_social_grade_preta", "portao_social_grade_branca", "portao_social_madeira"];
+        const frame = variants[hash(gate.lotKey) % variants.length];
+        const meta = getAssetMeta(catalog, frame);
+        if (!meta?.largura_px) continue;
+        const scaleX = length / meta.largura_px;
+        if (scaleX < 0.78 || scaleX > 1.42) continue;
+        const sprite = this.scene.add.image(
+          (a.x + b.x) / 2, (a.y + b.y) / 2, "exp-muros", frame
+        ).setOrigin(...getAssetOrigin(meta, [0.5, 0.95]))
+          .setScale(scaleX, 1).setFlipX(dx < 0).setDepth(35.5);
+        this.addWorldObject(chunk, sprite);
+      }
+    }
+
     // Depuração: ?wallsdebug=1 mostra o lote (ciano) e o eixo do muro (magenta).
     if (typeof window !== "undefined" && /[?&]wallsdebug=1/.test(window.location.search)) {
       const overlay = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(60));
@@ -1619,7 +1650,8 @@ export default class WorldChunkManager {
       // Na pr?via V4, cada trecho da rua recebe sua pr?pria faixa texturizada.
       // As pontas se sobrep?em um pouco para evitar falhas entre segmentos e chunks.
       const textureKey = "v4-surface-sidewalk";
-      if (this.scene.textures.exists(textureKey)) {
+      const expandedSurface = this.scene.textures.exists("exp-superficies");
+      if (expandedSurface || this.scene.textures.exists(textureKey)) {
         for (const entry of roadside) {
           const expandedRect = {
             minX: rect.minX - 8,
@@ -1636,14 +1668,19 @@ export default class WorldChunkManager {
               const dy = b.y - a.y;
               const length = Math.hypot(dx, dy);
               if (length < 1) continue;
-              const sidewalkTexture = this.scene.add.tileSprite(
-                (a.x + b.x) / 2,
-                (a.y + b.y) / 2,
-                length + 16,
-                entry.totalWidth,
-                textureKey
-              ).setOrigin(0.5).setRotation(Math.atan2(dy, dx)).setDepth(-2);
-              sidewalkTexture.setTileScale(0.5, 0.5);
+              const sidewalkTexture = expandedSurface
+                ? this.scene.add.tileSprite(
+                    (a.x + b.x) / 2, (a.y + b.y) / 2,
+                    length + 16, entry.totalWidth,
+                    "exp-superficies", "calcada_concreto"
+                  )
+                : this.scene.add.tileSprite(
+                    (a.x + b.x) / 2, (a.y + b.y) / 2,
+                    length + 16, entry.totalWidth, textureKey
+                  );
+              sidewalkTexture.setOrigin(0.5)
+                .setRotation(Math.atan2(dy, dx)).setDepth(-2);
+              sidewalkTexture.setTileScale(expandedSurface ? 1 : 0.5, expandedSurface ? 1 : 0.5);
               this.addWorldObject(chunk, sidewalkTexture);
             }
           }
@@ -1669,12 +1706,18 @@ export default class WorldChunkManager {
       this.addWorldObject(chunk, maskGraphics);
 
       const textureKey = "roof-pavers-v2";
-      if (this.scene.textures.exists(textureKey)) {
-        const sidewalkTexture = this.scene.add.tileSprite(
-          rect.minX, rect.minY,
-          this.chunkSize + 1, this.chunkSize + 1,
-          textureKey
-        ).setOrigin(0).setDepth(-2).setMask(sidewalkMask);
+      const expandedSurface = this.scene.textures.exists("exp-superficies");
+      if (expandedSurface || this.scene.textures.exists(textureKey)) {
+        const sidewalkTexture = expandedSurface
+          ? this.scene.add.tileSprite(
+              rect.minX, rect.minY, this.chunkSize + 1, this.chunkSize + 1,
+              "exp-superficies", "calcada_portuguesa"
+            )
+          : this.scene.add.tileSprite(
+              rect.minX, rect.minY, this.chunkSize + 1, this.chunkSize + 1,
+              textureKey
+            );
+        sidewalkTexture.setOrigin(0).setDepth(-2).setMask(sidewalkMask);
         sidewalkTexture.setTileScale(1, 1);
         sidewalkTexture.setTilePosition(rect.minX, rect.minY);
         this.addWorldObject(chunk, sidewalkTexture);
@@ -1702,7 +1745,35 @@ export default class WorldChunkManager {
     }
 
     // O asfalto Ã© desenhado acima da textura da calÃ§ada, inclusive nos cruzamentos.
-    const g = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(0));
+    const useAsphaltTexture = this.scene.textures.exists("exp-superficies");
+    if (useAsphaltTexture) {
+      const roadMaskGraphics = this.scene.add.graphics().setDepth(-1);
+      for (const item of record.roads) {
+        const width = (item.feature.width_m || 7) * PPM;
+        roadMaskGraphics.lineStyle(width, 0xffffff, 1);
+        for (const line of item.lines) {
+          if (line.length < 2) continue;
+          roadMaskGraphics.beginPath();
+          roadMaskGraphics.moveTo(line[0].x, line[0].y);
+          for (let i = 1; i < line.length; i++) roadMaskGraphics.lineTo(line[i].x, line[i].y);
+          roadMaskGraphics.strokePath();
+        }
+      }
+      roadMaskGraphics.setVisible(false);
+      const roadMask = roadMaskGraphics.createGeometryMask();
+      this.addWorldObject(chunk, roadMaskGraphics);
+      const asphalt = this.scene.add.tileSprite(
+        rect.minX, rect.minY, this.chunkSize + 1, this.chunkSize + 1,
+        "exp-superficies", "asfalto_liso"
+      ).setOrigin(0).setDepth(0).setMask(roadMask);
+      asphalt.setTileScale(1, 1);
+      asphalt.setTilePosition(rect.minX, rect.minY);
+      this.addWorldObject(chunk, asphalt);
+    }
+
+    const g = this.addWorldObject(
+      chunk, this.scene.add.graphics().setDepth(useAsphaltTexture ? 1 : 0)
+    );
     for (const item of record.roads) {
       const width = (item.feature.width_m || 7) * PPM;
       const sidewalkMeters = this.getSidewalkWidthMeters(item);
@@ -1717,7 +1788,7 @@ export default class WorldChunkManager {
       for (const line of item.lines) {
         this.drawRoadStroke(g, line, roadRect, width + 9, 0x8c977e, 0.92);
         this.drawRoadStroke(g, line, roadRect, width + 3, 0x39423e, 1);
-        this.drawRoadStroke(g, line, roadRect, width, 0x515753, 1);
+        if (!useAsphaltTexture) this.drawRoadStroke(g, line, roadRect, width, 0x515753, 1);
 
         if (["primary", "secondary", "tertiary"].includes(item.feature.highway)) {
           g.lineStyle(2, 0xc9bd8c, 0.42);
@@ -1963,21 +2034,135 @@ export default class WorldChunkManager {
 
   drawTrees(chunk, record) {
     if (!record.trees.length) return; // record.trees já exclui as árvores ocultas/removidas
-    const g = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(45), "foliage");
+    const scene = this.scene;
+    const catalog = scene.cache?.json?.get("exp-asset-catalog") || [];
+    const spriteAtlas = scene.textures.exists("exp-vegetacao") && catalog.length > 0;
+    const fallback = spriteAtlas ? null :
+      this.addWorldObject(chunk, scene.add.graphics().setDepth(45), "foliage");
+
     for (const item of record.trees) {
       const p = item.point;
-      const radius = item.radius;
       const seed = item.seed;
-      g.fillStyle(0x1d2d21, 0.48);
-      g.fillEllipse(p.x + 3, p.y + 7, radius * 2.3, radius * 1.25);
-      g.fillStyle(0x654a30, 1);
-      g.fillRect(p.x - 2, p.y + 2, 4, 12);
-      g.fillStyle(seed % 2 ? 0x315d38 : 0x386c3e, 1);
-      g.fillCircle(p.x, p.y - 4, radius);
-      g.fillStyle(0x60904e, 0.9);
-      g.fillCircle(p.x - 4, p.y - 7, Math.max(4, radius * 0.55));
-      g.fillStyle(0x87a65c, 0.68);
-      g.fillRect(p.x - 4, p.y - 12, 4, 3);
+      if (spriteAtlas) {
+        const spriteId = treeSpriteForSeed(seed, false);
+        const meta = getAssetMeta(catalog, spriteId);
+        const sprite = scene.add.image(p.x, p.y, "exp-vegetacao", spriteId)
+          .setOrigin(...getAssetOrigin(meta, [0.5, 0.94]))
+          .setDepth(45);
+        this.addWorldObject(chunk, sprite, "foliage");
+        continue;
+      }
+
+      const radius = item.radius;
+      fallback.fillStyle(0x1d2d21, 0.48);
+      fallback.fillEllipse(p.x + 3, p.y + 7, radius * 2.3, radius * 1.25);
+      fallback.fillStyle(0x654a30, 1);
+      fallback.fillRect(p.x - 2, p.y + 2, 4, 12);
+      fallback.fillStyle(seed % 2 ? 0x315d38 : 0x386c3e, 1);
+      fallback.fillCircle(p.x, p.y - 4, radius);
+      fallback.fillStyle(0x60904e, 0.9);
+      fallback.fillCircle(p.x - 4, p.y - 7, Math.max(4, radius * 0.55));
+      fallback.fillStyle(0x87a65c, 0.68);
+      fallback.fillRect(p.x - 4, p.y - 12, 4, 3);
+    }
+  }
+
+  // Mobiliário e arborização determinísticos na faixa de calçada das vias reais.
+  // Os pontos são derivados das linhas OSM e pertencem a uma única chunk.
+  drawStreetProps(chunk, record, rect) {
+    const scene = this.scene;
+    if (!scene.textures.exists("exp-urbano") ||
+        !scene.textures.exists("exp-vegetacao")) return;
+    const catalog = scene.cache?.json?.get("exp-asset-catalog") || [];
+    if (!catalog.length) return;
+    const insideChunk = p => p.x >= rect.minX && p.x < rect.maxX &&
+      p.y >= rect.minY && p.y < rect.maxY;
+    const addSprite = (x, y, atlas, frame, depth, layer) => {
+      const meta = getAssetMeta(catalog, frame);
+      if (!meta) return null;
+      const sprite = scene.add.image(x, y, atlas, frame)
+        .setOrigin(...getAssetOrigin(meta))
+        .setDepth(depth);
+      return this.addWorldObject(chunk, sprite, layer);
+    };
+
+    for (const road of record.roads) {
+      const sidewalkMeters = this.getSidewalkWidthMeters(road);
+      if (sidewalkMeters <= 0) continue;
+      const feature = road.feature || {};
+      const highway = String(feature.highway || "").toLowerCase();
+      const name = String(feature.name || "").normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "").toLowerCase();
+      const majorRoad = /^(primary|secondary|tertiary)/.test(highway) ||
+        name.includes("avenida brasilia");
+      const spacing = majorRoad ? 560 : 760;
+      const roadWidth = (feature.width_m || 7) * PPM;
+      const sidewalkWidth = sidewalkMeters * PPM;
+
+      for (let lineIndex = 0; lineIndex < road.lines.length; lineIndex++) {
+        const line = road.lines[lineIndex];
+        let totalLength = 0;
+        for (let i = 0; i < line.length - 1; i++) {
+          totalLength += Math.hypot(
+            line[i + 1].x - line[i].x,
+            line[i + 1].y - line[i].y
+          );
+        }
+        if (totalLength < 300) continue;
+
+        let distance = Math.min(spacing / 2, totalLength * 0.35);
+        let placementIndex = 0;
+        while (distance < totalLength - 120) {
+          const sample = samplePolyline(line, distance);
+          if (!sample) break;
+          const { point, tangent } = sample;
+          const normal = { x: -tangent.y, y: tangent.x };
+          const seed = hash(
+            `${feature.id ?? feature.name ?? highway}:${lineIndex}:${placementIndex}`
+          );
+          const side = seed % 2 ? 1 : -1;
+          const offset = roadWidth / 2 + sidewalkWidth * 0.58;
+          const lampPoint = {
+            x: point.x + normal.x * offset * side,
+            y: point.y + normal.y * offset * side
+          };
+
+          if (insideChunk(lampPoint)) {
+            const lampId = majorRoad ? "post_light" : "post_power";
+            addSprite(lampPoint.x, lampPoint.y, "exp-urbano", lampId, 48, "urbanProps");
+          }
+
+          // Uma árvore a cada dois postes, no passeio oposto para não sobrepor o poste.
+          if (placementIndex % 2 === 0) {
+            const treePoint = {
+              x: point.x - normal.x * offset * side,
+              y: point.y - normal.y * offset * side
+            };
+            if (insideChunk(treePoint)) {
+              const treeId = modIds.tree(
+                `street:${feature.id ?? feature.name ?? highway}:${lineIndex}:${placementIndex}`
+              );
+              const radius = 6;
+              if (this.modRendered(treeId)) {
+                const spriteId = treeSpriteForSeed(seed, majorRoad);
+                addSprite(treePoint.x, treePoint.y, "exp-vegetacao", spriteId, 45, "foliage");
+              } else {
+                record.editorHidden.push({
+                  id: treeId, kind: "tree", point: treePoint, radius
+                });
+              }
+              if (this.modCollides(treeId, true)) {
+                record.collisions.push({
+                  key: treeId, x: treePoint.x, y: treePoint.y + 1, radius
+                });
+              }
+            }
+          }
+
+          placementIndex++;
+          distance += spacing + (seed % 121) - 60;
+        }
+      }
     }
   }
 

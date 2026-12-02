@@ -1,0 +1,422 @@
+{
+ "frames": {
+  "muro_alto_creme_cerca": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 34,
+    "h": 70
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 70
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 70
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.971
+   }
+  },
+  "muro_alto_branco_cerca": {
+   "frame": {
+    "x": 38,
+    "y": 2,
+    "w": 34,
+    "h": 70
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 70
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 70
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.971
+   }
+  },
+  "muro_alto_azul_cerca": {
+   "frame": {
+    "x": 74,
+    "y": 2,
+    "w": 34,
+    "h": 70
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 70
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 70
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.971
+   }
+  },
+  "pilar_portao_creme": {
+   "frame": {
+    "x": 110,
+    "y": 2,
+    "w": 18,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 64
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.969
+   }
+  },
+  "portao_garagem_correr_grade": {
+   "frame": {
+    "x": 130,
+    "y": 2,
+    "w": 74,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 74,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 74,
+    "h": 56
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.964
+   }
+  },
+  "portao_social_grade_preta": {
+   "frame": {
+    "x": 206,
+    "y": 2,
+    "w": 34,
+    "h": 54
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 54
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 54
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.963
+   }
+  },
+  "portao_social_grade_branca": {
+   "frame": {
+    "x": 242,
+    "y": 2,
+    "w": 34,
+    "h": 54
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 54
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 54
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.963
+   }
+  },
+  "portao_social_madeira": {
+   "frame": {
+    "x": 278,
+    "y": 2,
+    "w": 34,
+    "h": 54
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 54
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 54
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.963
+   }
+  },
+  "alambrado": {
+   "frame": {
+    "x": 314,
+    "y": 2,
+    "w": 34,
+    "h": 53
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 53
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 53
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.962
+   }
+  },
+  "grade_metal_preta": {
+   "frame": {
+    "x": 350,
+    "y": 2,
+    "w": 34,
+    "h": 49
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 49
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 49
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.959
+   }
+  },
+  "grade_metal_branca": {
+   "frame": {
+    "x": 386,
+    "y": 2,
+    "w": 34,
+    "h": 49
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 49
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 49
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.959
+   }
+  },
+  "muro_baixo_creme": {
+   "frame": {
+    "x": 422,
+    "y": 2,
+    "w": 34,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 42
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.952
+   }
+  },
+  "muro_baixo_branco": {
+   "frame": {
+    "x": 458,
+    "y": 2,
+    "w": 34,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 42
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.952
+   }
+  },
+  "muro_baixo_rosa": {
+   "frame": {
+    "x": 494,
+    "y": 2,
+    "w": 34,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 42
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.952
+   }
+  },
+  "muro_baixo_ocre": {
+   "frame": {
+    "x": 530,
+    "y": 2,
+    "w": 34,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 42
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.952
+   }
+  },
+  "muro_baixo_grafite": {
+   "frame": {
+    "x": 566,
+    "y": 2,
+    "w": 34,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 42
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.952
+   }
+  },
+  "cerca_madeira": {
+   "frame": {
+    "x": 602,
+    "y": 2,
+    "w": 34,
+    "h": 37
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 37
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 37
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.946
+   }
+  }
+ },
+ "meta": {
+  "app": "Pixelbolt + gerador Ara\u00e7atexas",
+  "image": "08_muros_cercas_portoes.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1024,
+   "h": 74
+  },
+  "scale": "1"
+ }
+}

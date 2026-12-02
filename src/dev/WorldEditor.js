@@ -16,7 +16,7 @@ import {
 import { ModeRegistry } from "./worldEditorModes.js";
 import { WorldEditorPanel } from "./worldEditorPanel.js";
 
-const DEFAULT_WORLD_MODS_VERSION = 2;
+const DEFAULT_WORLD_MODS_VERSION = 3;
 const COLOR = { selected: 0xffdf78, hover: 0x00e5ff, hidden: 0xff9f43, removed: 0xff4d4d, noCollision: 0xb28cff, ghost: 0x9aa6a0 };
 
 const view = cam => ({

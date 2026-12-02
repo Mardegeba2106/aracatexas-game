@@ -2,8 +2,1167 @@
   "format": "aracatexas-world-mods",
   "version": 1,
   "mapVersion": "7087b3cb9ade0ad2",
-  "savedAt": "2026-11-21T00:00:00.000Z",
-  "mods": {},
+  "savedAt": "2026-12-02T03:39:58.020Z",
+  "mods": {
+    "gate:lot_013724411a74:0": {
+      "removed": true
+    },
+    "gate:lot_01dcbf74d1ef_a:0": {
+      "removed": true
+    },
+    "gate:lot_029c5593e64e:0": {
+      "removed": true
+    },
+    "gate:lot_0762aa1809b2:0": {
+      "removed": true
+    },
+    "gate:lot_123f86435cee:0": {
+      "removed": true
+    },
+    "gate:lot_12bba3f3ffef:0": {
+      "removed": true
+    },
+    "gate:lot_17aa67b282e7:0": {
+      "removed": true
+    },
+    "gate:lot_1c004a50f72a:0": {
+      "removed": true
+    },
+    "gate:lot_1c95862fc27c:0": {
+      "removed": true
+    },
+    "gate:lot_1ef77089cb38:0": {
+      "removed": true
+    },
+    "gate:lot_2027562d4055:0": {
+      "removed": true
+    },
+    "gate:lot_20e26083e014:0": {
+      "removed": true
+    },
+    "gate:lot_298821b8759f:0": {
+      "removed": true
+    },
+    "gate:lot_2b250f54fd67:0": {
+      "removed": true
+    },
+    "gate:lot_34f1525b3d55_a:0": {
+      "removed": true
+    },
+    "gate:lot_40bde64bc409:0": {
+      "removed": true
+    },
+    "gate:lot_4331557f5c6b:0": {
+      "removed": true
+    },
+    "gate:lot_4a47abc1b5dd:0": {
+      "removed": true
+    },
+    "gate:lot_51e384fae3c0:0": {
+      "removed": true
+    },
+    "gate:lot_5928cb5eebc3_a:0": {
+      "removed": true
+    },
+    "gate:lot_5d277b229d01:0": {
+      "removed": true
+    },
+    "gate:lot_633d602354dd:0": {
+      "removed": true
+    },
+    "gate:lot_635e3f051f72:0": {
+      "removed": true
+    },
+    "gate:lot_640f0cb0cf5f:0": {
+      "removed": true
+    },
+    "gate:lot_6b7fc5470e99:0": {
+      "removed": true
+    },
+    "gate:lot_6cec7b13a849:0": {
+      "removed": true
+    },
+    "gate:lot_6d84e34a8b9d:0": {
+      "removed": true
+    },
+    "gate:lot_74016d9c9b48:0": {
+      "removed": true
+    },
+    "gate:lot_7a4ff32df954_b:0": {
+      "removed": true
+    },
+    "gate:lot_8389cac423fa:0": {
+      "removed": true
+    },
+    "gate:lot_89f375685afd:0": {
+      "removed": true
+    },
+    "gate:lot_8d2bb67cd146:0": {
+      "removed": true
+    },
+    "gate:lot_914ee526639b_b:0": {
+      "removed": true
+    },
+    "gate:lot_97603ea0fc95:0": {
+      "removed": true
+    },
+    "gate:lot_98c8cee44ea2:0": {
+      "removed": true
+    },
+    "gate:lot_9ae3625aa6a8:0": {
+      "removed": true
+    },
+    "gate:lot_a08b6341436d:0": {
+      "removed": true
+    },
+    "gate:lot_ab76b62834e6:0": {
+      "removed": true
+    },
+    "gate:lot_b62eaa11a612:0": {
+      "removed": true
+    },
+    "gate:lot_b9a4b92b48c9:0": {
+      "removed": true
+    },
+    "gate:lot_bd2da8354c37:0": {
+      "removed": true
+    },
+    "gate:lot_c0a17bf2bdba_a:0": {
+      "removed": true
+    },
+    "gate:lot_c3588ee8c8a1:0": {
+      "removed": true
+    },
+    "gate:lot_c73375bc53fd:0": {
+      "removed": true
+    },
+    "gate:lot_c9088a1e97e0:0": {
+      "removed": true
+    },
+    "gate:lot_c964637b6b70:0": {
+      "removed": true
+    },
+    "gate:lot_ca222cb9e0b2_a:0": {
+      "removed": true
+    },
+    "gate:lot_cc795ca68309:0": {
+      "removed": true
+    },
+    "gate:lot_d404287a51a3:0": {
+      "removed": true
+    },
+    "gate:lot_d5c66e3d50a9:0": {
+      "removed": true
+    },
+    "gate:lot_d60a823b1458:0": {
+      "removed": true
+    },
+    "gate:lot_d62c292e7290:0": {
+      "removed": true
+    },
+    "gate:lot_d783d3d0a182:0": {
+      "removed": true
+    },
+    "gate:lot_ddf976d9473d:0": {
+      "removed": true
+    },
+    "gate:lot_e03036769596:0": {
+      "removed": true
+    },
+    "gate:lot_e35395321b09:0": {
+      "removed": true
+    },
+    "gate:lot_e3b5dde751ed:0": {
+      "removed": true
+    },
+    "gate:lot_e3d0c09de4b1:0": {
+      "removed": true
+    },
+    "gate:lot_e5c31d17a01b:0": {
+      "removed": true
+    },
+    "gate:lot_e5c948a6125e:0": {
+      "removed": true
+    },
+    "gate:lot_e7c61a075d70:0": {
+      "removed": true
+    },
+    "gate:lot_f41e76c4b3eb:0": {
+      "removed": true
+    },
+    "gate:lot_f59280ff1fd2_b:0": {
+      "removed": true
+    },
+    "house:lot_013724411a74:0": {
+      "removed": true
+    },
+    "house:lot_123f86435cee:0": {
+      "removed": true
+    },
+    "house:lot_1c95862fc27c:0": {
+      "removed": true
+    },
+    "house:lot_20e26083e014:0": {
+      "removed": true
+    },
+    "house:lot_2b250f54fd67:0": {
+      "removed": true
+    },
+    "house:lot_34f1525b3d55_a:0": {
+      "removed": true
+    },
+    "house:lot_51e384fae3c0:0": {
+      "removed": true
+    },
+    "house:lot_5928cb5eebc3_a:0": {
+      "removed": true
+    },
+    "house:lot_633d602354dd:0": {
+      "removed": true
+    },
+    "house:lot_635e3f051f72:0": {
+      "removed": true
+    },
+    "house:lot_6b7fc5470e99:0": {
+      "removed": true
+    },
+    "house:lot_89f375685afd:0": {
+      "removed": true
+    },
+    "house:lot_8d2bb67cd146:0": {
+      "removed": true
+    },
+    "house:lot_914ee526639b_b:0": {
+      "removed": true
+    },
+    "house:lot_a08b6341436d:0": {
+      "removed": true
+    },
+    "house:lot_ab76b62834e6:0": {
+      "removed": true
+    },
+    "house:lot_b62eaa11a612:0": {
+      "removed": true
+    },
+    "house:lot_b9a4b92b48c9:0": {
+      "removed": true
+    },
+    "house:lot_c9088a1e97e0:0": {
+      "removed": true
+    },
+    "house:lot_e35395321b09:0": {
+      "removed": true
+    },
+    "house:lot_e3b5dde751ed:0": {
+      "removed": true
+    },
+    "house:lot_e5c31d17a01b:0": {
+      "removed": true
+    },
+    "house:lot_e5c948a6125e:0": {
+      "removed": true
+    },
+    "house:lot_e7c61a075d70:0": {
+      "removed": true
+    },
+    "wall:lot_013724411a74:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_013724411a74:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_013724411a74:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_01dcbf74d1ef_a:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_01dcbf74d1ef_a:0#0.1": {
+      "removed": true
+    },
+    "wall:lot_01dcbf74d1ef_a:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_01dcbf74d1ef_a:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_01dcbf74d1ef_a:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_01dcbf74d1ef_a:0#2.1": {
+      "removed": true
+    },
+    "wall:lot_01dcbf74d1ef_a:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_029c5593e64e:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_029c5593e64e:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_029c5593e64e:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_029c5593e64e:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_029c5593e64e:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_0762aa1809b2:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_0762aa1809b2:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_0762aa1809b2:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_0762aa1809b2:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_123f86435cee:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_123f86435cee:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_123f86435cee:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_123f86435cee:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_123f86435cee:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_12bba3f3ffef:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_12bba3f3ffef:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_12bba3f3ffef:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_12bba3f3ffef:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_12bba3f3ffef:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_17aa67b282e7:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_17aa67b282e7:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_17aa67b282e7:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_17aa67b282e7:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_17aa67b282e7:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_1c004a50f72a:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_1c004a50f72a:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_1c004a50f72a:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_1c004a50f72a:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_1c004a50f72a:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_1c95862fc27c:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_1c95862fc27c:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_1c95862fc27c:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_1c95862fc27c:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_1ef77089cb38:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_1ef77089cb38:0#0.1": {
+      "removed": true
+    },
+    "wall:lot_1ef77089cb38:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_1ef77089cb38:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_1ef77089cb38:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_2027562d4055:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_2027562d4055:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_2027562d4055:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_2027562d4055:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_2027562d4055:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_2027562d4055:0#4.1": {
+      "removed": true
+    },
+    "wall:lot_20e26083e014:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_20e26083e014:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_20e26083e014:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_20e26083e014:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_20e26083e014:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_298821b8759f:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_298821b8759f:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_298821b8759f:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_298821b8759f:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_298821b8759f:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_298821b8759f:0#4.1": {
+      "removed": true
+    },
+    "wall:lot_2b250f54fd67:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_2b250f54fd67:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_2b250f54fd67:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_2b250f54fd67:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_2b250f54fd67:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_34f1525b3d55_a:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_34f1525b3d55_a:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_34f1525b3d55_a:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_34f1525b3d55_a:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_34f1525b3d55_a:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_3d52bd1ed8b5:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_3d52bd1ed8b5:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_3d52bd1ed8b5:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_3d52bd1ed8b5:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_3d52bd1ed8b5:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_40bde64bc409:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_40bde64bc409:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_40bde64bc409:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_40bde64bc409:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_4331557f5c6b:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_4331557f5c6b:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_4331557f5c6b:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_4331557f5c6b:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_4331557f5c6b:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_4a47abc1b5dd:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_4a47abc1b5dd:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_4a47abc1b5dd:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_4a47abc1b5dd:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_4a47abc1b5dd:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_51e384fae3c0:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_51e384fae3c0:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_51e384fae3c0:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_51e384fae3c0:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_51e384fae3c0:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_5928cb5eebc3_a:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_5928cb5eebc3_a:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_5928cb5eebc3_a:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_5928cb5eebc3_a:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_5d277b229d01:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_5d277b229d01:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_5d277b229d01:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_5d277b229d01:0#4.1": {
+      "removed": true
+    },
+    "wall:lot_633d602354dd:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_633d602354dd:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_633d602354dd:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_633d602354dd:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_633d602354dd:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_635e3f051f72:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_635e3f051f72:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_635e3f051f72:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_640f0cb0cf5f:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_640f0cb0cf5f:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_640f0cb0cf5f:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_640f0cb0cf5f:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_640f0cb0cf5f:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_640f0cb0cf5f:0#4.1": {
+      "removed": true
+    },
+    "wall:lot_6b7fc5470e99:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_6b7fc5470e99:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_6b7fc5470e99:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_6b7fc5470e99:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_6cec7b13a849:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_6cec7b13a849:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_6cec7b13a849:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_6cec7b13a849:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_6cec7b13a849:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_6d84e34a8b9d:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_6d84e34a8b9d:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_6d84e34a8b9d:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_74016d9c9b48:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_74016d9c9b48:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_74016d9c9b48:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_74016d9c9b48:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_74016d9c9b48:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_7a4ff32df954_b:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_7a4ff32df954_b:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_7a4ff32df954_b:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_7a4ff32df954_b:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_7a4ff32df954_b:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_8389cac423fa:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_8389cac423fa:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_8389cac423fa:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_8389cac423fa:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_897986ee4290:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_897986ee4290:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_89f375685afd:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_89f375685afd:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_89f375685afd:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_89f375685afd:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_89f375685afd:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_8d2bb67cd146:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_8d2bb67cd146:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_8d2bb67cd146:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_8d2bb67cd146:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_8d2bb67cd146:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_8d993418f12e:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_8d993418f12e:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_8d993418f12e:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_8d993418f12e:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_8d993418f12e:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_905876738327:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_905876738327:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_905876738327:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_914ee526639b_b:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_914ee526639b_b:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_914ee526639b_b:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_914ee526639b_b:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_914ee526639b_b:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_97603ea0fc95:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_97603ea0fc95:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_97603ea0fc95:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_97603ea0fc95:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_97603ea0fc95:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_98c8cee44ea2:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_98c8cee44ea2:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_98c8cee44ea2:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_98c8cee44ea2:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_9ae3625aa6a8:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_9ae3625aa6a8:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_9ae3625aa6a8:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_9ae3625aa6a8:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_9ae3625aa6a8:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_a08b6341436d:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_a08b6341436d:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_a08b6341436d:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_a08b6341436d:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_ab76b62834e6:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_ab76b62834e6:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_ab76b62834e6:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_ab76b62834e6:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_b62eaa11a612:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_b62eaa11a612:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_b62eaa11a612:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_b62eaa11a612:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_b62eaa11a612:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_b9a4b92b48c9:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_b9a4b92b48c9:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_b9a4b92b48c9:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_b9a4b92b48c9:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_b9a4b92b48c9:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_bd2da8354c37:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_bd2da8354c37:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_bd2da8354c37:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_bd2da8354c37:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_c0a17bf2bdba_a:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_c0a17bf2bdba_a:0#0.1": {
+      "removed": true
+    },
+    "wall:lot_c0a17bf2bdba_a:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_c0a17bf2bdba_a:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_c0a17bf2bdba_a:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_c0a17bf2bdba_a:0#2.1": {
+      "removed": true
+    },
+    "wall:lot_c0a17bf2bdba_a:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_c3588ee8c8a1:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_c3588ee8c8a1:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_c3588ee8c8a1:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_c3588ee8c8a1:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_c3588ee8c8a1:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_c3588ee8c8a1:0#4.1": {
+      "removed": true
+    },
+    "wall:lot_c73375bc53fd:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_c73375bc53fd:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_c73375bc53fd:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_c73375bc53fd:0#4.1": {
+      "removed": true
+    },
+    "wall:lot_c7df144853c4:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_c9088a1e97e0:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_c9088a1e97e0:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_c9088a1e97e0:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_c9088a1e97e0:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_c9088a1e97e0:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_c964637b6b70:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_c964637b6b70:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_c964637b6b70:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_c964637b6b70:0#2.1": {
+      "removed": true
+    },
+    "wall:lot_c964637b6b70:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_ca222cb9e0b2_a:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_ca222cb9e0b2_a:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_ca222cb9e0b2_a:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_ca222cb9e0b2_a:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_cc795ca68309:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_cc795ca68309:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_cc795ca68309:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_cc795ca68309:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_d404287a51a3:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_d404287a51a3:0#0.1": {
+      "removed": true
+    },
+    "wall:lot_d404287a51a3:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_d404287a51a3:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_d404287a51a3:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_d5c66e3d50a9:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_d5c66e3d50a9:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_d5c66e3d50a9:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_d60a823b1458:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_d60a823b1458:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_d60a823b1458:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_d60a823b1458:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_d60a823b1458:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_d60a823b1458:0#4.1": {
+      "removed": true
+    },
+    "wall:lot_d62c292e7290:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_d62c292e7290:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_d62c292e7290:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_d62c292e7290:0#4.0": {
+      "removed": true
+    },
+    "wall:lot_d62c292e7290:0#4.1": {
+      "removed": true
+    },
+    "wall:lot_d783d3d0a182:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_d783d3d0a182:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_d783d3d0a182:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_d783d3d0a182:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_ddf976d9473d:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_ddf976d9473d:0#0.1": {
+      "removed": true
+    },
+    "wall:lot_ddf976d9473d:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_e03036769596:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_e03036769596:0#1.1": {
+      "removed": true
+    },
+    "wall:lot_e03036769596:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_e35395321b09:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_e35395321b09:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_e35395321b09:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_e3b5dde751ed:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_e3d0c09de4b1:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_e3d0c09de4b1:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_e3d0c09de4b1:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_e3d0c09de4b1:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_e5c31d17a01b:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_e5c31d17a01b:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_e5c31d17a01b:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_e5c948a6125e:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_e5c948a6125e:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_e7c61a075d70:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_e7c61a075d70:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_e7c61a075d70:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_e7c61a075d70:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_f41e76c4b3eb:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_f41e76c4b3eb:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_f41e76c4b3eb:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_f41e76c4b3eb:0#3.1": {
+      "removed": true
+    },
+    "wall:lot_f59280ff1fd2_b:0#0.0": {
+      "removed": true
+    },
+    "wall:lot_f59280ff1fd2_b:0#1.0": {
+      "removed": true
+    },
+    "wall:lot_f59280ff1fd2_b:0#2.0": {
+      "removed": true
+    },
+    "wall:lot_f59280ff1fd2_b:0#3.0": {
+      "removed": true
+    },
+    "wall:lot_f59280ff1fd2_b:0#3.1": {
+      "removed": true
+    }
+  },
   "added": [],
-  "defaultsVersion": 2
+  "defaultsVersion": 3
 }

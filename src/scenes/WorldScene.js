@@ -99,6 +99,28 @@ export default class WorldScene extends Phaser.Scene {
     this.load.image("roof-pavers-v2",
       assetUrl("assets/environment/residential-v2/textures/tiles/sidewalk_pavers_tileable.png"));
 
+    // Biblioteca de expansão visual. Os atlas preservam os pivôs do catálogo;
+    // a integração usa sprites individuais por lote/objeto, não um atlas gigante no mapa.
+    const visualBase = "assets/environment/expansao-visual/";
+    this.load.json("exp-asset-catalog", assetUrl(visualBase + "catalogo.json"));
+    for (const [key, folder] of [
+      ["exp-construcoes", "01_construcoes"],
+      ["exp-fachadas", "02_partes_fachada"],
+      ["exp-paredes", "03_texturas_parede"],
+      ["exp-telhados", "04_texturas_telhado"],
+      ["exp-superficies", "05_superficies_chao"],
+      ["exp-vegetacao", "06_vegetacao"],
+      ["exp-urbano", "07_mobiliario_urbano"],
+      ["exp-muros", "08_muros_cercas_portoes"],
+      ["exp-veiculos", "09_veiculos"]
+    ]) {
+      this.load.atlas(
+        key,
+        assetUrl(visualBase + "atlas/" + folder + ".png"),
+        assetUrl(visualBase + "atlas/" + folder + ".json")
+      );
+    }
+
     // Complete top-down residential compositions. The angled-front references
     // stay out of this scene because the game camera is top-down.
   }

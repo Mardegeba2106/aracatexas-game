@@ -1,0 +1,278 @@
+{
+ "frames": {
+  "tree_palm": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 95,
+    "h": 130
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 95,
+    "h": 130
+   },
+   "sourceSize": {
+    "w": 95,
+    "h": 130
+   },
+   "pivot": {
+    "x": 0.495,
+    "y": 0.954
+   }
+  },
+  "tree_mango": {
+   "frame": {
+    "x": 99,
+    "y": 2,
+    "w": 94,
+    "h": 118
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 118
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 118
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.932
+   }
+  },
+  "tree_ipe_amarelo": {
+   "frame": {
+    "x": 195,
+    "y": 2,
+    "w": 74,
+    "h": 109
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 74,
+    "h": 109
+   },
+   "sourceSize": {
+    "w": 74,
+    "h": 109
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.936
+   }
+  },
+  "tree_ipe_rosa": {
+   "frame": {
+    "x": 271,
+    "y": 2,
+    "w": 74,
+    "h": 109
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 74,
+    "h": 109
+   },
+   "sourceSize": {
+    "w": 74,
+    "h": 109
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.936
+   }
+  },
+  "tree_small": {
+   "frame": {
+    "x": 347,
+    "y": 2,
+    "w": 52,
+    "h": 71
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 52,
+    "h": 71
+   },
+   "sourceSize": {
+    "w": 52,
+    "h": 71
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.915
+   }
+  },
+  "banana": {
+   "frame": {
+    "x": 401,
+    "y": 2,
+    "w": 65,
+    "h": 53
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 53
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 53
+   },
+   "pivot": {
+    "x": 0.492,
+    "y": 0.906
+   }
+  },
+  "hedge_cerca_viva_32": {
+   "frame": {
+    "x": 468,
+    "y": 2,
+    "w": 34,
+    "h": 31
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 31
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 31
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.935
+   }
+  },
+  "bush_pequeno": {
+   "frame": {
+    "x": 504,
+    "y": 2,
+    "w": 34,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 30
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.833
+   }
+  },
+  "bush_grande": {
+   "frame": {
+    "x": 540,
+    "y": 2,
+    "w": 44,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 44,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 44,
+    "h": 30
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.833
+   }
+  },
+  "pot_plant": {
+   "frame": {
+    "x": 586,
+    "y": 2,
+    "w": 24,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 30
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.933
+   }
+  },
+  "flowerbed_canteiro_48": {
+   "frame": {
+    "x": 612,
+    "y": 2,
+    "w": 50,
+    "h": 23
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 23
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 23
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.913
+   }
+  }
+ },
+ "meta": {
+  "app": "Pixelbolt + gerador Ara\u00e7atexas",
+  "image": "06_vegetacao.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1024,
+   "h": 134
+  },
+  "scale": "1"
+ }
+}

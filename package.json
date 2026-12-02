@@ -20,7 +20,8 @@
                     "test:editor":  "node scripts/test_world_editor.mjs",
                     "test:editor:ui":  "node scripts/test_world_editor_ui.mjs",
                     "test:e2e":  "node scripts/e2e_dev_tools.mjs",
-                    "test:houses":  "node scripts/test_house_spec.mjs && node scripts/test_house_faces.mjs && node scripts/test_house_quads.mjs"
+                    "test:houses":  "node scripts/test_house_spec.mjs && node scripts/test_house_faces.mjs && node scripts/test_house_quads.mjs",
+                    "test:environment-assets":  "node scripts/test_environment_assets.mjs"
                 },
     "dependencies":  {
                          "phaser":  "3.90.0"

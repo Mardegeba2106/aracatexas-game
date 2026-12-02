@@ -1,0 +1,582 @@
+{
+ "problemas": [],
+ "cores_por_asset": {
+  "casa_popular_ceramica": 24,
+  "casa_popular_rosa_ceramica": 27,
+  "casa_popular_metalica": 23,
+  "casa_com_garagem": 23,
+  "casa_moderna": 27,
+  "casa_com_varanda": 25,
+  "sobrado_ceramico": 28,
+  "sobrado_moderno": 26,
+  "garagem_avulsa": 17,
+  "predio_residencial_4_andares": 23,
+  "predio_residencial_3_andares": 23,
+  "comercio_padaria": 27,
+  "comercio_mercadinho": 28,
+  "comercio_farmacia": 26,
+  "comercio_lanchonete": 26,
+  "comercio_galpao": 24,
+  "comercio_oficina": 21,
+  "janela_correr": 8,
+  "janela_correr_larga": 8,
+  "janela_veneziana": 7,
+  "janela_grade": 7,
+  "janela_panoramica": 6,
+  "janela_basculante": 6,
+  "porta_madeira": 7,
+  "porta_vidro": 7,
+  "porta_branca": 9,
+  "porta_loja_dupla": 7,
+  "portao_basculante_cinza": 7,
+  "portao_basculante_madeira": 8,
+  "portao_enrolar": 5,
+  "portao_grade_social": 4,
+  "vitrine_loja": 12,
+  "vitrine_mercado": 11,
+  "vitrine_variedades": 12,
+  "toldo_vermelho_branco": 4,
+  "toldo_azul_branco": 4,
+  "toldo_verde_branco": 4,
+  "toldo_amarelo_vermelho": 4,
+  "guarda_corpo_sacada": 3,
+  "degrau_entrada": 4,
+  "parede_reboco_rosa": 5,
+  "parede_reboco_ocre": 5,
+  "parede_reboco_verde_agua": 5,
+  "parede_reboco_grafite": 3,
+  "parede_reboco_azul": 5,
+  "parede_reboco_terracota": 5,
+  "parede_tijolo_aparente": 6,
+  "parede_madeira_ripada": 6,
+  "parede_concreto_aparente": 5,
+  "parede_pedra_sao_tome": 6,
+  "parede_pastilha_azulejo": 6,
+  "parede_cobogo": 7,
+  "telha_ceramica_laranja": 4,
+  "telha_ceramica_sombra": 3,
+  "telha_ceramica_escura": 4,
+  "telha_ceramica_cinza": 4,
+  "telha_fibrocimento": 4,
+  "telha_metalica_vermelha": 3,
+  "telha_metalica_cinza": 3,
+  "laje_concreto": 3,
+  "telha_shingle_cinza": 4,
+  "calcada_concreto": 4,
+  "calcada_portuguesa": 2,
+  "piso_tatil": 2,
+  "piso_intertravado": 4,
+  "paralelepipedo": 3,
+  "asfalto_liso": 3,
+  "asfalto_trincado": 4,
+  "asfalto_faixa_pedestre": 5,
+  "asfalto_linha_central": 4,
+  "terra_batida": 3,
+  "grama_florida": 7,
+  "grama_seca": 3,
+  "areia_clara": 3,
+  "boca_de_lobo": 2,
+  "alambrado": 5,
+  "banana": 10,
+  "bench": 7,
+  "bike_rack": 4,
+  "billboard": 8,
+  "bin_street": 5,
+  "bus_stop": 12,
+  "bush_pequeno": 5,
+  "bush_grande": 5,
+  "cerca_madeira": 5,
+  "cone": 4,
+  "dumpster": 4,
+  "flowerbed_canteiro_48": 11,
+  "grade_metal_preta": 7,
+  "grade_metal_branca": 7,
+  "hedge_cerca_viva_32": 5,
+  "hydrant": 5,
+  "mailbox": 6,
+  "muro_alto_creme_cerca": 8,
+  "muro_alto_branco_cerca": 8,
+  "muro_alto_azul_cerca": 8,
+  "muro_baixo_creme": 6,
+  "muro_baixo_branco": 6,
+  "muro_baixo_rosa": 6,
+  "muro_baixo_ocre": 6,
+  "muro_baixo_grafite": 4,
+  "newsstand": 16,
+  "payphone": 8,
+  "pilar_portao_creme": 8,
+  "planter_box": 9,
+  "popcorn": 10,
+  "portao_garagem_correr_grade": 5,
+  "portao_social_grade_preta": 4,
+  "portao_social_grade_branca": 4,
+  "portao_social_madeira": 6,
+  "post_light": 6,
+  "post_power": 11,
+  "pot_plant": 9,
+  "sign_noparking": 6,
+  "sign_speed_40": 5,
+  "sign_speed_60": 5,
+  "sign_stop": 6,
+  "sign_street_av_brasil": 6,
+  "sign_street_rua_generica": 6,
+  "table_set": 6,
+  "traffic_light": 9,
+  "tree_ipe_amarelo": 8,
+  "tree_ipe_rosa": 9,
+  "tree_mango": 8,
+  "tree_palm": 9,
+  "tree_small": 10,
+  "umbrella": 6,
+  "water_fountain": 7,
+  "hatch_vermelho_E": 13,
+  "hatch_vermelho_W": 13,
+  "hatch_vermelho_S": 11,
+  "hatch_vermelho_N": 8,
+  "hatch_azul_E": 14,
+  "hatch_azul_W": 14,
+  "hatch_azul_S": 11,
+  "hatch_azul_N": 9,
+  "hatch_verde_E": 14,
+  "hatch_verde_W": 14,
+  "hatch_verde_S": 11,
+  "hatch_verde_N": 9,
+  "sedan_azul_E": 14,
+  "sedan_azul_W": 14,
+  "sedan_azul_S": 11,
+  "sedan_azul_N": 9,
+  "sedan_branco_E": 14,
+  "sedan_branco_W": 14,
+  "sedan_branco_S": 11,
+  "sedan_branco_N": 8,
+  "picape_verde_E": 14,
+  "picape_verde_W": 14,
+  "picape_verde_S": 11,
+  "picape_verde_N": 9,
+  "kombi_E": 14,
+  "kombi_W": 14,
+  "kombi_S": 11,
+  "kombi_N": 8,
+  "viatura_E": 15,
+  "viatura_W": 15,
+  "viatura_S": 13,
+  "viatura_N": 9,
+  "taxi_E": 14,
+  "taxi_W": 14,
+  "taxi_S": 10,
+  "taxi_N": 9,
+  "ambulancia_E": 14,
+  "ambulancia_W": 14,
+  "ambulancia_S": 11,
+  "ambulancia_N": 8,
+  "moto_E": 11,
+  "moto_W": 11,
+  "bicicleta_E": 5,
+  "bicicleta_W": 5,
+  "onibus_E": 17,
+  "onibus_W": 17,
+  "caminhao_E": 10,
+  "caminhao_W": 10
+ },
+ "emendas": [
+  [
+   "parede_reboco_rosa",
+   "x",
+   6.3,
+   9.1,
+   "OK"
+  ],
+  [
+   "parede_reboco_ocre",
+   "x",
+   5.1,
+   9.9,
+   "OK"
+  ],
+  [
+   "parede_reboco_verde_agua",
+   "x",
+   9.6,
+   10.9,
+   "OK"
+  ],
+  [
+   "parede_reboco_grafite",
+   "x",
+   2.9,
+   7.0,
+   "OK"
+  ],
+  [
+   "parede_reboco_azul",
+   "x",
+   3.7,
+   12.4,
+   "OK"
+  ],
+  [
+   "parede_reboco_terracota",
+   "x",
+   4.8,
+   8.3,
+   "OK"
+  ],
+  [
+   "parede_tijolo_aparente",
+   "x",
+   29.1,
+   41.3,
+   "OK"
+  ],
+  [
+   "parede_madeira_ripada",
+   "x",
+   3.2,
+   8.5,
+   "OK"
+  ],
+  [
+   "parede_concreto_aparente",
+   "x",
+   5.1,
+   32.4,
+   "OK"
+  ],
+  [
+   "parede_pedra_sao_tome",
+   "x",
+   38.7,
+   42.2,
+   "OK"
+  ],
+  [
+   "parede_pastilha_azulejo",
+   "x",
+   41.7,
+   48.3,
+   "OK"
+  ],
+  [
+   "parede_cobogo",
+   "x",
+   19.2,
+   38.3,
+   "OK"
+  ],
+  [
+   "telha_ceramica_laranja",
+   "x",
+   26.2,
+   40.8,
+   "OK"
+  ],
+  [
+   "telha_ceramica_laranja",
+   "y",
+   26.5,
+   22.8,
+   "OK"
+  ],
+  [
+   "telha_ceramica_sombra",
+   "x",
+   23.4,
+   33.6,
+   "OK"
+  ],
+  [
+   "telha_ceramica_sombra",
+   "y",
+   20.1,
+   16.9,
+   "OK"
+  ],
+  [
+   "telha_ceramica_escura",
+   "x",
+   23.1,
+   28.4,
+   "OK"
+  ],
+  [
+   "telha_ceramica_escura",
+   "y",
+   19.6,
+   18.1,
+   "OK"
+  ],
+  [
+   "telha_ceramica_cinza",
+   "x",
+   26.3,
+   37.7,
+   "OK"
+  ],
+  [
+   "telha_ceramica_cinza",
+   "y",
+   24.4,
+   22.9,
+   "OK"
+  ],
+  [
+   "telha_fibrocimento",
+   "x",
+   23.6,
+   28.4,
+   "OK"
+  ],
+  [
+   "telha_fibrocimento",
+   "y",
+   60.8,
+   60.8,
+   "OK"
+  ],
+  [
+   "telha_metalica_vermelha",
+   "x",
+   26.7,
+   52.0,
+   "OK"
+  ],
+  [
+   "telha_metalica_vermelha",
+   "y",
+   0.0,
+   0.0,
+   "OK"
+  ],
+  [
+   "telha_metalica_cinza",
+   "x",
+   29.3,
+   64.7,
+   "OK"
+  ],
+  [
+   "telha_metalica_cinza",
+   "y",
+   0.0,
+   0.0,
+   "OK"
+  ],
+  [
+   "laje_concreto",
+   "x",
+   5.7,
+   8.1,
+   "OK"
+  ],
+  [
+   "laje_concreto",
+   "y",
+   5.0,
+   10.0,
+   "OK"
+  ],
+  [
+   "telha_shingle_cinza",
+   "x",
+   8.6,
+   8.6,
+   "OK"
+  ],
+  [
+   "telha_shingle_cinza",
+   "y",
+   37.8,
+   48.0,
+   "OK"
+  ],
+  [
+   "calcada_concreto",
+   "x",
+   48.5,
+   48.5,
+   "OK"
+  ],
+  [
+   "calcada_concreto",
+   "y",
+   47.8,
+   48.8,
+   "OK"
+  ],
+  [
+   "calcada_portuguesa",
+   "x",
+   201.7,
+   201.7,
+   "OK"
+  ],
+  [
+   "calcada_portuguesa",
+   "y",
+   201.7,
+   201.7,
+   "OK"
+  ],
+  [
+   "piso_tatil",
+   "x",
+   0.0,
+   14.3,
+   "OK"
+  ],
+  [
+   "piso_tatil",
+   "y",
+   0.0,
+   14.3,
+   "OK"
+  ],
+  [
+   "piso_intertravado",
+   "x",
+   27.5,
+   27.5,
+   "OK"
+  ],
+  [
+   "piso_intertravado",
+   "y",
+   58.9,
+   58.9,
+   "OK"
+  ],
+  [
+   "paralelepipedo",
+   "x",
+   25.2,
+   20.1,
+   "OK"
+  ],
+  [
+   "paralelepipedo",
+   "y",
+   32.2,
+   43.1,
+   "OK"
+  ],
+  [
+   "asfalto_liso",
+   "x",
+   6.6,
+   8.8,
+   "OK"
+  ],
+  [
+   "asfalto_liso",
+   "y",
+   5.0,
+   8.8,
+   "OK"
+  ],
+  [
+   "asfalto_trincado",
+   "x",
+   10.2,
+   11.4,
+   "OK"
+  ],
+  [
+   "asfalto_trincado",
+   "y",
+   5.5,
+   10.4,
+   "OK"
+  ],
+  [
+   "asfalto_faixa_pedestre",
+   "x",
+   6.6,
+   125.3,
+   "OK"
+  ],
+  [
+   "asfalto_linha_central",
+   "x",
+   6.6,
+   52.2,
+   "OK"
+  ],
+  [
+   "asfalto_linha_central",
+   "y",
+   14.0,
+   13.5,
+   "OK"
+  ],
+  [
+   "terra_batida",
+   "x",
+   4.0,
+   8.0,
+   "OK"
+  ],
+  [
+   "terra_batida",
+   "y",
+   4.4,
+   12.5,
+   "OK"
+  ],
+  [
+   "grama_florida",
+   "x",
+   8.3,
+   19.9,
+   "OK"
+  ],
+  [
+   "grama_florida",
+   "y",
+   9.8,
+   18.3,
+   "OK"
+  ],
+  [
+   "grama_seca",
+   "x",
+   12.3,
+   14.1,
+   "OK"
+  ],
+  [
+   "grama_seca",
+   "y",
+   7.4,
+   14.2,
+   "OK"
+  ],
+  [
+   "areia_clara",
+   "x",
+   6.0,
+   13.6,
+   "OK"
+  ],
+  [
+   "areia_clara",
+   "y",
+   7.9,
+   13.2,
+   "OK"
+  ],
+  [
+   "boca_de_lobo",
+   "x",
+   60.0,
+   60.0,
+   "OK"
+  ],
+  [
+   "boca_de_lobo",
+   "y",
+   0.0,
+   0.0,
+   "OK"
+  ]
+ ]
+}

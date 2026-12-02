@@ -47,6 +47,7 @@ const layerVisible = (layer, level) => {
   if (layer === "houseBody") return level <= 2;
   if (layer === "houseFar") return level === 3;
   if (layer === "foliage") return level <= 1;
+  if (layer === "urbanProps") return level <= 1;
   return true;
 };
 

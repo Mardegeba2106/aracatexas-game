@@ -9,6 +9,7 @@ import { buildHouseSpec } from "./houseSpec.js";
 import { buildHouseFaces } from "./houseFaces.js";
 import { mixColor } from "../lotWalls.js";
 import { buildHouseQuads, packQuadStrip, roofColorOf, ATLAS_KEY } from "./houseQuads.js";
+import { chooseHouseSprite } from "../environmentAssets.js";
 const OUTLINE = 0x2b1c15;
 
 function scaled(pts, k) {
@@ -125,6 +126,12 @@ export default class HouseRenderer {
           continue;
         }
 
+        const catalog = m.scene.cache?.json?.get("exp-asset-catalog") || [];
+        const commercialLot = item.feature?.zone === "mixed" && spec.seed % 6 === 0;
+        const spriteAsset = catalog.length && m.scene.textures.exists("exp-construcoes")
+          ? chooseHouseSprite(spec, catalog, { commercial: commercialLot })
+          : null;
+
         if (!far) {
           far = m.addWorldObject(chunk, m.scene.add.graphics().setDepth(31), "houseFar");
           if (!tex) {
@@ -133,7 +140,23 @@ export default class HouseRenderer {
           }
         }
         const tg = performance.now();
-        if (tex) {
+        if (spriteAsset) {
+          const frontS = (spec.footprint.s0 + spec.footprint.s1) / 2;
+          const frontT = spec.footprint.t0;
+          const anchor = {
+            x: spec.frame.origin.x + spec.frame.u.x * frontS + spec.frame.v.x * frontT,
+            y: spec.frame.origin.y + spec.frame.u.y * frontS + spec.frame.v.y * frontT
+          };
+          const sprite = m.scene.add.image(
+            anchor.x, anchor.y, "exp-construcoes", spriteAsset.id
+          ).setOrigin(...spriteAsset.origin)
+            .setScale(spriteAsset.scaleX, spriteAsset.scaleY)
+            .setFlipX(spriteAsset.flipX)
+            .setDepth(31);
+          m.addWorldObject(chunk, sprite, "houseBody");
+          far.fillStyle(mixColor(roofColorOf(spec), 0.95), 1);
+          far.fillPoints(set.silhouette, true);
+        } else if (tex) {
           const q = buildHouseQuads(spec, set, tex.atlas);
           for (const x of q.body) bodyQ.push(x);
           for (const x of q.detail) detailQ.push(x);

@@ -65,7 +65,7 @@ try {
   if (!ready) throw new Error("World Editor não carregou.");
   const initial = await evaluate("({editorOpen:window.__araScene.devEditor.open,panelOpen:document.querySelector('.wed').classList.contains('open'),inspectorReady:Boolean(window.__araScene.devInspector),baselineCount:window.__araScene.devEditor.store.size})");
   if (initial.editorOpen || initial.panelOpen) throw new Error("Editor deveria iniciar fechado.");
-  if (initial.baselineCount !== 0) throw new Error("O mapa limpo deveria iniciar sem modificações antigas: " + initial.baselineCount);
+  if (initial.baselineCount !== 386) throw new Error("O baseline oficial deveria iniciar com 386 remoções: " + initial.baselineCount);
   const cleanMap = await evaluate("(() => { const m=window.__araScene.chunkManager; const chunks=[...m.loaded.values()]; return {buildings:chunks.reduce((n,c)=>n+(c.record?.buildings?.length||0),0), rendered:chunks.some(c=>c.buildingsRendered), collisions:window.__araScene.buildingCollision.length}; })()");
   if (cleanMap.buildings !== 0 || cleanMap.rendered || cleanMap.collisions !== 0) throw new Error("A camada antiga de edifícios ainda está ativa: " + JSON.stringify(cleanMap));
 

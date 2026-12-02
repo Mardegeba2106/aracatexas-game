@@ -1,0 +1,5358 @@
+[
+ {
+  "id": "casa_popular_ceramica",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/casa_popular",
+  "arquivo": "01_construcoes/casa_popular_ceramica.png",
+  "receita_pixelbolt": "recipes/01_construcoes/casa_popular_ceramica.pixelbolt.json",
+  "largura_px": 120,
+  "altura_px": 159,
+  "descricao": "Casa popular compacta, telhado cerâmico de duas águas, reboco creme.",
+  "ancora_px": [
+   60.0,
+   154
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.969
+  ],
+  "pegada_colisao_px": [
+   4,
+   58,
+   112,
+   96
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 25,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "casa_popular_rosa_ceramica",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/casa_popular",
+  "arquivo": "01_construcoes/casa_popular_rosa_ceramica.png",
+  "receita_pixelbolt": "recipes/01_construcoes/casa_popular_rosa_ceramica.pixelbolt.json",
+  "largura_px": 120,
+  "altura_px": 159,
+  "descricao": "Variante de reboco rosa da casa popular (mesma geometria).",
+  "ancora_px": [
+   60.0,
+   154
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.969
+  ],
+  "pegada_colisao_px": [
+   4,
+   58,
+   112,
+   96
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 28,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "casa_popular_metalica",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/casa_popular",
+  "arquivo": "01_construcoes/casa_popular_metalica.png",
+  "receita_pixelbolt": "recipes/01_construcoes/casa_popular_metalica.pixelbolt.json",
+  "largura_px": 104,
+  "altura_px": 151,
+  "descricao": "Casa popular com telhado metálico vermelho e janela gradeada.",
+  "ancora_px": [
+   52.0,
+   146
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.967
+  ],
+  "pegada_colisao_px": [
+   4,
+   58,
+   96,
+   88
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 24,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "casa_com_garagem",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/casa_media",
+  "arquivo": "01_construcoes/casa_com_garagem.png",
+  "receita_pixelbolt": "recipes/01_construcoes/casa_com_garagem.pixelbolt.json",
+  "largura_px": 160,
+  "altura_px": 175,
+  "descricao": "Casa residencial padrão com garagem coberta, telhado de quatro águas.",
+  "ancora_px": [
+   80.0,
+   170
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.971
+  ],
+  "pegada_colisao_px": [
+   4,
+   58,
+   152,
+   112
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 23,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "casa_moderna",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/casa_moderna",
+  "arquivo": "01_construcoes/casa_moderna.png",
+  "receita_pixelbolt": "recipes/01_construcoes/casa_moderna.pixelbolt.json",
+  "largura_px": 148,
+  "altura_px": 190,
+  "descricao": "Casa moderna com platibanda, painel de madeira, janelão e placas solares.",
+  "ancora_px": [
+   74.0,
+   185
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.974
+  ],
+  "pegada_colisao_px": [
+   2,
+   65,
+   144,
+   120
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 27,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "casa_com_varanda",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/casa_media",
+  "arquivo": "01_construcoes/casa_com_varanda.png",
+  "receita_pixelbolt": "recipes/01_construcoes/casa_com_varanda.pixelbolt.json",
+  "largura_px": 152,
+  "altura_px": 187,
+  "descricao": "Casa com varanda frontal coberta e colunas.",
+  "ancora_px": [
+   76.0,
+   186
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.995
+  ],
+  "pegada_colisao_px": [
+   4,
+   58,
+   144,
+   128
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 26,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "sobrado_ceramico",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/sobrado",
+  "arquivo": "01_construcoes/sobrado_ceramico.png",
+  "receita_pixelbolt": "recipes/01_construcoes/sobrado_ceramico.pixelbolt.json",
+  "largura_px": 128,
+  "altura_px": 215,
+  "descricao": "Sobrado de dois pavimentos com sacada central e telhado cerâmico.",
+  "ancora_px": [
+   64.0,
+   210
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.977
+  ],
+  "pegada_colisao_px": [
+   4,
+   106,
+   120,
+   104
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 29,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "sobrado_moderno",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/sobrado",
+  "arquivo": "01_construcoes/sobrado_moderno.png",
+  "receita_pixelbolt": "recipes/01_construcoes/sobrado_moderno.pixelbolt.json",
+  "largura_px": 138,
+  "altura_px": 228,
+  "descricao": "Sobrado moderno cinza com pavimento superior em balanço e laje plana.",
+  "ancora_px": [
+   69.0,
+   223
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.978
+  ],
+  "pegada_colisao_px": [
+   5,
+   111,
+   128,
+   112
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 26,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "garagem_avulsa",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/garagem",
+  "arquivo": "01_construcoes/garagem_avulsa.png",
+  "receita_pixelbolt": "recipes/01_construcoes/garagem_avulsa.pixelbolt.json",
+  "largura_px": 88,
+  "altura_px": 123,
+  "descricao": "Edícula/garagem avulsa com portão basculante e telhado de fibrocimento.",
+  "ancora_px": [
+   44.0,
+   122
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.992
+  ],
+  "pegada_colisao_px": [
+   4,
+   50,
+   80,
+   72
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 18,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "predio_residencial_4_andares",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/predio",
+  "arquivo": "01_construcoes/predio_residencial_4_andares.png",
+  "receita_pixelbolt": "recipes/01_construcoes/predio_residencial_4_andares.pixelbolt.json",
+  "largura_px": 164,
+  "altura_px": 330,
+  "descricao": "Prédio residencial de 4 pavimentos com sacadas, caixa d’água e entrada com marquise.",
+  "ancora_px": [
+   82.0,
+   325
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.985
+  ],
+  "pegada_colisao_px": [
+   2,
+   197,
+   160,
+   128
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 23,
+  "checagem_pixelbolt": "ok",
+  "pavimentos": 4
+ },
+ {
+  "id": "predio_residencial_3_andares",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/predio",
+  "arquivo": "01_construcoes/predio_residencial_3_andares.png",
+  "receita_pixelbolt": "recipes/01_construcoes/predio_residencial_3_andares.pixelbolt.json",
+  "largura_px": 136,
+  "altura_px": 263,
+  "descricao": "Prédio baixo de 3 pavimentos com telhado de quatro águas.",
+  "ancora_px": [
+   68.0,
+   258
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.981
+  ],
+  "pegada_colisao_px": [
+   4,
+   146,
+   128,
+   112
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 23,
+  "checagem_pixelbolt": "ok",
+  "pavimentos": 3
+ },
+ {
+  "id": "comercio_padaria",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/comercio",
+  "arquivo": "01_construcoes/comercio_padaria.png",
+  "receita_pixelbolt": "recipes/01_construcoes/comercio_padaria.pixelbolt.json",
+  "largura_px": 124,
+  "altura_px": 168,
+  "descricao": "Padaria com toldo listrado, vitrine e letreiro.",
+  "ancora_px": [
+   62.0,
+   163
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.97
+  ],
+  "pegada_colisao_px": [
+   2,
+   67,
+   120,
+   96
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 27,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "comercio_mercadinho",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/comercio",
+  "arquivo": "01_construcoes/comercio_mercadinho.png",
+  "receita_pixelbolt": "recipes/01_construcoes/comercio_mercadinho.pixelbolt.json",
+  "largura_px": 124,
+  "altura_px": 168,
+  "descricao": "Mercadinho de bairro com toldo azul.",
+  "ancora_px": [
+   62.0,
+   163
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.97
+  ],
+  "pegada_colisao_px": [
+   2,
+   67,
+   120,
+   96
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 28,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "comercio_farmacia",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/comercio",
+  "arquivo": "01_construcoes/comercio_farmacia.png",
+  "receita_pixelbolt": "recipes/01_construcoes/comercio_farmacia.pixelbolt.json",
+  "largura_px": 124,
+  "altura_px": 168,
+  "descricao": "Farmácia com letreiro verde.",
+  "ancora_px": [
+   62.0,
+   163
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.97
+  ],
+  "pegada_colisao_px": [
+   2,
+   67,
+   120,
+   96
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 26,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "comercio_lanchonete",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/comercio",
+  "arquivo": "01_construcoes/comercio_lanchonete.png",
+  "receita_pixelbolt": "recipes/01_construcoes/comercio_lanchonete.pixelbolt.json",
+  "largura_px": 108,
+  "altura_px": 160,
+  "descricao": "Lanchonete com toldo amarelo e vermelho.",
+  "ancora_px": [
+   54.0,
+   155
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.969
+  ],
+  "pegada_colisao_px": [
+   2,
+   67,
+   104,
+   88
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 26,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "comercio_galpao",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/comercio",
+  "arquivo": "01_construcoes/comercio_galpao.png",
+  "receita_pixelbolt": "recipes/01_construcoes/comercio_galpao.pixelbolt.json",
+  "largura_px": 184,
+  "altura_px": 203,
+  "descricao": "Galpão/depósito com portão de enrolar e telhado metálico.",
+  "ancora_px": [
+   92.0,
+   202
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.995
+  ],
+  "pegada_colisao_px": [
+   4,
+   74,
+   176,
+   128
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 25,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "comercio_oficina",
+  "categoria": "01_construcoes",
+  "tipo": "construcao/comercio",
+  "arquivo": "01_construcoes/comercio_oficina.png",
+  "receita_pixelbolt": "recipes/01_construcoes/comercio_oficina.pixelbolt.json",
+  "largura_px": 132,
+  "altura_px": 164,
+  "descricao": "Oficina mecânica com dois portões de enrolar.",
+  "ancora_px": [
+   66.0,
+   163
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.994
+  ],
+  "pegada_colisao_px": [
+   2,
+   67,
+   128,
+   96
+  ],
+  "camada": "estrutura (profundidade 31–32, abaixo do jogador, como as casas atuais)",
+  "colisao": "Bloqueia toda a pegada; entrada pela porta frontal (degrau de 4 px fora da pegada).",
+  "observacoes": "Vista oblíqua frontal (face SUL). Origem do desenho = frente da parede no chão. A pegada de colisão é o retângulo do terreno ocupado (parede + profundidade); o telhado e o beiral (3 px) são só visual e podem passar por cima do jogador. A porta fica na face frontal: ponto de entrada = âncora x da porta (ver catalogo.md).",
+  "cores": 21,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "janela_correr",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/janela_correr.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/janela_correr.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 30,
+  "descricao": "Janela de correr 2 folhas",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 8,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "janela_correr_larga",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/janela_correr_larga.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/janela_correr_larga.pixelbolt.json",
+  "largura_px": 42,
+  "altura_px": 30,
+  "descricao": "Janela de correr larga",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 8,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "janela_veneziana",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/janela_veneziana.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/janela_veneziana.pixelbolt.json",
+  "largura_px": 26,
+  "altura_px": 32,
+  "descricao": "Janela de madeira com veneziana",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "janela_grade",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/janela_grade.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/janela_grade.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 34,
+  "descricao": "Janela com grade",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "janela_panoramica",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/janela_panoramica.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/janela_panoramica.pixelbolt.json",
+  "largura_px": 50,
+  "altura_px": 38,
+  "descricao": "Janelão moderno 3 folhas",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "janela_basculante",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/janela_basculante.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/janela_basculante.pixelbolt.json",
+  "largura_px": 18,
+  "altura_px": 12,
+  "descricao": "Basculante de banheiro (16x10)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "porta_madeira",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/porta_madeira.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/porta_madeira.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 50,
+  "descricao": "Porta de madeira almofadada",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "porta_vidro",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/porta_vidro.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/porta_vidro.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 50,
+  "descricao": "Porta de vidro/alumínio",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "porta_branca",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/porta_branca.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/porta_branca.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 50,
+  "descricao": "Porta branca com visor",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "porta_loja_dupla",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/porta_loja_dupla.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/porta_loja_dupla.pixelbolt.json",
+  "largura_px": 42,
+  "altura_px": 50,
+  "descricao": "Porta dupla de comércio",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "portao_basculante_cinza",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/portao_basculante_cinza.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/portao_basculante_cinza.pixelbolt.json",
+  "largura_px": 66,
+  "altura_px": 48,
+  "descricao": "Portão basculante (64x46)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "portao_basculante_madeira",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/portao_basculante_madeira.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/portao_basculante_madeira.pixelbolt.json",
+  "largura_px": 66,
+  "altura_px": 48,
+  "descricao": "Portão basculante imitando madeira",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 8,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "portao_enrolar",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/portao_enrolar.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/portao_enrolar.pixelbolt.json",
+  "largura_px": 50,
+  "altura_px": 46,
+  "descricao": "Portão de enrolar de lamelas",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "portao_grade_social",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/portao_grade_social.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/portao_grade_social.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 42,
+  "descricao": "Portão social em grade",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 4,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "vitrine_loja",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/vitrine_loja.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/vitrine_loja.pixelbolt.json",
+  "largura_px": 66,
+  "altura_px": 40,
+  "descricao": "Vitrine com produtos coloridos (kind 0)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "vitrine_mercado",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/vitrine_mercado.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/vitrine_mercado.pixelbolt.json",
+  "largura_px": 66,
+  "altura_px": 40,
+  "descricao": "Vitrine de mercado (kind 1)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 11,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "vitrine_variedades",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/vitrine_variedades.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/vitrine_variedades.pixelbolt.json",
+  "largura_px": 66,
+  "altura_px": 40,
+  "descricao": "Vitrine de variedades (kind 2)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "toldo_vermelho_branco",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/toldo_vermelho_branco.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/toldo_vermelho_branco.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 14,
+  "descricao": "Toldo listrado vermelho/branco",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 4,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "toldo_azul_branco",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/toldo_azul_branco.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/toldo_azul_branco.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 14,
+  "descricao": "Toldo listrado azul/branco",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 4,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "toldo_verde_branco",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/toldo_verde_branco.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/toldo_verde_branco.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 14,
+  "descricao": "Toldo listrado verde/branco",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 4,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "toldo_amarelo_vermelho",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/toldo_amarelo_vermelho.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/toldo_amarelo_vermelho.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 14,
+  "descricao": "Toldo listrado amarelo/vermelho",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 4,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "guarda_corpo_sacada",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/guarda_corpo_sacada.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/guarda_corpo_sacada.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 12,
+  "descricao": "Guarda-corpo metálico de sacada",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 3,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "degrau_entrada",
+  "categoria": "02_partes_fachada",
+  "tipo": "abertura/componente",
+  "arquivo": "02_partes_fachada/degrau_entrada.png",
+  "receita_pixelbolt": "recipes/02_partes_fachada/degrau_entrada.pixelbolt.json",
+  "largura_px": 42,
+  "altura_px": 6,
+  "descricao": "Soleira/degrau de entrada",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "decalque aplicado sobre a parede frontal (acima do reboco, abaixo do beiral)",
+  "colisao": "Sem colisão própria (a parede já bloqueia). Portões/portas: marcar trigger de interação na área do sprite.",
+  "observacoes": "Dimensões compatíveis com os frames atuais: portas 32×48, janelas 32×28–32, textura de parede 64×56. Soleira fica na base do sprite.",
+  "cores": 4,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "parede_reboco_rosa",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_reboco_rosa.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_reboco_rosa.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Reboco rosa",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 5,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 5,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_reboco_rosa.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_reboco_rosa.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_reboco_ocre",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_reboco_ocre.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_reboco_ocre.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Reboco ocre",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 5,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 5,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_reboco_ocre.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_reboco_ocre.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_reboco_verde_agua",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_reboco_verde_agua.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_reboco_verde_agua.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Reboco verde-água",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 5,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 5,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_reboco_verde_agua.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_reboco_verde_agua.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_reboco_grafite",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_reboco_grafite.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_reboco_grafite.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Reboco grafite",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_reboco_grafite.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_reboco_grafite.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_reboco_azul",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_reboco_azul.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_reboco_azul.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Reboco azul",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 5,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 5,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_reboco_azul.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_reboco_azul.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_reboco_terracota",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_reboco_terracota.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_reboco_terracota.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Reboco terracota",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 5,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 5,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_reboco_terracota.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_reboco_terracota.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_tijolo_aparente",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_tijolo_aparente.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_tijolo_aparente.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Tijolo aparente",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 6,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 6,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_tijolo_aparente.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_tijolo_aparente.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_madeira_ripada",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_madeira_ripada.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_madeira_ripada.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Madeira horizontal (deck de fachada)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 6,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 6,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_madeira_ripada.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_madeira_ripada.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_concreto_aparente",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_concreto_aparente.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_concreto_aparente.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Concreto aparente com juntas de forma",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 5,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 5,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_concreto_aparente.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_concreto_aparente.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_pedra_sao_tome",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_pedra_sao_tome.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_pedra_sao_tome.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Revestimento em pedra",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 6,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 6,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_pedra_sao_tome.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_pedra_sao_tome.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_pastilha_azulejo",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_pastilha_azulejo.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_pastilha_azulejo.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Pastilha cerâmica",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 6,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 6,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_pastilha_azulejo.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_pastilha_azulejo.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "parede_cobogo",
+  "categoria": "03_texturas_parede",
+  "tipo": "textura/parede",
+  "arquivo": "03_texturas_parede/parede_cobogo.png",
+  "receita_pixelbolt": "recipes/03_texturas_parede/parede_cobogo.pixelbolt.json",
+  "largura_px": 64,
+  "altura_px": 56,
+  "descricao": "Cobogó vazado (muros e varandas)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "face frontal da casa (64×56, repete só na horizontal)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Mesmo formato de wall_reboco do atlas houses_proto (64×56 com rodapé de 4 px). Emenda horizontal perfeita.",
+  "cores": 7,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     64,
+     56
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 7,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "parede_cobogo.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch parede_cobogo.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "telha_ceramica_laranja",
+  "categoria": "04_texturas_telhado",
+  "tipo": "textura/telhado",
+  "arquivo": "04_texturas_telhado/telha_ceramica_laranja.png",
+  "receita_pixelbolt": "recipes/04_texturas_telhado/telha_ceramica_laranja.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 24,
+  "descricao": "Telha cerâmica capa-canal laranja (substitui a faixa plana)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "planos de telhado (usar como TileSprite com máscara do polígono)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Tile repetível de 48×24. Use a variante *_sombra (ou tint escuro) para águas viradas para trás.",
+  "cores": 4,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     48,
+     24
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 4,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "telha_ceramica_laranja.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch telha_ceramica_laranja.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "telha_ceramica_sombra",
+  "categoria": "04_texturas_telhado",
+  "tipo": "textura/telhado",
+  "arquivo": "04_texturas_telhado/telha_ceramica_sombra.png",
+  "receita_pixelbolt": "recipes/04_texturas_telhado/telha_ceramica_sombra.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 24,
+  "descricao": "Telha cerâmica laranja em água sombreada",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "planos de telhado (usar como TileSprite com máscara do polígono)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Tile repetível de 48×24. Use a variante *_sombra (ou tint escuro) para águas viradas para trás.",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     48,
+     24
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "telha_ceramica_sombra.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch telha_ceramica_sombra.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "telha_ceramica_escura",
+  "categoria": "04_texturas_telhado",
+  "tipo": "textura/telhado",
+  "arquivo": "04_texturas_telhado/telha_ceramica_escura.png",
+  "receita_pixelbolt": "recipes/04_texturas_telhado/telha_ceramica_escura.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 24,
+  "descricao": "Telha cerâmica envelhecida",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "planos de telhado (usar como TileSprite com máscara do polígono)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Tile repetível de 48×24. Use a variante *_sombra (ou tint escuro) para águas viradas para trás.",
+  "cores": 4,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     48,
+     24
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 4,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "telha_ceramica_escura.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch telha_ceramica_escura.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "telha_ceramica_cinza",
+  "categoria": "04_texturas_telhado",
+  "tipo": "textura/telhado",
+  "arquivo": "04_texturas_telhado/telha_ceramica_cinza.png",
+  "receita_pixelbolt": "recipes/04_texturas_telhado/telha_ceramica_cinza.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 24,
+  "descricao": "Telha cerâmica esmaltada cinza",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "planos de telhado (usar como TileSprite com máscara do polígono)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Tile repetível de 48×24. Use a variante *_sombra (ou tint escuro) para águas viradas para trás.",
+  "cores": 4,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     48,
+     24
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 4,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "telha_ceramica_cinza.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch telha_ceramica_cinza.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "telha_fibrocimento",
+  "categoria": "04_texturas_telhado",
+  "tipo": "textura/telhado",
+  "arquivo": "04_texturas_telhado/telha_fibrocimento.png",
+  "receita_pixelbolt": "recipes/04_texturas_telhado/telha_fibrocimento.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 24,
+  "descricao": "Fibrocimento ondulado discreto",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "planos de telhado (usar como TileSprite com máscara do polígono)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Tile repetível de 48×24. Use a variante *_sombra (ou tint escuro) para águas viradas para trás.",
+  "cores": 4,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     48,
+     24
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 4,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "telha_fibrocimento.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch telha_fibrocimento.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "telha_metalica_vermelha",
+  "categoria": "04_texturas_telhado",
+  "tipo": "textura/telhado",
+  "arquivo": "04_texturas_telhado/telha_metalica_vermelha.png",
+  "receita_pixelbolt": "recipes/04_texturas_telhado/telha_metalica_vermelha.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 24,
+  "descricao": "Telha metálica trapezoidal vermelha (nervura sutil)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "planos de telhado (usar como TileSprite com máscara do polígono)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Tile repetível de 48×24. Use a variante *_sombra (ou tint escuro) para águas viradas para trás.",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     48,
+     24
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "telha_metalica_vermelha.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch telha_metalica_vermelha.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "telha_metalica_cinza",
+  "categoria": "04_texturas_telhado",
+  "tipo": "textura/telhado",
+  "arquivo": "04_texturas_telhado/telha_metalica_cinza.png",
+  "receita_pixelbolt": "recipes/04_texturas_telhado/telha_metalica_cinza.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 24,
+  "descricao": "Telha metálica galvanizada",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "planos de telhado (usar como TileSprite com máscara do polígono)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Tile repetível de 48×24. Use a variante *_sombra (ou tint escuro) para águas viradas para trás.",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     48,
+     24
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "telha_metalica_cinza.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch telha_metalica_cinza.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "laje_concreto",
+  "categoria": "04_texturas_telhado",
+  "tipo": "textura/telhado",
+  "arquivo": "04_texturas_telhado/laje_concreto.png",
+  "receita_pixelbolt": "recipes/04_texturas_telhado/laje_concreto.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Laje impermeabilizada/concreto",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "planos de telhado (usar como TileSprite com máscara do polígono)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Tile repetível de 32×32. Use a variante *_sombra (ou tint escuro) para águas viradas para trás.",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "laje_concreto.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch laje_concreto.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "telha_shingle_cinza",
+  "categoria": "04_texturas_telhado",
+  "tipo": "textura/telhado",
+  "arquivo": "04_texturas_telhado/telha_shingle_cinza.png",
+  "receita_pixelbolt": "recipes/04_texturas_telhado/telha_shingle_cinza.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 24,
+  "descricao": "Telha asfáltica (shingle) cinza",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "planos de telhado (usar como TileSprite com máscara do polígono)",
+  "colisao": "Sem colisão.",
+  "observacoes": "Tile repetível de 48×24. Use a variante *_sombra (ou tint escuro) para águas viradas para trás.",
+  "cores": 4,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     48,
+     24
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 4,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "telha_shingle_cinza.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch telha_shingle_cinza.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "calcada_concreto",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/calcada_concreto.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/calcada_concreto.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Calçada de concreto com juntas 16 px",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 4,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 4,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "calcada_concreto.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch calcada_concreto.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "calcada_portuguesa",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/calcada_portuguesa.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/calcada_portuguesa.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Mosaico português preto e branco",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 2,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 2,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "calcada_portuguesa.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch calcada_portuguesa.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "piso_tatil",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/piso_tatil.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/piso_tatil.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Piso tátil de alerta",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 2,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 2,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "piso_tatil.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch piso_tatil.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "piso_intertravado",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/piso_intertravado.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/piso_intertravado.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Bloco intertravado terracota",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 4,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 4,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "piso_intertravado.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch piso_intertravado.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "paralelepipedo",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/paralelepipedo.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/paralelepipedo.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Paralelepípedo",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "paralelepipedo.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch paralelepipedo.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "asfalto_liso",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/asfalto_liso.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/asfalto_liso.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Asfalto",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "asfalto_liso.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch asfalto_liso.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "asfalto_trincado",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/asfalto_trincado.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/asfalto_trincado.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Asfalto com trincas",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 4,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 4,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "asfalto_trincado.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch asfalto_trincado.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "asfalto_faixa_pedestre",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/asfalto_faixa_pedestre.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/asfalto_faixa_pedestre.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Faixa de pedestres (repetir na vertical)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 5,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 5,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "asfalto_faixa_pedestre.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch asfalto_faixa_pedestre.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "asfalto_linha_central",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/asfalto_linha_central.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/asfalto_linha_central.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Linha central tracejada (repetir na vertical)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 4,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 4,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "asfalto_linha_central.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch asfalto_linha_central.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "terra_batida",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/terra_batida.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/terra_batida.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Terra batida",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "terra_batida.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch terra_batida.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "grama_florida",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/grama_florida.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/grama_florida.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Grama com flores miúdas",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 7,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 7,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "grama_florida.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch grama_florida.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "grama_seca",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/grama_seca.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/grama_seca.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Grama seca / mista",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "grama_seca.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch grama_seca.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "areia_clara",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/areia_clara.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/areia_clara.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 32,
+  "descricao": "Areia clara",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 3,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     32
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 3,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "areia_clara.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch areia_clara.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "boca_de_lobo",
+  "categoria": "05_superficies_chao",
+  "tipo": "textura/chao",
+  "arquivo": "05_superficies_chao/boca_de_lobo.png",
+  "receita_pixelbolt": "recipes/05_superficies_chao/boca_de_lobo.pixelbolt.json",
+  "largura_px": 32,
+  "altura_px": 16,
+  "descricao": "Grelha de bueiro (32x16, objeto de chão)",
+  "ancora_px": null,
+  "ancora_phaser": null,
+  "pegada_colisao_px": null,
+  "camada": "chão (profundidade negativa, abaixo de tudo)",
+  "colisao": "Sem colisão (boca_de_lobo: pode ser decoração ou obstáculo leve).",
+  "observacoes": "Tile repetível 32×32 (= 1 tile base, 2×2 m).",
+  "cores": 2,
+  "checagem_pixelbolt": {
+   "ok": false,
+   "delivered": {
+    "size": [
+     32,
+     16
+    ],
+    "animations": {
+     "default": {
+      "frames": 1,
+      "loop": true
+     }
+    },
+    "colors": 2,
+    "transparent": false
+   },
+   "problems": [
+    {
+     "file": "boca_de_lobo.png, frames/ and animations/",
+     "asked": "a transparent background",
+     "got": "no transparent pixel in \"still\"",
+     "fix": "in the export folder, save [{ \"set\": \"background\", \"value\": \"transparent\" }] as edits.json and run pixelbolt patch boca_de_lobo.pixel.json --changes edits.json --out revised.json and remove any fill that covers the whole canvas, then render again"
+    }
+   ]
+  }
+ },
+ {
+  "id": "alambrado",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/alambrado.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/alambrado.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 53,
+  "descricao": "Alambrado de tela",
+  "ancora_px": [
+   17.0,
+   51
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.962
+  ],
+  "pegada_colisao_px": [
+   1,
+   44,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "banana",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/banana.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/banana.pixelbolt.json",
+  "largura_px": 65,
+  "altura_px": 53,
+  "descricao": "Bananeira",
+  "ancora_px": [
+   32,
+   48
+  ],
+  "ancora_phaser": [
+   0.492,
+   0.906
+  ],
+  "pegada_colisao_px": [
+   27.0,
+   40,
+   10,
+   8
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 11,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "bench",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/bench.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/bench.pixelbolt.json",
+  "largura_px": 54,
+  "altura_px": 30,
+  "descricao": "Banco de praça",
+  "ancora_px": [
+   27,
+   25
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.833
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   13,
+   44,
+   12
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 8,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "bike_rack",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/bike_rack.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/bike_rack.pixelbolt.json",
+  "largura_px": 49,
+  "altura_px": 26,
+  "descricao": "Bicicletário",
+  "ancora_px": [
+   25,
+   22
+  ],
+  "ancora_phaser": [
+   0.51,
+   0.846
+  ],
+  "pegada_colisao_px": [
+   5.5,
+   10,
+   39,
+   12
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "billboard",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/billboard.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/billboard.pixelbolt.json",
+  "largura_px": 124,
+  "altura_px": 125,
+  "descricao": "Outdoor",
+  "ancora_px": [
+   62,
+   120
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.96
+  ],
+  "pegada_colisao_px": [
+   31,
+   112,
+   76,
+   8
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "bin_street",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/bin_street.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/bin_street.pixelbolt.json",
+  "largura_px": 22,
+  "altura_px": 27,
+  "descricao": "Lixeira de coleta",
+  "ancora_px": [
+   11,
+   23
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.852
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   15,
+   14,
+   8
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "bus_stop",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/bus_stop.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/bus_stop.pixelbolt.json",
+  "largura_px": 86,
+  "altura_px": 97,
+  "descricao": "Ponto de ônibus com abrigo e banco",
+  "ancora_px": [
+   43,
+   91
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.938
+  ],
+  "pegada_colisao_px": [
+   9,
+   81,
+   68,
+   10
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 13,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "bush_pequeno",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/bush_pequeno.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/bush_pequeno.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 30,
+  "descricao": "Arbusto arredondado — variante bush_pequeno",
+  "ancora_px": [
+   17,
+   25
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.833
+  ],
+  "pegada_colisao_px": [
+   5,
+   15,
+   24,
+   10
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "bush_grande",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/bush_grande.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/bush_grande.pixelbolt.json",
+  "largura_px": 44,
+  "altura_px": 30,
+  "descricao": "Arbusto arredondado — variante bush_grande",
+  "ancora_px": [
+   22,
+   25
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.833
+  ],
+  "pegada_colisao_px": [
+   5,
+   15,
+   34,
+   10
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "cerca_madeira",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/cerca_madeira.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/cerca_madeira.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 37,
+  "descricao": "Cerca de madeira",
+  "ancora_px": [
+   17.0,
+   35
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.946
+  ],
+  "pegada_colisao_px": [
+   1,
+   28,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "cone",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/cone.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/cone.pixelbolt.json",
+  "largura_px": 16,
+  "altura_px": 20,
+  "descricao": "Cone de trânsito",
+  "ancora_px": [
+   8,
+   16
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.8
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   10,
+   8,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "dumpster",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/dumpster.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/dumpster.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 40,
+  "descricao": "Caçamba de entulho",
+  "ancora_px": [
+   37,
+   35
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.875
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   23,
+   64,
+   12
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "flowerbed_canteiro_48",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/flowerbed_canteiro_48.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/flowerbed_canteiro_48.pixelbolt.json",
+  "largura_px": 50,
+  "altura_px": 23,
+  "descricao": "Canteiro florido — variante flowerbed_canteiro_48",
+  "ancora_px": [
+   25.0,
+   21
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.913
+  ],
+  "pegada_colisao_px": [
+   3,
+   9,
+   44,
+   12
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 11,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "grade_metal_preta",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/grade_metal_preta.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/grade_metal_preta.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 49,
+  "descricao": "Grade metálica sobre mureta — variante grade_metal_preta",
+  "ancora_px": [
+   17.0,
+   47
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.959
+  ],
+  "pegada_colisao_px": [
+   1,
+   40,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "grade_metal_branca",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/grade_metal_branca.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/grade_metal_branca.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 49,
+  "descricao": "Grade metálica sobre mureta — variante grade_metal_branca",
+  "ancora_px": [
+   17.0,
+   47
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.959
+  ],
+  "pegada_colisao_px": [
+   1,
+   40,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "hedge_cerca_viva_32",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/hedge_cerca_viva_32.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/hedge_cerca_viva_32.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 31,
+  "descricao": "Cerca-viva (segmento 2 m) — variante hedge_cerca_viva_32",
+  "ancora_px": [
+   17.0,
+   29
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.935
+  ],
+  "pegada_colisao_px": [
+   3,
+   17,
+   28,
+   12
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "hydrant",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/hydrant.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/hydrant.pixelbolt.json",
+  "largura_px": 20,
+  "altura_px": 25,
+  "descricao": "Hidrante",
+  "ancora_px": [
+   10,
+   21
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.84
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   15,
+   10,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "mailbox",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/mailbox.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/mailbox.pixelbolt.json",
+  "largura_px": 18,
+  "altura_px": 41,
+  "descricao": "Caixa de correio",
+  "ancora_px": [
+   9,
+   37
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.902
+  ],
+  "pegada_colisao_px": [
+   6.0,
+   31,
+   6,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "muro_alto_creme_cerca",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/muro_alto_creme_cerca.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/muro_alto_creme_cerca.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 70,
+  "descricao": "Muro alto com cerca de arame no topo (2 m) — variante muro_alto_creme_cerca",
+  "ancora_px": [
+   17.0,
+   68
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.971
+  ],
+  "pegada_colisao_px": [
+   1,
+   61,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 8,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "muro_alto_branco_cerca",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/muro_alto_branco_cerca.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/muro_alto_branco_cerca.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 70,
+  "descricao": "Muro alto com cerca de arame no topo (2 m) — variante muro_alto_branco_cerca",
+  "ancora_px": [
+   17.0,
+   68
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.971
+  ],
+  "pegada_colisao_px": [
+   1,
+   61,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 8,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "muro_alto_azul_cerca",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/muro_alto_azul_cerca.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/muro_alto_azul_cerca.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 70,
+  "descricao": "Muro alto com cerca de arame no topo (2 m) — variante muro_alto_azul_cerca",
+  "ancora_px": [
+   17.0,
+   68
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.971
+  ],
+  "pegada_colisao_px": [
+   1,
+   61,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 8,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "muro_baixo_creme",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/muro_baixo_creme.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/muro_baixo_creme.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 42,
+  "descricao": "Muro baixo de reboco (segmento 2 m) — variante muro_baixo_creme",
+  "ancora_px": [
+   17.0,
+   40
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.952
+  ],
+  "pegada_colisao_px": [
+   1,
+   33,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "muro_baixo_branco",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/muro_baixo_branco.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/muro_baixo_branco.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 42,
+  "descricao": "Muro baixo de reboco (segmento 2 m) — variante muro_baixo_branco",
+  "ancora_px": [
+   17.0,
+   40
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.952
+  ],
+  "pegada_colisao_px": [
+   1,
+   33,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "muro_baixo_rosa",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/muro_baixo_rosa.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/muro_baixo_rosa.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 42,
+  "descricao": "Muro baixo de reboco (segmento 2 m) — variante muro_baixo_rosa",
+  "ancora_px": [
+   17.0,
+   40
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.952
+  ],
+  "pegada_colisao_px": [
+   1,
+   33,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "muro_baixo_ocre",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/muro_baixo_ocre.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/muro_baixo_ocre.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 42,
+  "descricao": "Muro baixo de reboco (segmento 2 m) — variante muro_baixo_ocre",
+  "ancora_px": [
+   17.0,
+   40
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.952
+  ],
+  "pegada_colisao_px": [
+   1,
+   33,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "muro_baixo_grafite",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/muro_baixo_grafite.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/muro_baixo_grafite.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 42,
+  "descricao": "Muro baixo de reboco (segmento 2 m) — variante muro_baixo_grafite",
+  "ancora_px": [
+   17.0,
+   40
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.952
+  ],
+  "pegada_colisao_px": [
+   1,
+   33,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 4,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "newsstand",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/newsstand.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/newsstand.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 77,
+  "descricao": "Banca de jornal",
+  "ancora_px": [
+   37,
+   72
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.935
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   60,
+   64,
+   12
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 17,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "payphone",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/payphone.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/payphone.pixelbolt.json",
+  "largura_px": 28,
+  "altura_px": 46,
+  "descricao": "Orelhão",
+  "ancora_px": [
+   14,
+   42
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.913
+  ],
+  "pegada_colisao_px": [
+   8.0,
+   34,
+   12,
+   8
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "pilar_portao_creme",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/pilar_portao_creme.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/pilar_portao_creme.pixelbolt.json",
+  "largura_px": 18,
+  "altura_px": 64,
+  "descricao": "Pilar de portão com interfone — variante pilar_portao_creme",
+  "ancora_px": [
+   9.0,
+   62
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.969
+  ],
+  "pegada_colisao_px": [
+   1,
+   55,
+   16,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total.",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 8,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "planter_box",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/planter_box.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/planter_box.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 28,
+  "descricao": "Floreira de concreto",
+  "ancora_px": [
+   19.0,
+   26
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.929
+  ],
+  "pegada_colisao_px": [
+   3,
+   14,
+   32,
+   12
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "popcorn",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/popcorn.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/popcorn.pixelbolt.json",
+  "largura_px": 40,
+  "altura_px": 57,
+  "descricao": "Carrinho de pipoca",
+  "ancora_px": [
+   20,
+   52
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.912
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   40,
+   30,
+   12
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 11,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "portao_garagem_correr_grade",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/portao_garagem_correr_grade.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/portao_garagem_correr_grade.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 56,
+  "descricao": "Portão de garagem de correr (grade) — variante portao_garagem_correr_grade",
+  "ancora_px": [
+   37.0,
+   54
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   1,
+   47,
+   72,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total; portões: colisão desligável (aberto/fechado).",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "portao_social_grade_preta",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/portao_social_grade_preta.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/portao_social_grade_preta.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 54,
+  "descricao": "Portão social — variante portao_social_grade_preta",
+  "ancora_px": [
+   17.0,
+   52
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.963
+  ],
+  "pegada_colisao_px": [
+   1,
+   45,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total; portões: colisão desligável (aberto/fechado).",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 4,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "portao_social_grade_branca",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/portao_social_grade_branca.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/portao_social_grade_branca.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 54,
+  "descricao": "Portão social — variante portao_social_grade_branca",
+  "ancora_px": [
+   17.0,
+   52
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.963
+  ],
+  "pegada_colisao_px": [
+   1,
+   45,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total; portões: colisão desligável (aberto/fechado).",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 4,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "portao_social_madeira",
+  "categoria": "08_muros_cercas_portoes",
+  "tipo": "muro",
+  "arquivo": "08_muros_cercas_portoes/portao_social_madeira.png",
+  "receita_pixelbolt": "recipes/08_muros_cercas_portoes/portao_social_madeira.pixelbolt.json",
+  "largura_px": 34,
+  "altura_px": 54,
+  "descricao": "Portão social — variante portao_social_madeira",
+  "ancora_px": [
+   17.0,
+   52
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.963
+  ],
+  "pegada_colisao_px": [
+   1,
+   45,
+   32,
+   8
+  ],
+  "camada": "estrutura linear (profundidade pela base; segmentos de 32 px encaixam em sequência)",
+  "colisao": "Bloqueia a faixa de 8 px da base × largura total; portões: colisão desligável (aberto/fechado).",
+  "observacoes": "Segmento para corrida horizontal (vista frontal), largura 32 px (2 m). Para corrida vertical use a peça lateral do pacote v4 existente (lot-walls) ou solicite a variante lateral.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "post_light",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/post_light.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/post_light.pixelbolt.json",
+  "largura_px": 46,
+  "altura_px": 126,
+  "descricao": "Poste de iluminação pública com braço",
+  "ancora_px": [
+   9,
+   122
+  ],
+  "ancora_phaser": [
+   0.196,
+   0.968
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   116,
+   8,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "post_power",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/post_power.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/post_power.pixelbolt.json",
+  "largura_px": 46,
+  "altura_px": 134,
+  "descricao": "Poste de concreto com transformador",
+  "ancora_px": [
+   23,
+   130
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.97
+  ],
+  "pegada_colisao_px": [
+   18.0,
+   124,
+   10,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "pot_plant",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/pot_plant.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/pot_plant.pixelbolt.json",
+  "largura_px": 24,
+  "altura_px": 30,
+  "descricao": "Vaso de planta",
+  "ancora_px": [
+   12.0,
+   28
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.933
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   20,
+   14,
+   8
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "sign_noparking",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/sign_noparking.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/sign_noparking.pixelbolt.json",
+  "largura_px": 30,
+  "altura_px": 71,
+  "descricao": "Placa proibido estacionar",
+  "ancora_px": [
+   15,
+   67
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.944
+  ],
+  "pegada_colisao_px": [
+   12.0,
+   61,
+   6,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "sign_speed_40",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/sign_speed_40.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/sign_speed_40.pixelbolt.json",
+  "largura_px": 30,
+  "altura_px": 71,
+  "descricao": "Placa de velocidade — variante sign_speed_40",
+  "ancora_px": [
+   15,
+   67
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.944
+  ],
+  "pegada_colisao_px": [
+   12.0,
+   61,
+   6,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "sign_speed_60",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/sign_speed_60.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/sign_speed_60.pixelbolt.json",
+  "largura_px": 30,
+  "altura_px": 71,
+  "descricao": "Placa de velocidade — variante sign_speed_60",
+  "ancora_px": [
+   15,
+   67
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.944
+  ],
+  "pegada_colisao_px": [
+   12.0,
+   61,
+   6,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 6,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "sign_stop",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/sign_stop.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/sign_stop.pixelbolt.json",
+  "largura_px": 28,
+  "altura_px": 69,
+  "descricao": "Placa PARE",
+  "ancora_px": [
+   14,
+   65
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.942
+  ],
+  "pegada_colisao_px": [
+   11.0,
+   59,
+   6,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "sign_street_av_brasil",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/sign_street_av_brasil.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/sign_street_av_brasil.pixelbolt.json",
+  "largura_px": 58,
+  "altura_px": 75,
+  "descricao": "Placa de nome de rua — variante sign_street_av_brasil",
+  "ancora_px": [
+   29,
+   71
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.947
+  ],
+  "pegada_colisao_px": [
+   26.0,
+   65,
+   6,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "sign_street_rua_generica",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/sign_street_rua_generica.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/sign_street_rua_generica.pixelbolt.json",
+  "largura_px": 58,
+  "altura_px": 75,
+  "descricao": "Placa de nome de rua — variante sign_street_rua_generica",
+  "ancora_px": [
+   29,
+   71
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.947
+  ],
+  "pegada_colisao_px": [
+   26.0,
+   65,
+   6,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "table_set",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/table_set.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/table_set.pixelbolt.json",
+  "largura_px": 62,
+  "altura_px": 41,
+  "descricao": "Mesa e cadeiras plásticas",
+  "ancora_px": [
+   31,
+   36
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.878
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   24,
+   52,
+   12
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "traffic_light",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/traffic_light.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/traffic_light.pixelbolt.json",
+  "largura_px": 20,
+  "altura_px": 112,
+  "descricao": "Semáforo de pedestal",
+  "ancora_px": [
+   8,
+   108
+  ],
+  "ancora_phaser": [
+   0.4,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   102,
+   8,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 10,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "tree_ipe_amarelo",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/tree_ipe_amarelo.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/tree_ipe_amarelo.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 109,
+  "descricao": "Ipê em floração — variante tree_ipe_amarelo",
+  "ancora_px": [
+   37,
+   102
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.936
+  ],
+  "pegada_colisao_px": [
+   31.0,
+   94,
+   12,
+   8
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "tree_ipe_rosa",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/tree_ipe_rosa.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/tree_ipe_rosa.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 109,
+  "descricao": "Ipê em floração — variante tree_ipe_rosa",
+  "ancora_px": [
+   37,
+   102
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.936
+  ],
+  "pegada_colisao_px": [
+   31.0,
+   94,
+   12,
+   8
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 10,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "tree_mango",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/tree_mango.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/tree_mango.pixelbolt.json",
+  "largura_px": 94,
+  "altura_px": 118,
+  "descricao": "Mangueira de copa larga",
+  "ancora_px": [
+   47,
+   110
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.932
+  ],
+  "pegada_colisao_px": [
+   40.0,
+   102,
+   14,
+   8
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "tree_palm",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/tree_palm.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/tree_palm.pixelbolt.json",
+  "largura_px": 95,
+  "altura_px": 130,
+  "descricao": "Palmeira imperial",
+  "ancora_px": [
+   47,
+   124
+  ],
+  "ancora_phaser": [
+   0.495,
+   0.954
+  ],
+  "pegada_colisao_px": [
+   42.0,
+   116,
+   10,
+   8
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 10,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "tree_small",
+  "categoria": "06_vegetacao",
+  "tipo": "vegetacao",
+  "arquivo": "06_vegetacao/tree_small.png",
+  "receita_pixelbolt": "recipes/06_vegetacao/tree_small.pixelbolt.json",
+  "largura_px": 52,
+  "altura_px": 71,
+  "descricao": "Árvore pequena de calçada com grade de proteção",
+  "ancora_px": [
+   26,
+   65
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.915
+  ],
+  "pegada_colisao_px": [
+   21.0,
+   57,
+   10,
+   8
+  ],
+  "camada": "y-sort pela âncora; copa pode ficar acima do jogador (recomendado dividir copa/tronco na implementação)",
+  "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
+  "cores": 11,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "umbrella",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/umbrella.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/umbrella.pixelbolt.json",
+  "largura_px": 60,
+  "altura_px": 71,
+  "descricao": "Guarda-sol",
+  "ancora_px": [
+   29,
+   66
+  ],
+  "ancora_phaser": [
+   0.483,
+   0.93
+  ],
+  "pegada_colisao_px": [
+   25,
+   60,
+   8,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 7,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "water_fountain",
+  "categoria": "07_mobiliario_urbano",
+  "tipo": "urbano",
+  "arquivo": "07_mobiliario_urbano/water_fountain.png",
+  "receita_pixelbolt": "recipes/07_mobiliario_urbano/water_fountain.pixelbolt.json",
+  "largura_px": 20,
+  "altura_px": 39,
+  "descricao": "Bebedouro",
+  "ancora_px": [
+   10,
+   35
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.897
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   29,
+   10,
+   6
+  ],
+  "camada": "y-sort pela âncora (profundidade entre estruturas 31–32 e jogador 60 conforme a base)",
+  "colisao": "Pegada pequena na base.",
+  "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
+  "cores": 8,
+  "checagem_pixelbolt": "ok"
+ },
+ {
+  "id": "hatch_vermelho_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_vermelho_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_vermelho_E.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 52,
+  "descricao": "Hatch popular virado para leste",
+  "ancora_px": [
+   37.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   68,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 14,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "hatch_vermelho_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_vermelho_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_vermelho_W.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 52,
+  "descricao": "Hatch popular virado para oeste",
+  "ancora_px": [
+   37.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   68,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 14,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "hatch_vermelho_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_vermelho_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_vermelho_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Hatch popular virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "hatch_vermelho_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_vermelho_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_vermelho_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Hatch popular virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "hatch_azul_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_azul_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_azul_E.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 52,
+  "descricao": "Hatch popular azul virado para leste",
+  "ancora_px": [
+   37.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   68,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "hatch_azul_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_azul_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_azul_W.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 52,
+  "descricao": "Hatch popular azul virado para oeste",
+  "ancora_px": [
+   37.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   68,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "hatch_azul_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_azul_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_azul_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Hatch popular azul virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "hatch_azul_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_azul_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_azul_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Hatch popular azul virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 10,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "hatch_verde_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_verde_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_verde_E.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 52,
+  "descricao": "Hatch popular verde virado para leste",
+  "ancora_px": [
+   37.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   68,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "hatch_verde_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_verde_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_verde_W.pixelbolt.json",
+  "largura_px": 74,
+  "altura_px": 52,
+  "descricao": "Hatch popular verde virado para oeste",
+  "ancora_px": [
+   37.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   68,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "hatch_verde_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_verde_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_verde_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Hatch popular verde virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "hatch_verde_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/hatch_verde_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/hatch_verde_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Hatch popular verde virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 10,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "sedan_azul_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/sedan_azul_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/sedan_azul_E.pixelbolt.json",
+  "largura_px": 84,
+  "altura_px": 52,
+  "descricao": "Sedã virado para leste",
+  "ancora_px": [
+   42.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "sedan_azul_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/sedan_azul_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/sedan_azul_W.pixelbolt.json",
+  "largura_px": 84,
+  "altura_px": 52,
+  "descricao": "Sedã virado para oeste",
+  "ancora_px": [
+   42.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "sedan_azul_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/sedan_azul_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/sedan_azul_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Sedã virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "sedan_azul_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/sedan_azul_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/sedan_azul_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Sedã virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 10,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "sedan_branco_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/sedan_branco_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/sedan_branco_E.pixelbolt.json",
+  "largura_px": 84,
+  "altura_px": 52,
+  "descricao": "Sedã branco virado para leste",
+  "ancora_px": [
+   42.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "sedan_branco_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/sedan_branco_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/sedan_branco_W.pixelbolt.json",
+  "largura_px": 84,
+  "altura_px": 52,
+  "descricao": "Sedã branco virado para oeste",
+  "ancora_px": [
+   42.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "sedan_branco_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/sedan_branco_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/sedan_branco_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Sedã branco virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "sedan_branco_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/sedan_branco_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/sedan_branco_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Sedã branco virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "picape_verde_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/picape_verde_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/picape_verde_E.pixelbolt.json",
+  "largura_px": 90,
+  "altura_px": 52,
+  "descricao": "Picape virado para leste",
+  "ancora_px": [
+   45.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   84,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "picape_verde_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/picape_verde_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/picape_verde_W.pixelbolt.json",
+  "largura_px": 90,
+  "altura_px": 52,
+  "descricao": "Picape virado para oeste",
+  "ancora_px": [
+   45.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   84,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "picape_verde_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/picape_verde_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/picape_verde_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Picape virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "picape_verde_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/picape_verde_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/picape_verde_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Picape virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 10,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "kombi_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/kombi_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/kombi_E.pixelbolt.json",
+  "largura_px": 87,
+  "altura_px": 52,
+  "descricao": "Kombi virado para leste",
+  "ancora_px": [
+   42.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.483,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "kombi_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/kombi_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/kombi_W.pixelbolt.json",
+  "largura_px": 87,
+  "altura_px": 52,
+  "descricao": "Kombi virado para oeste",
+  "ancora_px": [
+   45.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.517,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   6.0,
+   20,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "kombi_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/kombi_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/kombi_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Kombi virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "kombi_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/kombi_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/kombi_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Kombi virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "viatura_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/viatura_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/viatura_E.pixelbolt.json",
+  "largura_px": 84,
+  "altura_px": 61,
+  "descricao": "Viatura policial virado para leste",
+  "ancora_px": [
+   42.0,
+   57
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.934
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   29,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 16,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "viatura_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/viatura_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/viatura_W.pixelbolt.json",
+  "largura_px": 84,
+  "altura_px": 61,
+  "descricao": "Viatura policial virado para oeste",
+  "ancora_px": [
+   42.0,
+   57
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.934
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   29,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 16,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "viatura_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/viatura_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/viatura_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Viatura policial virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 14,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "viatura_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/viatura_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/viatura_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Viatura policial virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 10,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "taxi_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/taxi_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/taxi_E.pixelbolt.json",
+  "largura_px": 84,
+  "altura_px": 61,
+  "descricao": "Táxi virado para leste",
+  "ancora_px": [
+   42.0,
+   57
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.934
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   29,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "taxi_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/taxi_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/taxi_W.pixelbolt.json",
+  "largura_px": 84,
+  "altura_px": 61,
+  "descricao": "Táxi virado para oeste",
+  "ancora_px": [
+   42.0,
+   57
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.934
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   29,
+   78,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "taxi_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/taxi_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/taxi_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Táxi virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 11,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "taxi_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/taxi_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/taxi_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Táxi virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 10,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "ambulancia_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/ambulancia_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/ambulancia_E.pixelbolt.json",
+  "largura_px": 102,
+  "altura_px": 52,
+  "descricao": "Ambulância virado para leste",
+  "ancora_px": [
+   49.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.48,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   3.0,
+   20,
+   92,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "ambulancia_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/ambulancia_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/ambulancia_W.pixelbolt.json",
+  "largura_px": 102,
+  "altura_px": 52,
+  "descricao": "Ambulância virado para oeste",
+  "ancora_px": [
+   53.0,
+   48
+  ],
+  "ancora_phaser": [
+   0.52,
+   0.923
+  ],
+  "pegada_colisao_px": [
+   7.0,
+   20,
+   92,
+   28
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 15,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "ambulancia_S",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/ambulancia_S.png",
+  "receita_pixelbolt": "recipes/09_veiculos/ambulancia_S.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Ambulância virado para sul (vemos a frente)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "S"
+ },
+ {
+  "id": "ambulancia_N",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/ambulancia_N.png",
+  "receita_pixelbolt": "recipes/09_veiculos/ambulancia_N.pixelbolt.json",
+  "largura_px": 38,
+  "altura_px": 83,
+  "descricao": "Ambulância virado para norte (vemos a traseira)",
+  "ancora_px": [
+   19.0,
+   80
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.964
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   14,
+   30,
+   66
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 9,
+  "checagem_pixelbolt": "ok",
+  "direcao": "N"
+ },
+ {
+  "id": "moto_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/moto_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/moto_E.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 43,
+  "descricao": "Motocicleta virado para leste",
+  "ancora_px": [
+   24,
+   37
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.86
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   27,
+   40,
+   10
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "moto_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/moto_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/moto_W.pixelbolt.json",
+  "largura_px": 48,
+  "altura_px": 43,
+  "descricao": "Motocicleta virado para oeste",
+  "ancora_px": [
+   24,
+   37
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.86
+  ],
+  "pegada_colisao_px": [
+   4.0,
+   27,
+   40,
+   10
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 12,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "bicicleta_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/bicicleta_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/bicicleta_E.pixelbolt.json",
+  "largura_px": 40,
+  "altura_px": 26,
+  "descricao": "Bicicleta virado para leste",
+  "ancora_px": [
+   20,
+   25
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.962
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   17,
+   30,
+   8
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "bicicleta_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/bicicleta_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/bicicleta_W.pixelbolt.json",
+  "largura_px": 40,
+  "altura_px": 26,
+  "descricao": "Bicicleta virado para oeste",
+  "ancora_px": [
+   20,
+   25
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.962
+  ],
+  "pegada_colisao_px": [
+   5.0,
+   17,
+   30,
+   8
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 5,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "onibus_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/onibus_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/onibus_E.pixelbolt.json",
+  "largura_px": 162,
+  "altura_px": 79,
+  "descricao": "Ônibus urbano virado para leste",
+  "ancora_px": [
+   81.0,
+   73
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.924
+  ],
+  "pegada_colisao_px": [
+   1.0,
+   39,
+   160,
+   34
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 18,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "onibus_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/onibus_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/onibus_W.pixelbolt.json",
+  "largura_px": 162,
+  "altura_px": 79,
+  "descricao": "Ônibus urbano virado para oeste",
+  "ancora_px": [
+   81.0,
+   73
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.924
+  ],
+  "pegada_colisao_px": [
+   1.0,
+   39,
+   160,
+   34
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 18,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ },
+ {
+  "id": "caminhao_E",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/caminhao_E.png",
+  "receita_pixelbolt": "recipes/09_veiculos/caminhao_E.pixelbolt.json",
+  "largura_px": 134,
+  "altura_px": 89,
+  "descricao": "Caminhão baú virado para leste",
+  "ancora_px": [
+   67.0,
+   83
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.933
+  ],
+  "pegada_colisao_px": [
+   1.0,
+   49,
+   132,
+   34
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 11,
+  "checagem_pixelbolt": "ok",
+  "direcao": "E"
+ },
+ {
+  "id": "caminhao_W",
+  "categoria": "09_veiculos",
+  "tipo": "veiculo",
+  "arquivo": "09_veiculos/caminhao_W.png",
+  "receita_pixelbolt": "recipes/09_veiculos/caminhao_W.pixelbolt.json",
+  "largura_px": 134,
+  "altura_px": 89,
+  "descricao": "Caminhão baú virado para oeste",
+  "ancora_px": [
+   67.0,
+   83
+  ],
+  "ancora_phaser": [
+   0.5,
+   0.933
+  ],
+  "pegada_colisao_px": [
+   1.0,
+   49,
+   132,
+   34
+  ],
+  "camada": "y-sort pela âncora",
+  "colisao": "Pegada = retângulo no chão (comprimento × profundidade); veículos em movimento usam a mesma pegada.",
+  "observacoes": "Direções E/W em perfil, N/S em vista frontal/traseira na projeção do jogo (y − z). W é o espelho de E. Variantes de cor: trocar a rampa da carroceria.",
+  "cores": 11,
+  "checagem_pixelbolt": "ok",
+  "direcao": "W"
+ }
+]
