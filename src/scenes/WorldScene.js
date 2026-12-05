@@ -3,6 +3,7 @@ import { loadPreparedMap } from "../data/mapLoader.js";
 import defaultWorldMods from "../data/world-mods.default.json";
 import { ModStore, mapVersionKey } from "./worldMods.js";
 import WorldChunkManager from "./WorldChunkManager.js";
+import { ySortDepth } from "./depthLayers.js";
 import {
   toWorld, pointInPolygon
 } from "../utils/geometry.js";
@@ -526,6 +527,9 @@ export default class WorldScene extends Phaser.Scene {
       const idle = { down: 1, left: 4, right: 7, up: 10 }[this.facing];
       this.player.setFrame(idle);
     }
+    // y-sort: quem tem o pé mais ao sul fica na frente (troncos, postes, portões, veículos).
+    // As copas usam DEPTH.OVERHEAD e ficam sempre acima do jogador.
+    this.player.setDepth(ySortDepth(this.player.y));
 
     const keyboardInteract = Phaser.Input.Keyboard.JustDown(this.keys.E);
     const touchInteract = touch.interact;

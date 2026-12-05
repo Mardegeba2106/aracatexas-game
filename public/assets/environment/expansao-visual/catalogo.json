@@ -2521,7 +2521,8 @@
   "colisao": "Pegada pequena na base.",
   "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
   "cores": 9,
-  "checagem_pixelbolt": "ok"
+  "checagem_pixelbolt": "ok",
+  "camada_superior_ate_y": 72
  },
  {
   "id": "bin_street",
@@ -2579,7 +2580,8 @@
   "colisao": "Pegada pequena na base.",
   "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
   "cores": 13,
-  "checagem_pixelbolt": "ok"
+  "checagem_pixelbolt": "ok",
+  "camada_superior_ate_y": 19
  },
  {
   "id": "bush_pequeno",
@@ -3739,7 +3741,8 @@
   "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
   "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
   "cores": 9,
-  "checagem_pixelbolt": "ok"
+  "checagem_pixelbolt": "ok",
+  "camada_superior_ate_y": 66
  },
  {
   "id": "tree_ipe_rosa",
@@ -3768,7 +3771,8 @@
   "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
   "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
   "cores": 10,
-  "checagem_pixelbolt": "ok"
+  "checagem_pixelbolt": "ok",
+  "camada_superior_ate_y": 66
  },
  {
   "id": "tree_mango",
@@ -3797,7 +3801,8 @@
   "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
   "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
   "cores": 9,
-  "checagem_pixelbolt": "ok"
+  "checagem_pixelbolt": "ok",
+  "camada_superior_ate_y": 82
  },
  {
   "id": "tree_palm",
@@ -3826,7 +3831,8 @@
   "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
   "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
   "cores": 10,
-  "checagem_pixelbolt": "ok"
+  "checagem_pixelbolt": "ok",
+  "camada_superior_ate_y": 59
  },
  {
   "id": "tree_small",
@@ -3855,7 +3861,8 @@
   "colisao": "Só o tronco/base bloqueia; a copa é decorativa.",
   "observacoes": "Sombra projetada embutida (alpha). Âncora = pé do tronco.",
   "cores": 11,
-  "checagem_pixelbolt": "ok"
+  "checagem_pixelbolt": "ok",
+  "camada_superior_ate_y": 48
  },
  {
   "id": "umbrella",
@@ -3884,7 +3891,8 @@
   "colisao": "Pegada pequena na base.",
   "observacoes": "Sombra projetada embutida (alpha). Âncora = base do objeto no chão.",
   "cores": 7,
-  "checagem_pixelbolt": "ok"
+  "checagem_pixelbolt": "ok",
+  "camada_superior_ate_y": 28
  },
  {
   "id": "water_fountain",

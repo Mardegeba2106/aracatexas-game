@@ -11,7 +11,7 @@ import { ModStore, ModPersistence, ids, parentOf, STORAGE_KEY, parseMods, mapVer
 import defaultWorldMods from "../data/world-mods.default.json";
 import { screenToWorld } from "./inspectorCore.js";
 import {
-  EditorSession, pickCandidates, locateElement, lotAssociations, describeElement, selectElementsInRect
+  EditorSession, pickCandidates, locateElement, lotAssociations, describeElement, selectElementsInRect, collisionOriginal
 } from "./worldEditorCore.js";
 import { ModeRegistry } from "./worldEditorModes.js";
 import { WorldEditorPanel } from "./worldEditorPanel.js";
@@ -163,8 +163,8 @@ export class WorldEditor {
 
   collisionDefault(el) {
     // Casas procedurais são apenas visuais; não criam colisão própria.
-    // Comportamento original dos demais elementos: tudo bloqueia, exceto o portão.
-    return el.kind === "gate" || el.kind === "house" ? false : true;
+    // Portão só bloqueia quando o sprite fechado está desenhado; o resto bloqueia por padrão.
+    return collisionOriginal(this.manager, el);
   }
 
   toggleCollision() {
@@ -409,7 +409,7 @@ export class WorldEditor {
     if (this.showGhosts) {
       for (const chunk of this.manager.loaded.values()) {
         for (const h of chunk.record?.editorHidden || []) {
-          const el = { geometry: h.kind === "tree" ? { type: "circle", x: h.point.x, y: h.point.y - 4, r: h.radius }
+          const el = { geometry: h.kind === "tree" || h.kind === "prop" ? { type: "circle", x: h.point.x, y: h.point.y - 4, r: h.radius }
             : h.kind === "wall" ? { type: "segment", a: h.segment.a, b: h.segment.b } : { type: "ring", ring: h.ring } };
           this.drawShape(g, el, this.store.effective(h.id).removed ? COLOR.removed : COLOR.hidden, w, 0.8);
         }

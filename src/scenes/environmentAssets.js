@@ -117,3 +117,37 @@ export function samplePolyline(line, distance) {
   }
   return null;
 }
+
+// ---------------------------------------------------------------------------
+// Camadas e colisão derivadas do catálogo (campos aditivos: `camada_superior_ate_y`,
+// `pegada_colisao_px`, `ancora_px`). Funções puras.
+// ---------------------------------------------------------------------------
+
+// Linha (em px do sprite) até onde o objeto fica SEMPRE acima do jogador (copa, telhado).
+// null = objeto inteiro entra no y-sort normal.
+export function overheadCutY(meta) {
+  const v = meta?.camada_superior_ate_y;
+  return Number.isFinite(v) && v > 0 && v < (meta?.altura_px ?? Infinity) ? v : null;
+}
+
+// Colisão do objeto em coordenadas de mundo, a partir da pegada do catálogo.
+// Retorna { type: "circle", x, y, radius } | { type: "segment", a, b, thickness } | null.
+export function propCollisionShape(meta, x, y, { flipX = false } = {}) {
+  const rect = meta?.pegada_colisao_px;
+  const anchor = meta?.ancora_px;
+  if (!Array.isArray(rect) || rect.length !== 4 || !Array.isArray(anchor)) return null;
+  const [rx, ry, rw, rh] = rect;
+  if (!(rw > 0 && rh > 0)) return null;
+  const left = x + (flipX ? anchor[0] - (rx + rw) : rx - anchor[0]);
+  const top = y + ry - anchor[1];
+  const cx = left + rw / 2, cy = top + rh / 2;
+  // Objetos estreitos (troncos, postes, hidrantes) viram círculos.
+  if (rw <= 16 && rh <= 16) return { type: "circle", x: cx, y: cy, radius: Math.max(3, Math.max(rw, rh) / 2) };
+  // Objetos largos viram um segmento com espessura = metade da profundidade.
+  const thickness = Math.max(3, rh / 2);
+  return {
+    type: "segment",
+    a: { x: left + thickness, y: cy }, b: { x: left + rw - thickness, y: cy },
+    thickness
+  };
+}

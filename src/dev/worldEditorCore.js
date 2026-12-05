@@ -103,6 +103,13 @@ function gateElement(lotKey, plan) {
 
 // Todos os elementos que cobrem o ponto, do mais "específico" para o mais geral.
 // Inclui os ocultos/removidos (fantasmas) para poderem ser selecionados e restaurados.
+// Colisão "de fábrica" de um elemento (sem edição do usuário).
+export function collisionOriginal(manager, el) {
+  if (el.kind === "house") return false;
+  if (el.kind === "gate") return manager?.gateSolid?.has(el.id) === true;
+  return true;
+}
+
 export function pickCandidates(manager, p, { wallTolerance = 7, includeLots = true } = {}) {
   const out = [];
   const seen = new Set();
@@ -140,7 +147,21 @@ export function pickCandidates(manager, p, { wallTolerance = 7, includeLots = tr
     }
     if (best) add(best.el);
   }
-  // árvores (visíveis e fantasmas)
+  // árvores e postes de rua (gerados pelo planejador; selecionáveis pelo sprite inteiro)
+  for (const { chunk, record } of records) {
+    for (const prop of record.props || []) {
+      const el = propElement(prop, chunk.key);
+      if (inBounds(el.bounds, p) && pointInPolygon(p, [el.geometry.ring])) add(el);
+    }
+    for (const h of record.editorHidden) {
+      if (h.kind === "prop" && Math.hypot(p.x - h.point.x, p.y - h.point.y) <= h.radius) {
+        add({ id: h.id, kind: "prop", label: PROP_LABEL, chunkKey: chunk.key, ghost: true,
+          bounds: { minX: h.point.x - h.radius - 4, minY: h.point.y - h.radius - 12, maxX: h.point.x + h.radius + 4, maxY: h.point.y + 8 },
+          geometry: { type: "circle", x: h.point.x, y: h.point.y - 4, r: h.radius }, parts: [], point: h.point, radius: h.radius });
+      }
+    }
+  }
+  // árvores do mapa (visíveis e fantasmas)
   for (const { chunk, record } of records) {
     for (const tree of record.trees) {
       if (Math.hypot(p.x - tree.point.x, p.y - tree.point.y) <= tree.radius) add(treeElement(tree, chunk.key));
@@ -181,6 +202,24 @@ export function pickCandidates(manager, p, { wallTolerance = 7, includeLots = tr
   return out;
 }
 
+const PROP_LABEL = "Poste / objeto de rua";
+
+// Poste ou árvore de rua: a área clicável é o sprite inteiro (copa incluída), vinda do catálogo.
+function propElement(prop, chunkKey) {
+  const m = prop.meta || {};
+  const ax = m.ancora_px?.[0] ?? 0, ay = m.ancora_px?.[1] ?? 0;
+  const w = m.largura_px ?? 16, h = m.altura_px ?? 16;
+  const x0 = prop.x - ax, y0 = prop.y - ay;
+  const ring = [{ x: x0, y: y0 }, { x: x0 + w, y: y0 }, { x: x0 + w, y: y0 + h }, { x: x0, y: y0 + h }];
+  const isTree = prop.kind === "tree";
+  return {
+    id: prop.id, kind: isTree ? "tree" : "prop", label: isTree ? "Árvore de rua" : PROP_LABEL, chunkKey,
+    bounds: { minX: x0, minY: y0, maxX: x0 + w, maxY: y0 + h },
+    geometry: { type: "ring", ring }, parts: [], point: { x: prop.x, y: prop.y },
+    radius: isTree ? 7 : 5, feature: { id: String(prop.id).slice(5) }, spriteId: prop.spriteId
+  };
+}
+
 function treeElement(tree, chunkKey) {
   return {
     id: ids.tree(tree.feature.id), kind: "tree", label: "Árvore", chunkKey,
@@ -201,6 +240,16 @@ export function locateElement(manager, id) {
     const lotKey = base.slice("house:".length);
     const loadedChunk = [...manager.loaded.values()].find(chunk => (chunk.houseKeys || []).includes(lotKey));
     return houseElement(manager, lotKey, loadedChunk?.key || null);
+  }
+  if (kind === "prop" || kind === "tree") {
+    for (const { chunk, record } of records) {
+      const prop = (record.props || []).find(x => x.id === base);
+      if (prop) return propElement(prop, chunk.key);
+      const ghost = record.editorHidden.find(x => x.id === base && x.kind === "prop");
+      if (ghost) return { id: ghost.id, kind: "prop", label: PROP_LABEL, chunkKey: chunk.key, ghost: true,
+        bounds: { minX: ghost.point.x - 9, minY: ghost.point.y - 17, maxX: ghost.point.x + 9, maxY: ghost.point.y + 8 },
+        geometry: { type: "circle", x: ghost.point.x, y: ghost.point.y - 4, r: ghost.radius }, parts: [], point: ghost.point, radius: ghost.radius };
+    }
   }
   if (kind === "tree") {
     const fid = base.slice(5);
@@ -266,6 +315,7 @@ export function selectElementsInRect(manager, rect, { crossing = false } = {}) {
       for (let i = 0; i < (item.polygons || []).length; i++) idsToCheck.add(ids.building(item.feature.id, i));
     }
     for (const tree of record.trees || []) idsToCheck.add(ids.tree(tree.feature.id));
+    for (const prop of record.props || []) idsToCheck.add(prop.id);
     for (const ghost of record.editorHidden || []) if (ghost.id) idsToCheck.add(ghost.id);
   }
   for (const [lotKey, plan] of manager.lotWallPlans || []) {
@@ -343,7 +393,7 @@ export function describeElement(manager, store, el, partFocus = null) {
     }
   }
   if (el.kind !== "lot" && el.kind !== "house") {
-    const original = el.kind === "gate" ? false : true;
+    const original = collisionOriginal(manager, el);
     const on = store.collisionEnabled(el.id, original);
     const explicit = eff.collision !== undefined;
     add("colisão", `${on ? "ativa" : "desativada"}${explicit ? " (editada)" : ""}`);

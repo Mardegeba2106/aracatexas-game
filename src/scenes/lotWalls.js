@@ -125,6 +125,8 @@ export function buildRoadSegments(roads, cfg = WALL_CFG) {
         const bx = line[j + 1][0] * PPM, by = -line[j + 1][1] * PPM;
         segs.push({
           ax, ay, bx, by, clear, sidewalk: sw > 0,
+          // Campos aditivos usados pelos props de rua: meia-largura do asfalto e id da via.
+          half, roadId: road.id ?? null,
           soft: sw === 0 && SOFT_HIGHWAYS.includes(String(road.highway || "").toLowerCase()),
           minX: Math.min(ax, bx) - clear, maxX: Math.max(ax, bx) + clear,
           minY: Math.min(ay, by) - clear, maxY: Math.max(ay, by) + clear

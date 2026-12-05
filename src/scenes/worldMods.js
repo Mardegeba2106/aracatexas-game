@@ -44,6 +44,7 @@ export function mapVersionKey(mapData) {
 //   tree:<id>
 //   wall:<lote>:<poligono>    (muro inteiro)  ->  wall:<lote>:<poligono>#<aresta>.<trecho>
 //   gate:<lote>:<poligono>
+//   prop:<chave>              (poste/placa/mobiliário de rua gerado)   tree:street:<chave> (árvore de rua)
 //   lot:<id>:<poligono>       (só seleção)
 export const ids = {
   building: (featureId, polygonIndex = 0) => `building:${featureId ?? "building"}:${polygonIndex}`,
@@ -53,6 +54,7 @@ export const ids = {
   wall: lotKey => `wall:${lotKey}`,
   wallPiece: (lotKey, piece) => `wall:${lotKey}#${piece}`,
   gate: lotKey => `gate:${lotKey}`,
+  prop: key => `prop:${key}`,
   part: (id, part) => `${id}#${part}`
 };
 

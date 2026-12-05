@@ -5,7 +5,9 @@ import ChunkStreamingManager from "./ChunkStreamingManager.js";
 import WorldLODManager from "./WorldLODManager.js";
 import { ids as modIds, applyWallMods } from "./worldMods.js";
 import HouseRenderer from "./houses/HouseRenderer.js";
-import { getAssetMeta, getAssetOrigin, treeSpriteForSeed, samplePolyline } from "./environmentAssets.js";
+import { getAssetMeta, getAssetOrigin, treeSpriteForSeed, overheadCutY, propCollisionShape } from "./environmentAssets.js";
+import { planStreetProps } from "./streetProps.js";
+import { DEPTH, ySortDepth } from "./depthLayers.js";
 
 const PPM = 16;
 const CHUNK_SIZE = 512;
@@ -318,6 +320,10 @@ export default class WorldChunkManager {
     this.lotWallGeometryCache = new Map();
     this.lotWallPlans = new Map();
     this.wallRoadSegments = buildRoadSegments(mapData.roadIndex || []);
+    // Vias "duras" (com asfalto) para validar onde árvores e postes podem ficar.
+    this.hardRoadSegs = this.wallRoadSegments.filter(seg => !seg.soft);
+    // Portões desenhados como sprite fechado (bloqueiam por padrão; o editor liga/desliga).
+    this.gateSolid = new Set();
     // World Editor: camada de modificações independente (null = sem edições).
     // Os dados originais do mapa nunca são alterados; ela só filtra o desenho e a colisão.
     this.worldMods = null;
@@ -372,7 +378,7 @@ export default class WorldChunkManager {
     if (!chunk || chunk.state !== "loaded" || !chunk.raw) return false;
     this.clearChunkRenderObjects(chunk);
     const rect = this.makeRect(chunk.cx, chunk.cy);
-    const record = this.normalizeRecord(chunk.raw);
+    const record = this.normalizeRecord(chunk.raw, rect, chunk.key);
     chunk.record = record;
     this.drawBlocks(chunk, record, rect);
     this.drawLots(chunk, record, rect);
@@ -446,10 +452,38 @@ export default class WorldChunkManager {
     return object;
   }
 
-  normalizeRecord(raw) {
+  // Catálogo da biblioteca de sprites (null se a expansão visual não foi carregada).
+  expansionCatalog() {
+    const catalog = this.scene.cache?.json?.get("exp-asset-catalog");
+    return Array.isArray(catalog) && catalog.length ? catalog : null;
+  }
+
+  nearHardRoadSegs(rect, pad = 200) {
+    return this.hardRoadSegs.filter(seg => seg.maxX >= rect.minX - pad && seg.minX <= rect.maxX + pad &&
+      seg.maxY >= rect.minY - pad && seg.minY <= rect.maxY + pad);
+  }
+
+  // Registra a colisão de um prop (círculo ou segmento) conforme o catálogo.
+  pushPropCollision(record, key, shape) {
+    if (!shape) return;
+    if (shape.type === "circle") {
+      record.collisions.push({ key, x: shape.x, y: shape.y, radius: shape.radius });
+      return;
+    }
+    const pad = shape.thickness + 12;
+    record.collisions.push({
+      key, segments: [{ a: shape.a, b: shape.b }], thickness: shape.thickness,
+      bounds: {
+        minX: Math.min(shape.a.x, shape.b.x) - pad, maxX: Math.max(shape.a.x, shape.b.x) + pad,
+        minY: Math.min(shape.a.y, shape.b.y) - pad, maxY: Math.max(shape.a.y, shape.b.y) + pad
+      }
+    });
+  }
+
+  normalizeRecord(raw, rect = null, chunkKey = "") {
     const record = {
       blocks: [], lots: [], roads: [], buildings: [],
-      trees: [], labels: [], collisions: [], roadItems: [],
+      trees: [], props: [], labels: [], collisions: [], roadItems: [],
       editorHidden: [] // elementos ocultos/removidos pelo World Editor (para listar/restaurar)
     };
 
@@ -506,12 +540,41 @@ export default class WorldChunkManager {
       if (this.modRendered(treeId)) record.trees.push({ feature: tree, point, radius, seed });
       else record.editorHidden.push({ id: treeId, kind: "tree", point, radius });
       if (this.modCollides(treeId, true)) {
-        record.collisions.push({
-          key: `tree:${tree.id}`,
-          x: point.x,
-          y: point.y + 3,
-          radius: 11
-        });
+        // Com os sprites novos a colisão acompanha o tronco do sprite escolhido (âncora = pé).
+        const catalog = this.expansionCatalog();
+        const shape = catalog
+          ? propCollisionShape(getAssetMeta(catalog, treeSpriteForSeed(seed, false)), point.x, point.y)
+          : null;
+        if (shape?.type === "circle") {
+          record.collisions.push({ key: `tree:${tree.id}`, x: shape.x, y: shape.y, radius: shape.radius });
+        } else {
+          record.collisions.push({ key: `tree:${tree.id}`, x: point.x, y: point.y + 3, radius: 11 });
+        }
+      }
+    }
+
+    // Árvores e postes de rua: planejados aqui (e não no desenho) para que o World Editor
+    // os enxergue como objetos, com ID estável, ocultar/remover e colisão ligável.
+    const catalog = this.expansionCatalog();
+    if (rect && catalog && this.scene.textures.exists("exp-urbano") &&
+        this.scene.textures.exists("exp-vegetacao")) {
+      const planned = planStreetProps({
+        roads: record.roads, rect, chunkKey, nearSegs: this.nearHardRoadSegs(rect), hash,
+        getSidewalkMeters: road => this.getSidewalkWidthMeters(road), ppm: PPM
+      });
+      for (const prop of planned) {
+        const meta = getAssetMeta(catalog, prop.spriteId);
+        if (!meta) continue;
+        if (this.modRendered(prop.id)) record.props.push({ ...prop, meta });
+        else {
+          record.editorHidden.push({
+            id: prop.id, kind: prop.kind === "tree" ? "tree" : "prop",
+            point: { x: prop.x, y: prop.y }, radius: prop.kind === "tree" ? 7 : 5
+          });
+        }
+        if (this.modCollides(prop.id, true)) {
+          this.pushPropCollision(record, prop.id, propCollisionShape(meta, prop.x, prop.y, { flipX: prop.flipX }));
+        }
       }
     }
 
@@ -602,7 +665,7 @@ export default class WorldChunkManager {
     let steps = 0;
     let collisionDataChanged = false;
     const stages = [
-      chunk => { if (this.retainRaw) chunk.raw = chunk.buildRaw; chunk.record = this.normalizeRecord(chunk.buildRaw); chunk.buildRect = this.makeRect(chunk.cx, chunk.cy); },
+      chunk => { if (this.retainRaw) chunk.raw = chunk.buildRaw; chunk.buildRect = this.makeRect(chunk.cx, chunk.cy); chunk.record = this.normalizeRecord(chunk.buildRaw, chunk.buildRect, chunk.key); },
       chunk => this.drawBlocks(chunk, chunk.record, chunk.buildRect),
       chunk => this.drawLots(chunk, chunk.record, chunk.buildRect),
       chunk => this.drawRoads(chunk, chunk.record, chunk.buildRect),
@@ -1574,11 +1637,21 @@ export default class WorldChunkManager {
         if (!meta?.largura_px) continue;
         const scaleX = length / meta.largura_px;
         if (scaleX < 0.78 || scaleX > 1.42) continue;
-        const sprite = this.scene.add.image(
-          (a.x + b.x) / 2, (a.y + b.y) / 2, "exp-muros", frame
-        ).setOrigin(...getAssetOrigin(meta, [0.5, 0.95]))
-          .setScale(scaleX, 1).setFlipX(dx < 0).setDepth(35.5);
+        const gx = (a.x + b.x) / 2, gy = (a.y + b.y) / 2;
+        const sprite = this.scene.add.image(gx, gy, "exp-muros", frame)
+          .setOrigin(...getAssetOrigin(meta, [0.5, 0.95]))
+          .setScale(scaleX, 1).setFlipX(dx < 0).setDepth(ySortDepth(gy));
         this.addWorldObject(chunk, sprite);
+        // O portão desenhado está fechado: ele bloqueia como o muro (ligável no World Editor).
+        this.gateSolid.add(modIds.gate(gate.lotKey));
+        if (this.modCollides(modIds.gate(gate.lotKey), true)) {
+          const pad = 14;
+          record.collisions.push({
+            key: `gatecol:${gate.lotKey}`, segments: [{ a, b }], thickness: WALL_CFG.thickness + 2,
+            bounds: { minX: Math.min(a.x, b.x) - pad, maxX: Math.max(a.x, b.x) + pad,
+              minY: Math.min(a.y, b.y) - pad, maxY: Math.max(a.y, b.y) + pad }
+          });
+        }
       }
     }
 
@@ -1630,6 +1703,49 @@ export default class WorldChunkManager {
     return 0;
   }
 
+  // Unico sistema de calcadas: cada trecho da rua recebe sua propria faixa texturizada,
+  // rotacionada conforme a direcao do segmento. As pontas se sobrepoem um pouco para
+  // evitar falhas entre segmentos e chunks.
+  drawSidewalkStrips(chunk, rect, roadside) {
+    const textureKey = "v4-surface-sidewalk";
+    const expandedSurface = this.scene.textures.exists("exp-superficies");
+    if (expandedSurface || this.scene.textures.exists(textureKey)) {
+      for (const entry of roadside) {
+        const expandedRect = {
+          minX: rect.minX - 8,
+          minY: rect.minY - 8,
+          maxX: rect.maxX + 8,
+          maxY: rect.maxY + 8
+        };
+        for (const line of entry.item.lines) {
+          for (let i = 0; i < line.length - 1; i++) {
+            const segment = clipSegment(line[i], line[i + 1], expandedRect);
+            if (!segment) continue;
+            const [a, b] = segment;
+            const dx = b.x - a.x;
+            const dy = b.y - a.y;
+            const length = Math.hypot(dx, dy);
+            if (length < 1) continue;
+            const sidewalkTexture = expandedSurface
+              ? this.scene.add.tileSprite(
+                  (a.x + b.x) / 2, (a.y + b.y) / 2,
+                  length + 16, entry.totalWidth,
+                  "exp-superficies", "calcada_concreto"
+                )
+              : this.scene.add.tileSprite(
+                  (a.x + b.x) / 2, (a.y + b.y) / 2,
+                  length + 16, entry.totalWidth, textureKey
+                );
+            sidewalkTexture.setOrigin(0.5)
+              .setRotation(Math.atan2(dy, dx)).setDepth(-2);
+            sidewalkTexture.setTileScale(expandedSurface ? 1 : 0.5, expandedSurface ? 1 : 0.5);
+            this.addWorldObject(chunk, sidewalkTexture);
+          }
+        }
+      }
+    }
+  }
+
   drawRoads(chunk, record, rect) {
     if (!record.roads.length) return;
 
@@ -1646,83 +1762,7 @@ export default class WorldChunkManager {
       });
     }
 
-    if (roadside.length && this.scene.v4Preview) {
-      // Na pr?via V4, cada trecho da rua recebe sua pr?pria faixa texturizada.
-      // As pontas se sobrep?em um pouco para evitar falhas entre segmentos e chunks.
-      const textureKey = "v4-surface-sidewalk";
-      const expandedSurface = this.scene.textures.exists("exp-superficies");
-      if (expandedSurface || this.scene.textures.exists(textureKey)) {
-        for (const entry of roadside) {
-          const expandedRect = {
-            minX: rect.minX - 8,
-            minY: rect.minY - 8,
-            maxX: rect.maxX + 8,
-            maxY: rect.maxY + 8
-          };
-          for (const line of entry.item.lines) {
-            for (let i = 0; i < line.length - 1; i++) {
-              const segment = clipSegment(line[i], line[i + 1], expandedRect);
-              if (!segment) continue;
-              const [a, b] = segment;
-              const dx = b.x - a.x;
-              const dy = b.y - a.y;
-              const length = Math.hypot(dx, dy);
-              if (length < 1) continue;
-              const sidewalkTexture = expandedSurface
-                ? this.scene.add.tileSprite(
-                    (a.x + b.x) / 2, (a.y + b.y) / 2,
-                    length + 16, entry.totalWidth,
-                    "exp-superficies", "calcada_concreto"
-                  )
-                : this.scene.add.tileSprite(
-                    (a.x + b.x) / 2, (a.y + b.y) / 2,
-                    length + 16, entry.totalWidth, textureKey
-                  );
-              sidewalkTexture.setOrigin(0.5)
-                .setRotation(Math.atan2(dy, dx)).setDepth(-2);
-              sidewalkTexture.setTileScale(expandedSurface ? 1 : 0.5, expandedSurface ? 1 : 0.5);
-              this.addWorldObject(chunk, sidewalkTexture);
-            }
-          }
-        }
-      }
-    } else if (roadside.length) {
-      // O modo normal mant?m a m?scara e as texturas da biblioteca V2.
-      const maskGraphics = this.scene.add.graphics().setDepth(-3);
-      for (const entry of roadside) {
-        maskGraphics.lineStyle(entry.totalWidth, 0xffffff, 1);
-        for (const line of entry.item.lines) {
-          if (line.length < 2) continue;
-          maskGraphics.beginPath();
-          maskGraphics.moveTo(line[0].x, line[0].y);
-          for (let i = 1; i < line.length; i++) {
-            maskGraphics.lineTo(line[i].x, line[i].y);
-          }
-          maskGraphics.strokePath();
-        }
-      }
-      maskGraphics.setVisible(false);
-      const sidewalkMask = maskGraphics.createGeometryMask();
-      this.addWorldObject(chunk, maskGraphics);
-
-      const textureKey = "roof-pavers-v2";
-      const expandedSurface = this.scene.textures.exists("exp-superficies");
-      if (expandedSurface || this.scene.textures.exists(textureKey)) {
-        const sidewalkTexture = expandedSurface
-          ? this.scene.add.tileSprite(
-              rect.minX, rect.minY, this.chunkSize + 1, this.chunkSize + 1,
-              "exp-superficies", "calcada_portuguesa"
-            )
-          : this.scene.add.tileSprite(
-              rect.minX, rect.minY, this.chunkSize + 1, this.chunkSize + 1,
-              textureKey
-            );
-        sidewalkTexture.setOrigin(0).setDepth(-2).setMask(sidewalkMask);
-        sidewalkTexture.setTileScale(1, 1);
-        sidewalkTexture.setTilePosition(rect.minX, rect.minY);
-        this.addWorldObject(chunk, sidewalkTexture);
-      }
-    }
+    if (roadside.length) this.drawSidewalkStrips(chunk, rect, roadside);
 
     // A borda externa fica atrÃ¡s da textura; antes ela era desenhada por cima
     // da calÃ§ada e escondia completamente o material tileÃ¡vel.
@@ -2045,11 +2085,8 @@ export default class WorldChunkManager {
       const seed = item.seed;
       if (spriteAtlas) {
         const spriteId = treeSpriteForSeed(seed, false);
-        const meta = getAssetMeta(catalog, spriteId);
-        const sprite = scene.add.image(p.x, p.y, "exp-vegetacao", spriteId)
-          .setOrigin(...getAssetOrigin(meta, [0.5, 0.94]))
-          .setDepth(45);
-        this.addWorldObject(chunk, sprite, "foliage");
+        this.addLayeredSprite(chunk, p.x, p.y, "exp-vegetacao", spriteId,
+          getAssetMeta(catalog, spriteId), { lodLayer: "foliage" });
         continue;
       }
 
@@ -2067,102 +2104,35 @@ export default class WorldChunkManager {
     }
   }
 
-  // Mobiliário e arborização determinísticos na faixa de calçada das vias reais.
-  // Os pontos são derivados das linhas OSM e pertencem a uma única chunk.
-  drawStreetProps(chunk, record, rect) {
+  // Cria o sprite de um objeto alto respeitando as camadas:
+  //  - parte de baixo (tronco/pé): y-sort com o jogador (passa na frente ou atrás conforme o y);
+  //  - parte de cima (copa, telhado, outdoor): SEMPRE acima do jogador, então quem passa por
+  //    baixo fica escondido. O corte vem de `camada_superior_ate_y` no catálogo.
+  addLayeredSprite(chunk, x, y, atlas, frame, meta, { flipX = false, lodLayer = null } = {}) {
     const scene = this.scene;
-    if (!scene.textures.exists("exp-urbano") ||
-        !scene.textures.exists("exp-vegetacao")) return;
-    const catalog = scene.cache?.json?.get("exp-asset-catalog") || [];
-    if (!catalog.length) return;
-    const insideChunk = p => p.x >= rect.minX && p.x < rect.maxX &&
-      p.y >= rect.minY && p.y < rect.maxY;
-    const addSprite = (x, y, atlas, frame, depth, layer) => {
-      const meta = getAssetMeta(catalog, frame);
-      if (!meta) return null;
-      const sprite = scene.add.image(x, y, atlas, frame)
-        .setOrigin(...getAssetOrigin(meta))
-        .setDepth(depth);
-      return this.addWorldObject(chunk, sprite, layer);
+    const origin = getAssetOrigin(meta, [0.5, 0.94]);
+    const make = (depth, crop) => {
+      const image = scene.add.image(x, y, atlas, frame).setOrigin(...origin).setDepth(depth);
+      if (flipX) image.setFlipX(true);
+      if (crop) image.setCrop(...crop);
+      return this.addWorldObject(chunk, image, lodLayer);
     };
+    const cut = overheadCutY(meta);
+    const width = meta?.largura_px, height = meta?.altura_px;
+    if (cut && width && height) {
+      make(ySortDepth(y), [0, cut, width, height - cut]);
+      make(DEPTH.OVERHEAD, [0, 0, width, cut]);
+    } else {
+      make(ySortDepth(y));
+    }
+  }
 
-    for (const road of record.roads) {
-      const sidewalkMeters = this.getSidewalkWidthMeters(road);
-      if (sidewalkMeters <= 0) continue;
-      const feature = road.feature || {};
-      const highway = String(feature.highway || "").toLowerCase();
-      const name = String(feature.name || "").normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "").toLowerCase();
-      const majorRoad = /^(primary|secondary|tertiary)/.test(highway) ||
-        name.includes("avenida brasilia");
-      const spacing = majorRoad ? 560 : 760;
-      const roadWidth = (feature.width_m || 7) * PPM;
-      const sidewalkWidth = sidewalkMeters * PPM;
-
-      for (let lineIndex = 0; lineIndex < road.lines.length; lineIndex++) {
-        const line = road.lines[lineIndex];
-        let totalLength = 0;
-        for (let i = 0; i < line.length - 1; i++) {
-          totalLength += Math.hypot(
-            line[i + 1].x - line[i].x,
-            line[i + 1].y - line[i].y
-          );
-        }
-        if (totalLength < 300) continue;
-
-        let distance = Math.min(spacing / 2, totalLength * 0.35);
-        let placementIndex = 0;
-        while (distance < totalLength - 120) {
-          const sample = samplePolyline(line, distance);
-          if (!sample) break;
-          const { point, tangent } = sample;
-          const normal = { x: -tangent.y, y: tangent.x };
-          const seed = hash(
-            `${feature.id ?? feature.name ?? highway}:${lineIndex}:${placementIndex}`
-          );
-          const side = seed % 2 ? 1 : -1;
-          const offset = roadWidth / 2 + sidewalkWidth * 0.58;
-          const lampPoint = {
-            x: point.x + normal.x * offset * side,
-            y: point.y + normal.y * offset * side
-          };
-
-          if (insideChunk(lampPoint)) {
-            const lampId = majorRoad ? "post_light" : "post_power";
-            addSprite(lampPoint.x, lampPoint.y, "exp-urbano", lampId, 48, "urbanProps");
-          }
-
-          // Uma árvore a cada dois postes, no passeio oposto para não sobrepor o poste.
-          if (placementIndex % 2 === 0) {
-            const treePoint = {
-              x: point.x - normal.x * offset * side,
-              y: point.y - normal.y * offset * side
-            };
-            if (insideChunk(treePoint)) {
-              const treeId = modIds.tree(
-                `street:${feature.id ?? feature.name ?? highway}:${lineIndex}:${placementIndex}`
-              );
-              const radius = 6;
-              if (this.modRendered(treeId)) {
-                const spriteId = treeSpriteForSeed(seed, majorRoad);
-                addSprite(treePoint.x, treePoint.y, "exp-vegetacao", spriteId, 45, "foliage");
-              } else {
-                record.editorHidden.push({
-                  id: treeId, kind: "tree", point: treePoint, radius
-                });
-              }
-              if (this.modCollides(treeId, true)) {
-                record.collisions.push({
-                  key: treeId, x: treePoint.x, y: treePoint.y + 1, radius
-                });
-              }
-            }
-          }
-
-          placementIndex++;
-          distance += spacing + (seed % 121) - 60;
-        }
-      }
+  // Desenha árvores e postes de rua já planejados em normalizeRecord (record.props).
+  drawStreetProps(chunk, record) {
+    for (const prop of record.props || []) {
+      this.addLayeredSprite(chunk, prop.x, prop.y, prop.atlas, prop.spriteId, prop.meta, {
+        flipX: prop.flipX, lodLayer: prop.kind === "tree" ? "foliage" : "urbanProps"
+      });
     }
   }
 
