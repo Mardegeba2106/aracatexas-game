@@ -1,34 +1,34 @@
 {
-    "name":  "aracatexas-game",
-    "version":  "0.1.0",
-    "private":  true,
-    "type":  "module",
-    "scripts":  {
-                    "dev":  "vite --host 0.0.0.0",
-                    "build":  "vite build",
-                    "preview":  "vite preview --host 0.0.0.0",
-                    "prepare:map":  "python scripts/prepare_map.py \u0026\u0026 npm run split:lots",
-                    "assets":  "python scripts/generate_assets.py",
-                    "test:data":  "python -m unittest discover -s tests -v",
-                    "split:map":  "python scripts/split_map_chunks.py \u0026\u0026 python scripts/build_road_index.py",
-                    "split:lots":  "python scripts/split_through_lots.py \u0026\u0026 npm run split:map \u0026\u0026 node scripts/compute_wall_ownership.mjs \u0026\u0026 npm run split:map",
-                    "test:walls":  "node scripts/test_lot_walls.mjs",
-                    "test:freecam":  "node scripts/test_free_camera.mjs",
-                    "test:streaming":  "node scripts/test_chunk_streaming.mjs",
-                    "test:inspector":  "node scripts/test_world_inspector.mjs",
-                    "test:ownership":  "node scripts/test_wall_ownership.mjs",
-                    "test:editor":  "node scripts/test_world_editor.mjs",
-                    "test:editor:ui":  "node scripts/test_world_editor_ui.mjs",
-                    "test:e2e":  "node scripts/e2e_dev_tools.mjs",
-                    "test:houses":  "node scripts/test_house_spec.mjs && node scripts/test_house_faces.mjs && node scripts/test_house_quads.mjs",
-                    "test:properties":  "node scripts/test_property_spec.mjs && node scripts/test_property_shapes.mjs",
-                    "test:search":  "node scripts/test_world_search.mjs && node scripts/test_world_search_ui.mjs",
-                    "test:environment-assets":  "node scripts/test_environment_assets.mjs"
-                },
-    "dependencies":  {
-                         "phaser":  "3.90.0"
-                     },
-    "devDependencies":  {
-                            "vite":  "8.3.6"
-                        }
+    "name": "aracatexas-game",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "prepare:map": "python scripts/prepare_map.py && npm run split:lots",
+        "assets": "python scripts/generate_assets.py",
+        "test:data": "python -m unittest discover -s tests -v",
+        "split:map": "python scripts/split_map_chunks.py && python scripts/build_road_index.py",
+        "split:lots": "python scripts/split_through_lots.py && npm run split:map && node scripts/compute_wall_ownership.mjs && npm run split:map",
+        "test:walls": "node scripts/test_lot_walls.mjs",
+        "test:freecam": "node scripts/test_free_camera.mjs",
+        "test:streaming": "node scripts/test_chunk_streaming.mjs",
+        "test:inspector": "node scripts/test_world_inspector.mjs",
+        "test:ownership": "node scripts/test_wall_ownership.mjs",
+        "test:editor": "node scripts/test_world_editor.mjs",
+        "test:editor:ui": "node scripts/test_world_editor_ui.mjs",
+        "test:e2e": "node scripts/e2e_dev_tools.mjs",
+        "test:houses": "node scripts/test_house_spec.mjs && node scripts/test_house_faces.mjs && node scripts/test_house_quads.mjs",
+        "test:properties": "node scripts/test_property_spec.mjs && node scripts/test_property_shapes.mjs",
+        "test:search": "node scripts/test_world_search.mjs && node scripts/test_world_search_ui.mjs",
+        "test:environment-assets": "node scripts/test_environment_assets.mjs"
+    },
+    "dependencies": {
+        "phaser": "3.90.0"
+    },
+    "devDependencies": {
+        "vite": "8.3.7"
+    }
 }
