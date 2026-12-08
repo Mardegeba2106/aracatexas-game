@@ -23,7 +23,9 @@
         "test:houses": "node scripts/test_house_spec.mjs && node scripts/test_house_faces.mjs && node scripts/test_house_quads.mjs",
         "test:properties": "node scripts/test_property_spec.mjs && node scripts/test_property_shapes.mjs",
         "test:search": "node scripts/test_world_search.mjs && node scripts/test_world_search_ui.mjs",
-        "test:environment-assets": "node scripts/test_environment_assets.mjs"
+        "test:environment-assets": "node scripts/test_environment_assets.mjs",
+        "analyze:sprite-eligibility": "node scripts/analyze_sprite_eligibility.mjs",
+        "test:sidewalks:unified": "node scripts/test_sidewalks_unified.mjs"
     },
     "dependencies": {
         "phaser": "3.90.0"
