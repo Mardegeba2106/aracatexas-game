@@ -77,6 +77,11 @@ O recorte usa como centro longitude `-50.43568`, latitude `-21.22224` e raio de 
 
 ## 4. Executar o jogo
 
+**Modelo principal:** `http://localhost:5173/?properties=all`
+
+O jogo inicia com o visual V4, casas procedurais e todas as propriedades elegiveis. Abrir `http://localhost:5173/` mostra o mesmo modelo; nao e necessario ativar modos de preview.
+
+
 Depois de preparar o mapa:
 
 ```powershell

@@ -248,12 +248,12 @@ function layOutBack(model, rect, rng) {
   return openings;
 }
 
-const OWNER_MARGIN_CHUNKS = 1; // = marginChunks do WorldChunkManager
-const withinOwnerMargin = (points, owner, chunkSize) =>
+export const OWNER_MARGIN_CHUNKS = 1; // = marginChunks do WorldChunkManager
+export const withinOwnerMargin = (points, owner, chunkSize) =>
   chunkRange(points, chunkSize).every(c =>
     Math.abs(c.cx - owner.cx) <= OWNER_MARGIN_CHUNKS && Math.abs(c.cy - owner.cy) <= OWNER_MARGIN_CHUNKS);
 
-function chunkRange(points, chunkSize) {
+export function chunkRange(points, chunkSize) {
   let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
   for (const p of points) {
     minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x);

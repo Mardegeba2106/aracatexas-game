@@ -1,5 +1,15 @@
 # Araçatexas — estado atual
 
+
+## Modelo principal (08/12/2026)
+
+- Branch oficial de publicacao: `main`.
+- URL principal para inspecao: `http://localhost:5173/?properties=all`.
+- O visual V4, as casas procedurais e as propriedades completas estao integrados ao carregamento normal do jogo. A raiz `http://localhost:5173/` abre o mesmo modelo.
+- `?properties=1`, `?houses=1` e `?v4preview=1` eram chaves de experimentacao; nao representam versoes separadas do jogo e nao sao necessarias para o modelo principal.
+- Busca de mundo disponivel no modo de desenvolvimento (F9).
+- Validacao de 08/12/2026: testes de propriedades, busca, casas, streaming/LOD, assets ambientais e build de producao passaram.
+
 **Última atualização:** 21/11/2026
 **Raiz oficial:** C:\Users\guilh\Desktop\python\aracatexas-game
 **Branch de publicação:** main

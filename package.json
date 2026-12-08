@@ -21,6 +21,8 @@
                     "test:editor:ui":  "node scripts/test_world_editor_ui.mjs",
                     "test:e2e":  "node scripts/e2e_dev_tools.mjs",
                     "test:houses":  "node scripts/test_house_spec.mjs && node scripts/test_house_faces.mjs && node scripts/test_house_quads.mjs",
+                    "test:properties":  "node scripts/test_property_spec.mjs && node scripts/test_property_shapes.mjs",
+                    "test:search":  "node scripts/test_world_search.mjs && node scripts/test_world_search_ui.mjs",
                     "test:environment-assets":  "node scripts/test_environment_assets.mjs"
                 },
     "dependencies":  {

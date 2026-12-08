@@ -5,6 +5,7 @@ import ChunkStreamingManager from "./ChunkStreamingManager.js";
 import WorldLODManager from "./WorldLODManager.js";
 import { ids as modIds, applyWallMods } from "./worldMods.js";
 import HouseRenderer from "./houses/HouseRenderer.js";
+import PropertyRenderer from "./houses/PropertyRenderer.js";
 import { getAssetMeta, getAssetOrigin, treeSpriteForSeed, overheadCutY, propCollisionShape } from "./environmentAssets.js";
 import { planStreetProps } from "./streetProps.js";
 import { DEPTH, ySortDepth } from "./depthLayers.js";
@@ -296,9 +297,10 @@ export default class WorldChunkManager {
     this.buildBudgetMs = 6;
     this.maxBuildStepsPerFrame = 3;
     this.lodManager = new WorldLODManager();
-    // Casas procedurais (protÃ³tipo): ligadas por ?houses=1; desligado = nenhum custo nem mudanÃ§a.
-    this.houses = typeof window !== "undefined" &&
-      new URLSearchParams(window.location.search).get("houses") === "1" ? new HouseRenderer(this) : null;
+    // Modelo principal: casas procedurais e propriedades completas em todos os lotes elegiveis.
+    // Nao depende de flags na URL: o jogador sempre ve a versao atual do mundo.
+    this.houses = new HouseRenderer(this);
+    this.properties = new PropertyRenderer(this, this.houses, "all");
     this.visibleKeys = new Set();
     this.prefetchKeys = new Set();
     this.streamTick = 0;
@@ -1853,6 +1855,7 @@ export default class WorldChunkManager {
 
   drawBuildings(chunk, record, rect) {
     this.houses?.drawChunk(chunk, record);
+    this.properties?.drawChunk(chunk, record);
     chunk.buildingsRendered = false;
     if (!this.showBuildings || !record.buildings.length) return;
     chunk.buildingsRendered = true;
@@ -2108,12 +2111,13 @@ export default class WorldChunkManager {
   //  - parte de baixo (tronco/pé): y-sort com o jogador (passa na frente ou atrás conforme o y);
   //  - parte de cima (copa, telhado, outdoor): SEMPRE acima do jogador, então quem passa por
   //    baixo fica escondido. O corte vem de `camada_superior_ate_y` no catálogo.
-  addLayeredSprite(chunk, x, y, atlas, frame, meta, { flipX = false, lodLayer = null } = {}) {
+  addLayeredSprite(chunk, x, y, atlas, frame, meta, { flipX = false, lodLayer = null, scale = 1 } = {}) {
     const scene = this.scene;
     const origin = getAssetOrigin(meta, [0.5, 0.94]);
     const make = (depth, crop) => {
       const image = scene.add.image(x, y, atlas, frame).setOrigin(...origin).setDepth(depth);
       if (flipX) image.setFlipX(true);
+      if (scale !== 1) image.setScale(scale);
       if (crop) image.setCrop(...crop);
       return this.addWorldObject(chunk, image, lodLayer);
     };

@@ -49,7 +49,7 @@ export default class WorldScene extends Phaser.Scene {
     this.toastUntil = 0;
     this.minimapLastRenderAt = 0;
     this.minimapFocus = null;
-    this.v4Preview = new URLSearchParams(window.location.search).get("v4preview") === "1";
+    this.v4Preview = true; // visual V4 integrado ao modelo principal, sem precisar de ?v4preview=1
     this.performanceMetrics = {
       elapsedMs: 0, frames: 0, fps: 0, averageFps: 0,
       minFps: 0, maxFps: 0, frameMs: 0, maxFrameMs: 0,
@@ -273,6 +273,10 @@ export default class WorldScene extends Phaser.Scene {
       // Dev Mode: World Editor (F8). Modifica o mundo por uma camada separada dos dados do mapa.
       import("../dev/WorldEditor.js").then(({ WorldEditor }) => {
         this.devEditor = new WorldEditor(this);
+      });
+      // Dev Mode: busca de itens e construcoes (F9). Leva a camera livre ate o item.
+      import("../dev/WorldSearch.js").then(({ WorldSearch }) => {
+        this.devSearch = new WorldSearch(this);
       });
       window.__araScene = this; // so em desenvolvimento: facilita testes automatizados
     }
