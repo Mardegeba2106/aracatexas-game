@@ -10,6 +10,8 @@ import { buildHouseFaces } from "./houseFaces.js";
 import { mixColor } from "../lotWalls.js";
 import { buildHouseQuads, packQuadStrip, roofColorOf, ATLAS_KEY } from "./houseQuads.js";
 import { chooseHouseSprite } from "../environmentAssets.js";
+import { chooseMapMatchedCompactaSprite } from "./compactaAngleSprites.js";
+import { ySortDepth } from "../depthLayers.js";
 const OUTLINE = 0x2b1c15;
 
 function scaled(pts, k) {
@@ -127,10 +129,23 @@ export default class HouseRenderer {
         }
 
         const catalog = m.scene.cache?.json?.get("exp-asset-catalog") || [];
+        const compactaCatalog = m.scene.cache?.json?.get("compacta-match-v3-catalog") || null;
         const commercialLot = item.feature?.zone === "mixed" && spec.seed % 6 === 0;
-        const spriteAsset = catalog.length && m.scene.textures.exists("exp-construcoes")
-          ? chooseHouseSprite(spec, catalog, { commercial: commercialLot })
+
+        // Prioriza a família 3D correspondente ao HouseSpec exato do lote.
+        // Se qualquer medida, abertura ou material não coincidir, mantém o renderer existente.
+        const compactaCandidate = !commercialLot
+          ? chooseMapMatchedCompactaSprite(spec, compactaCatalog)
           : null;
+        const compactaSprite = compactaCandidate &&
+          m.scene.textures.exists(compactaCandidate.atlasKey)
+            ? compactaCandidate
+            : null;
+        const legacySprite = !compactaSprite && catalog.length &&
+          m.scene.textures.exists("exp-construcoes")
+            ? chooseHouseSprite(spec, catalog, { commercial: commercialLot })
+            : null;
+        const spriteAsset = compactaSprite || legacySprite;
 
         if (!far) {
           far = m.addWorldObject(chunk, m.scene.add.graphics().setDepth(31), "houseFar");
@@ -147,12 +162,18 @@ export default class HouseRenderer {
             x: spec.frame.origin.x + spec.frame.u.x * frontS + spec.frame.v.x * frontT,
             y: spec.frame.origin.y + spec.frame.u.y * frontS + spec.frame.v.y * frontT
           };
+          const matchedAtlas = !!spriteAsset.atlasKey;
+          const textureKey = spriteAsset.atlasKey || "exp-construcoes";
+          const frameName = spriteAsset.frameName || spriteAsset.id;
+          const scaleX = spriteAsset.phaserScale ?? spriteAsset.scaleX;
+          const scaleY = spriteAsset.phaserScale ?? spriteAsset.scaleY;
+          const spriteDepth = matchedAtlas ? ySortDepth(anchor.y) : 31;
           const sprite = m.scene.add.image(
-            anchor.x, anchor.y, "exp-construcoes", spriteAsset.id
+            anchor.x, anchor.y, textureKey, frameName
           ).setOrigin(...spriteAsset.origin)
-            .setScale(spriteAsset.scaleX, spriteAsset.scaleY)
+            .setScale(scaleX, scaleY)
             .setFlipX(spriteAsset.flipX)
-            .setDepth(31);
+            .setDepth(spriteDepth);
           m.addWorldObject(chunk, sprite, "houseBody");
           far.fillStyle(mixColor(roofColorOf(spec), 0.95), 1);
           far.fillPoints(set.silhouette, true);

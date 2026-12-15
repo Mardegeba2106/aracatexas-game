@@ -1,0 +1,1286 @@
+{
+  "frames": {
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2280": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.264,
+        "y": 0.525424
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2415": {
+      "frame": {
+        "x": 131,
+        "y": 2,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.564972
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1845": {
+      "frame": {
+        "x": 260,
+        "y": 2,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.464,
+        "y": 0.384181
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2400": {
+      "frame": {
+        "x": 389,
+        "y": 2,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.564972
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2420": {
+      "frame": {
+        "x": 518,
+        "y": 2,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.208,
+        "y": 0.570621
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2565": {
+      "frame": {
+        "x": 647,
+        "y": 2,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.144,
+        "y": 0.615819
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1860": {
+      "frame": {
+        "x": 776,
+        "y": 2,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.456,
+        "y": 0.384181
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2295": {
+      "frame": {
+        "x": 905,
+        "y": 2,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.256,
+        "y": 0.531073
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2420": {
+      "frame": {
+        "x": 2,
+        "y": 183,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.208,
+        "y": 0.570621
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a1860": {
+      "frame": {
+        "x": 131,
+        "y": 183,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.456,
+        "y": 0.384181
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2395": {
+      "frame": {
+        "x": 260,
+        "y": 183,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.564972
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2410": {
+      "frame": {
+        "x": 389,
+        "y": 183,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.564972
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2415": {
+      "frame": {
+        "x": 518,
+        "y": 183,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.564972
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2420": {
+      "frame": {
+        "x": 647,
+        "y": 183,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.208,
+        "y": 0.570621
+      }
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2435": {
+      "frame": {
+        "x": 776,
+        "y": 183,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.2,
+        "y": 0.576271
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a2415": {
+      "frame": {
+        "x": 905,
+        "y": 183,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.232,
+        "y": 0.559322
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2395": {
+      "frame": {
+        "x": 2,
+        "y": 364,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.24,
+        "y": 0.559322
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2415": {
+      "frame": {
+        "x": 131,
+        "y": 364,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.232,
+        "y": 0.559322
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2660": {
+      "frame": {
+        "x": 260,
+        "y": 364,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.136,
+        "y": 0.649718
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a2390": {
+      "frame": {
+        "x": 389,
+        "y": 364,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.24,
+        "y": 0.559322
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2390": {
+      "frame": {
+        "x": 518,
+        "y": 364,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.24,
+        "y": 0.559322
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2410": {
+      "frame": {
+        "x": 647,
+        "y": 364,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.232,
+        "y": 0.559322
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2415": {
+      "frame": {
+        "x": 776,
+        "y": 364,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.232,
+        "y": 0.559322
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2420": {
+      "frame": {
+        "x": 905,
+        "y": 364,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.232,
+        "y": 0.564972
+      }
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2425": {
+      "frame": {
+        "x": 2,
+        "y": 545,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.224,
+        "y": 0.564972
+      }
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1835": {
+      "frame": {
+        "x": 131,
+        "y": 545,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.48,
+        "y": 0.446328
+      }
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1845": {
+      "frame": {
+        "x": 260,
+        "y": 545,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.472,
+        "y": 0.451977
+      }
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a1845": {
+      "frame": {
+        "x": 389,
+        "y": 545,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.472,
+        "y": 0.451977
+      }
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a2415": {
+      "frame": {
+        "x": 518,
+        "y": 545,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.224,
+        "y": 0.559322
+      }
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a2390": {
+      "frame": {
+        "x": 647,
+        "y": 545,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.232,
+        "y": 0.553672
+      }
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a2420": {
+      "frame": {
+        "x": 776,
+        "y": 545,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.224,
+        "y": 0.559322
+      }
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1855": {
+      "frame": {
+        "x": 905,
+        "y": 545,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.472,
+        "y": 0.519774
+      }
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1855": {
+      "frame": {
+        "x": 2,
+        "y": 726,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.472,
+        "y": 0.519774
+      }
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a2390": {
+      "frame": {
+        "x": 131,
+        "y": 726,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.256,
+        "y": 0.548023
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2415": {
+      "frame": {
+        "x": 260,
+        "y": 726,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.542373
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2420": {
+      "frame": {
+        "x": 389,
+        "y": 726,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.542373
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1840": {
+      "frame": {
+        "x": 518,
+        "y": 726,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.472,
+        "y": 0.40113
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2390": {
+      "frame": {
+        "x": 647,
+        "y": 726,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.224,
+        "y": 0.536723
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2410": {
+      "frame": {
+        "x": 776,
+        "y": 726,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.542373
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2415": {
+      "frame": {
+        "x": 905,
+        "y": 726,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.542373
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2420": {
+      "frame": {
+        "x": 2,
+        "y": 907,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.542373
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2435": {
+      "frame": {
+        "x": 131,
+        "y": 907,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.208,
+        "y": 0.548023
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2660": {
+      "frame": {
+        "x": 260,
+        "y": 907,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.112,
+        "y": 0.644068
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1850": {
+      "frame": {
+        "x": 389,
+        "y": 907,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.464,
+        "y": 0.40678
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2390": {
+      "frame": {
+        "x": 518,
+        "y": 907,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.224,
+        "y": 0.536723
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2410": {
+      "frame": {
+        "x": 647,
+        "y": 907,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.542373
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2280": {
+      "frame": {
+        "x": 776,
+        "y": 907,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.264,
+        "y": 0.502825
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2295": {
+      "frame": {
+        "x": 905,
+        "y": 907,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.264,
+        "y": 0.502825
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2385": {
+      "frame": {
+        "x": 2,
+        "y": 1088,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.224,
+        "y": 0.536723
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2410": {
+      "frame": {
+        "x": 131,
+        "y": 1088,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.542373
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2415": {
+      "frame": {
+        "x": 260,
+        "y": 1088,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.542373
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2420": {
+      "frame": {
+        "x": 389,
+        "y": 1088,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.216,
+        "y": 0.542373
+      }
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2430": {
+      "frame": {
+        "x": 518,
+        "y": 1088,
+        "w": 125,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 177
+      },
+      "pivot": {
+        "x": 0.208,
+        "y": 0.542373
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas Sprite Factory map-matched compacta v3",
+    "image": "compacta_match_v3_angle_q2.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1032,
+      "h": 1267
+    },
+    "scale": "1"
+  }
+}

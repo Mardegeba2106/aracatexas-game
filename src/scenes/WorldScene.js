@@ -122,6 +122,23 @@ export default class WorldScene extends Phaser.Scene {
       );
     }
 
+    // Sprites 3D da casa compacta: variantes geradas para ângulo, dimensões,
+    // altura do telhado e disposição real das aberturas de cada lote compatível.
+    const compactaMatchBase = "assets/environment/compacta-matched-v3/";
+    this.load.json(
+      "compacta-match-v3-catalog",
+      assetUrl(compactaMatchBase + "catalog.json")
+    );
+    for (let quadrant = 0; quadrant < 4; quadrant++) {
+      const key = "compacta-match-v3-angle-q" + quadrant;
+      const name = "compacta_match_v3_angle_q" + quadrant;
+      this.load.atlas(
+        key,
+        assetUrl(compactaMatchBase + name + ".png"),
+        assetUrl(compactaMatchBase + name + ".json")
+      );
+    }
+
     // Complete top-down residential compositions. The angled-front references
     // stay out of this scene because the game camera is top-down.
   }

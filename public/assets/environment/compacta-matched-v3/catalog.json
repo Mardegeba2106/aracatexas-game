@@ -1,0 +1,4709 @@
+{
+  "model_family": "popular_compacta_match_v3",
+  "source": "Exact HouseSpec geometry: footprint, roof rise, ridge axis, front layout and opening positions",
+  "camera_fixed": true,
+  "angle_step_deg": 0.5,
+  "game_pixels_per_metre": 16.0,
+  "camera_source_pixels_per_metre": 43.76068376,
+  "world_pixel_scale": 0.365625,
+  "vertical_compensation": 1.4142135623730951,
+  "canvas": [
+    125,
+    177
+  ],
+  "candidate_lots": 197,
+  "variant_count": 159,
+  "atlases": {
+    "0": {
+      "key": "compacta-match-v3-angle-q0",
+      "png": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q0.png",
+      "json": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q0.json",
+      "size": [
+        1032,
+        1267
+      ],
+      "frame_count": 49
+    },
+    "1": {
+      "key": "compacta-match-v3-angle-q1",
+      "png": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q1.png",
+      "json": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q1.json",
+      "size": [
+        1032,
+        724
+      ],
+      "frame_count": 32
+    },
+    "2": {
+      "key": "compacta-match-v3-angle-q2",
+      "png": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q2.png",
+      "json": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q2.json",
+      "size": [
+        1032,
+        1267
+      ],
+      "frame_count": 53
+    },
+    "3": {
+      "key": "compacta-match-v3-angle-q3",
+      "png": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q3.png",
+      "json": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q3.json",
+      "size": [
+        1032,
+        724
+      ],
+      "frame_count": 25
+    }
+  },
+  "variants": {
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0055": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0055",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0055",
+      "angle_deg": 5.5,
+      "angle_tenths": 55,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_2c67180ce942_a:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 1.087957,
+      "fit_scale": 0.33606557,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0055.png",
+      "colors": 367
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0495": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0495",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0495",
+      "angle_deg": 49.5,
+      "angle_tenths": 495,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_3902c19f3fe1_b:0",
+        "lot_66c0ddf75555_b:0"
+      ],
+      "origin": [
+        0.744,
+        0.813559
+      ],
+      "phaser_scale": 1.400076,
+      "fit_scale": 0.2611465,
+      "anchor_px": [
+        93,
+        144
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0495.png",
+      "colors": 202
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0620": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0620",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0620",
+      "angle_deg": 62.0,
+      "angle_tenths": 620,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_26f3b7533147_a:0"
+      ],
+      "origin": [
+        0.792,
+        0.779661
+      ],
+      "phaser_scale": 1.349543,
+      "fit_scale": 0.27092511,
+      "anchor_px": [
+        99,
+        138
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0620.png",
+      "colors": 248
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0625": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0625",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0625",
+      "angle_deg": 62.5,
+      "angle_tenths": 625,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_e5c948a6125e:0"
+      ],
+      "origin": [
+        0.792,
+        0.779661
+      ],
+      "phaser_scale": 1.34657,
+      "fit_scale": 0.27152318,
+      "anchor_px": [
+        99,
+        138
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0625.png",
+      "colors": 250
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0740": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0740",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0740",
+      "angle_deg": 74.0,
+      "angle_tenths": 740,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_806c723a8619_b:0"
+      ],
+      "origin": [
+        0.84,
+        0.740113
+      ],
+      "phaser_scale": 1.239558,
+      "fit_scale": 0.29496403,
+      "anchor_px": [
+        105,
+        131
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0740.png",
+      "colors": 283
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0880": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0880",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0880",
+      "angle_deg": 88.0,
+      "angle_tenths": 880,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_95da1ce8741b_b:0"
+      ],
+      "origin": [
+        0.928,
+        0.689266
+      ],
+      "phaser_scale": 1.043369,
+      "fit_scale": 0.35042735,
+      "anchor_px": [
+        116,
+        122
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0880.png",
+      "colors": 376
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0945": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0945",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0945",
+      "angle_deg": 94.5,
+      "angle_tenths": 945,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_154e335a4976_a:0"
+      ],
+      "origin": [
+        0.904,
+        0.655367
+      ],
+      "phaser_scale": 1.084985,
+      "fit_scale": 0.3369863,
+      "anchor_px": [
+        113,
+        116
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0945.png",
+      "colors": 301
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1390": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1390",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1390",
+      "angle_deg": 139.0,
+      "angle_tenths": 1390,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_36a824e821cb_a:0"
+      ],
+      "origin": [
+        0.712,
+        0.508475
+      ],
+      "phaser_scale": 1.400076,
+      "fit_scale": 0.2611465,
+      "anchor_px": [
+        89,
+        90
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1390.png",
+      "colors": 196
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1520": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1520",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1520",
+      "angle_deg": 152.0,
+      "angle_tenths": 1520,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_7018958e63e6_a:0"
+      ],
+      "origin": [
+        0.656,
+        0.468927
+      ],
+      "phaser_scale": 1.343598,
+      "fit_scale": 0.27212389,
+      "anchor_px": [
+        82,
+        83
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1520.png",
+      "colors": 262
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2280": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2280",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2280",
+      "angle_deg": 228.0,
+      "angle_tenths": 2280,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_9de74230a20e_a:0"
+      ],
+      "origin": [
+        0.264,
+        0.525424
+      ],
+      "phaser_scale": 1.403049,
+      "fit_scale": 0.26059322,
+      "anchor_px": [
+        33,
+        93
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2280.png",
+      "colors": 198
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2415": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2415",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2415",
+      "angle_deg": 241.5,
+      "angle_tenths": 2415,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_78d34cd90f81_a:0"
+      ],
+      "origin": [
+        0.216,
+        0.564972
+      ],
+      "phaser_scale": 1.352515,
+      "fit_scale": 0.27032967,
+      "anchor_px": [
+        27,
+        100
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2415.png",
+      "colors": 257
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a0050": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a0050",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a0050",
+      "angle_deg": 5.0,
+      "angle_tenths": 50,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_b226e8103567_b:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 1.082012,
+      "fit_scale": 0.33791209,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a0050.png",
+      "colors": 402
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1385": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1385",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1385",
+      "angle_deg": 138.5,
+      "angle_tenths": 1385,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_03c340af5611_b:0"
+      ],
+      "origin": [
+        0.712,
+        0.508475
+      ],
+      "phaser_scale": 1.400076,
+      "fit_scale": 0.2611465,
+      "anchor_px": [
+        89,
+        90
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1385.png",
+      "colors": 208
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1520": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1520",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1520",
+      "angle_deg": 152.0,
+      "angle_tenths": 1520,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_c58f42a18762_a:0"
+      ],
+      "origin": [
+        0.656,
+        0.468927
+      ],
+      "phaser_scale": 1.343598,
+      "fit_scale": 0.27212389,
+      "anchor_px": [
+        82,
+        83
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1520.png",
+      "colors": 262
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1565": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1565",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1565",
+      "angle_deg": 156.5,
+      "angle_tenths": 1565,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_b92e56646961:0"
+      ],
+      "origin": [
+        0.64,
+        0.457627
+      ],
+      "phaser_scale": 1.307927,
+      "fit_scale": 0.27954545,
+      "anchor_px": [
+        80,
+        81
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1565.png",
+      "colors": 275
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1845": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1845",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1845",
+      "angle_deg": 184.5,
+      "angle_tenths": 1845,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d2ca14aeab2a_b:0"
+      ],
+      "origin": [
+        0.464,
+        0.384181
+      ],
+      "phaser_scale": 1.076067,
+      "fit_scale": 0.33977901,
+      "anchor_px": [
+        58,
+        68
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1845.png",
+      "colors": 363
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2400": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2400",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2400",
+      "angle_deg": 240.0,
+      "angle_tenths": 2400,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_4842de6fc16c_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.564972
+      ],
+      "phaser_scale": 1.361433,
+      "fit_scale": 0.26855895,
+      "anchor_px": [
+        27,
+        100
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2400.png",
+      "colors": 248
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2420": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2420",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2420",
+      "angle_deg": 242.0,
+      "angle_tenths": 2420,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 4,
+      "lot_keys": [
+        "lot_568b0c14fa2f_b:0",
+        "lot_84e554ca203b_a:0",
+        "lot_37f3ae6cb953_a:0",
+        "lot_0ca9266c7a88_a:0"
+      ],
+      "origin": [
+        0.208,
+        0.570621
+      ],
+      "phaser_scale": 1.349543,
+      "fit_scale": 0.27092511,
+      "anchor_px": [
+        26,
+        101
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2420.png",
+      "colors": 251
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2565": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2565",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2565",
+      "angle_deg": 256.5,
+      "angle_tenths": 2565,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_b1edcc97b1a4:0"
+      ],
+      "origin": [
+        0.144,
+        0.615819
+      ],
+      "phaser_scale": 1.209832,
+      "fit_scale": 0.3022113,
+      "anchor_px": [
+        18,
+        109
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2565.png",
+      "colors": 262
+    },
+    "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a3360": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a3360",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a3360",
+      "angle_deg": 336.0,
+      "angle_tenths": 3360,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_a164fb942862_b:0"
+      ],
+      "origin": [
+        0.36,
+        0.881356
+      ],
+      "phaser_scale": 1.313872,
+      "fit_scale": 0.27828054,
+      "anchor_px": [
+        45,
+        156
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a3360.png",
+      "colors": 294
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0045": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0045",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0045",
+      "angle_deg": 4.5,
+      "angle_tenths": 45,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_df1094430ea7_a:0"
+      ],
+      "origin": [
+        0.536,
+        0.960452
+      ],
+      "phaser_scale": 1.076067,
+      "fit_scale": 0.33977901,
+      "anchor_px": [
+        67,
+        170
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0045.png",
+      "colors": 384
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0050": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0050",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0050",
+      "angle_deg": 5.0,
+      "angle_tenths": 50,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_dfe87c0a20eb_a:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 1.082012,
+      "fit_scale": 0.33791209,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0050.png",
+      "colors": 404
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0480": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0480",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0480",
+      "angle_deg": 48.0,
+      "angle_tenths": 480,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_7510e71e6e62_a:0"
+      ],
+      "origin": [
+        0.736,
+        0.819209
+      ],
+      "phaser_scale": 1.403049,
+      "fit_scale": 0.26059322,
+      "anchor_px": [
+        92,
+        145
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0480.png",
+      "colors": 210
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0495": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0495",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0495",
+      "angle_deg": 49.5,
+      "angle_tenths": 495,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d9750d2ca7e0_b:0"
+      ],
+      "origin": [
+        0.744,
+        0.813559
+      ],
+      "phaser_scale": 1.400076,
+      "fit_scale": 0.2611465,
+      "anchor_px": [
+        93,
+        144
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0495.png",
+      "colors": 202
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0615": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0615",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0615",
+      "angle_deg": 61.5,
+      "angle_tenths": 615,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_4b3c521b8b01_a:0"
+      ],
+      "origin": [
+        0.784,
+        0.785311
+      ],
+      "phaser_scale": 1.352515,
+      "fit_scale": 0.27032967,
+      "anchor_px": [
+        98,
+        139
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0615.png",
+      "colors": 253
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0940": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0940",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0940",
+      "angle_deg": 94.0,
+      "angle_tenths": 940,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_592d1dc480d1_b:0"
+      ],
+      "origin": [
+        0.912,
+        0.661017
+      ],
+      "phaser_scale": 1.07904,
+      "fit_scale": 0.33884298,
+      "anchor_px": [
+        114,
+        117
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0940.png",
+      "colors": 360
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0950": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0950",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0950",
+      "angle_deg": 95.0,
+      "angle_tenths": 950,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_165ba252e248_a:0"
+      ],
+      "origin": [
+        0.904,
+        0.649718
+      ],
+      "phaser_scale": 1.09093,
+      "fit_scale": 0.33514986,
+      "anchor_px": [
+        113,
+        115
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0950.png",
+      "colors": 306
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1500": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1500",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1500",
+      "angle_deg": 150.0,
+      "angle_tenths": 1500,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_8e6dd54d7da9_a:0"
+      ],
+      "origin": [
+        0.664,
+        0.474576
+      ],
+      "phaser_scale": 1.355488,
+      "fit_scale": 0.26973684,
+      "anchor_px": [
+        83,
+        84
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1500.png",
+      "colors": 271
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1860": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1860",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1860",
+      "angle_deg": 186.0,
+      "angle_tenths": 1860,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_e5c31d17a01b:0"
+      ],
+      "origin": [
+        0.456,
+        0.384181
+      ],
+      "phaser_scale": 1.099848,
+      "fit_scale": 0.33243243,
+      "anchor_px": [
+        57,
+        68
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1860.png",
+      "colors": 359
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2295": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2295",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2295",
+      "angle_deg": 229.5,
+      "angle_tenths": 2295,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_7de11a646e40_a:0"
+      ],
+      "origin": [
+        0.256,
+        0.531073
+      ],
+      "phaser_scale": 1.400076,
+      "fit_scale": 0.2611465,
+      "anchor_px": [
+        32,
+        94
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2295.png",
+      "colors": 199
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2420": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2420",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2420",
+      "angle_deg": 242.0,
+      "angle_tenths": 2420,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_604294da0ee3_a:0"
+      ],
+      "origin": [
+        0.208,
+        0.570621
+      ],
+      "phaser_scale": 1.349543,
+      "fit_scale": 0.27092511,
+      "anchor_px": [
+        26,
+        101
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2420.png",
+      "colors": 251
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a3560": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a3560",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a3560",
+      "angle_deg": 356.0,
+      "angle_tenths": 3560,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_cd4e06ad3bc4_a:0",
+        "lot_3bbad43f2c11_a:0"
+      ],
+      "origin": [
+        0.472,
+        0.954802
+      ],
+      "phaser_scale": 1.070122,
+      "fit_scale": 0.34166667,
+      "anchor_px": [
+        59,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a3560.png",
+      "colors": 334
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a0615": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a0615",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a0615",
+      "angle_deg": 61.5,
+      "angle_tenths": 615,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_8276c3ae7342_a:0"
+      ],
+      "origin": [
+        0.784,
+        0.785311
+      ],
+      "phaser_scale": 1.352515,
+      "fit_scale": 0.27032967,
+      "anchor_px": [
+        98,
+        139
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a0615.png",
+      "colors": 258
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a1860": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a1860",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a1860",
+      "angle_deg": 186.0,
+      "angle_tenths": 1860,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_f311d1efeeb3_b:0"
+      ],
+      "origin": [
+        0.456,
+        0.384181
+      ],
+      "phaser_scale": 1.099848,
+      "fit_scale": 0.33243243,
+      "anchor_px": [
+        57,
+        68
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a1860.png",
+      "colors": 359
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2395": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2395",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2395",
+      "angle_deg": 239.5,
+      "angle_tenths": 2395,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_6c36256721b0_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.564972
+      ],
+      "phaser_scale": 1.367378,
+      "fit_scale": 0.2673913,
+      "anchor_px": [
+        27,
+        100
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2395.png",
+      "colors": 227
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2410": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2410",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2410",
+      "angle_deg": 241.0,
+      "angle_tenths": 2410,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_06c5b72dcf9e_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.564972
+      ],
+      "phaser_scale": 1.355488,
+      "fit_scale": 0.26973684,
+      "anchor_px": [
+        27,
+        100
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2410.png",
+      "colors": 244
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2415": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2415",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2415",
+      "angle_deg": 241.5,
+      "angle_tenths": 2415,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_b99744579409_a:0"
+      ],
+      "origin": [
+        0.216,
+        0.564972
+      ],
+      "phaser_scale": 1.352515,
+      "fit_scale": 0.27032967,
+      "anchor_px": [
+        27,
+        100
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2415.png",
+      "colors": 257
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2420": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2420",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2420",
+      "angle_deg": 242.0,
+      "angle_tenths": 2420,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 4,
+      "lot_keys": [
+        "lot_13c1ec9b175a_b:0",
+        "lot_fbb66d3f1ece_a:0",
+        "lot_ddfc79b1493a_a:0",
+        "lot_15b926e60d11_a:0"
+      ],
+      "origin": [
+        0.208,
+        0.570621
+      ],
+      "phaser_scale": 1.349543,
+      "fit_scale": 0.27092511,
+      "anchor_px": [
+        26,
+        101
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2420.png",
+      "colors": 251
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2435": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2435",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2435",
+      "angle_deg": 243.5,
+      "angle_tenths": 2435,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_8d5395777529_a:0"
+      ],
+      "origin": [
+        0.2,
+        0.576271
+      ],
+      "phaser_scale": 1.337652,
+      "fit_scale": 0.27333333,
+      "anchor_px": [
+        25,
+        102
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2435.png",
+      "colors": 227
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2760": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2760",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2760",
+      "angle_deg": 276.0,
+      "angle_tenths": 2760,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_bf2d7a75dc76_b:0"
+      ],
+      "origin": [
+        0.104,
+        0.706215
+      ],
+      "phaser_scale": 1.108765,
+      "fit_scale": 0.32975871,
+      "anchor_px": [
+        13,
+        125
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2760.png",
+      "colors": 284
+    },
+    "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a3185": {
+      "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a3185",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a3185",
+      "angle_deg": 318.5,
+      "angle_tenths": 3185,
+      "width_px": 112,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_452f4e5dedd2_a:0"
+      ],
+      "origin": [
+        0.288,
+        0.836158
+      ],
+      "phaser_scale": 1.400076,
+      "fit_scale": 0.2611465,
+      "anchor_px": [
+        36,
+        148
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a3185.png",
+      "colors": 213
+    },
+    "cm_popular_compacta_match_w112_d88_r15_jp_dm2400_b2400_v3_a0810": {
+      "id": "cm_popular_compacta_match_w112_d88_r15_jp_dm2400_b2400_v3_a0810",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d88_r15_jp_dm2400_b2400_v3_a0810",
+      "angle_deg": 81.0,
+      "angle_tenths": 810,
+      "width_px": 112,
+      "depth_px": 88,
+      "roof_rise_px": 15,
+      "model_id": "popular_compacta_match_w112_d88_r15_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_c9088a1e97e0:0"
+      ],
+      "origin": [
+        0.816,
+        0.700565
+      ],
+      "phaser_scale": 1.078071,
+      "fit_scale": 0.33914729,
+      "anchor_px": [
+        102,
+        124
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d88_r15_jp_dm2400_b2400_v3_a0810.png",
+      "colors": 329
+    },
+    "cm_popular_compacta_match_w112_d88_r15_jp_dp2400_b2400_v3_a0800": {
+      "id": "cm_popular_compacta_match_w112_d88_r15_jp_dp2400_b2400_v3_a0800",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d88_r15_jp_dp2400_b2400_v3_a0800",
+      "angle_deg": 80.0,
+      "angle_tenths": 800,
+      "width_px": 112,
+      "depth_px": 88,
+      "roof_rise_px": 15,
+      "model_id": "popular_compacta_match_w112_d88_r15_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_fb553b27330e_b:0"
+      ],
+      "origin": [
+        0.808,
+        0.706215
+      ],
+      "phaser_scale": 1.086429,
+      "fit_scale": 0.33653846,
+      "anchor_px": [
+        101,
+        125
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d88_r15_jp_dp2400_b2400_v3_a0800.png",
+      "colors": 316
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0055": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0055",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0055",
+      "angle_deg": 5.5,
+      "angle_tenths": 55,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_3b1d9119a6d1_b:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 1.076067,
+      "fit_scale": 0.33977901,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0055.png",
+      "colors": 349
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0060": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0060",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0060",
+      "angle_deg": 6.0,
+      "angle_tenths": 60,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_ea21324ef844_b:0"
+      ],
+      "origin": [
+        0.536,
+        0.949153
+      ],
+      "phaser_scale": 1.082012,
+      "fit_scale": 0.33791209,
+      "anchor_px": [
+        67,
+        168
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0060.png",
+      "colors": 389
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0605": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0605",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0605",
+      "angle_deg": 60.5,
+      "angle_tenths": 605,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_6c36256721b0_a:0"
+      ],
+      "origin": [
+        0.768,
+        0.768362
+      ],
+      "phaser_scale": 1.248476,
+      "fit_scale": 0.29285714,
+      "anchor_px": [
+        96,
+        136
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0605.png",
+      "colors": 188
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0615": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0615",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0615",
+      "angle_deg": 61.5,
+      "angle_tenths": 615,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d1c0861977ab_b:0"
+      ],
+      "origin": [
+        0.768,
+        0.757062
+      ],
+      "phaser_scale": 1.236585,
+      "fit_scale": 0.29567308,
+      "anchor_px": [
+        96,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0615.png",
+      "colors": 256
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0620": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0620",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0620",
+      "angle_deg": 62.0,
+      "angle_tenths": 620,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_e24e90fdd4f6_b:0",
+        "lot_3ee3da37438f_a:0"
+      ],
+      "origin": [
+        0.768,
+        0.757062
+      ],
+      "phaser_scale": 1.236585,
+      "fit_scale": 0.29567308,
+      "anchor_px": [
+        96,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0620.png",
+      "colors": 279
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0635": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0635",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0635",
+      "angle_deg": 63.5,
+      "angle_tenths": 635,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_f64fd720a329_a:0"
+      ],
+      "origin": [
+        0.776,
+        0.757062
+      ],
+      "phaser_scale": 1.221723,
+      "fit_scale": 0.29927007,
+      "anchor_px": [
+        97,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0635.png",
+      "colors": 275
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0950": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0950",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0950",
+      "angle_deg": 95.0,
+      "angle_tenths": 950,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_ce4feb181447_a:0"
+      ],
+      "origin": [
+        0.856,
+        0.644068
+      ],
+      "phaser_scale": 1.053,
+      "fit_scale": 0.34722222,
+      "anchor_px": [
+        107,
+        114
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0950.png",
+      "colors": 339
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0955": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0955",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0955",
+      "angle_deg": 95.5,
+      "angle_tenths": 955,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_4243552f7338_a:0"
+      ],
+      "origin": [
+        0.856,
+        0.644068
+      ],
+      "phaser_scale": 1.053,
+      "fit_scale": 0.34722222,
+      "anchor_px": [
+        107,
+        114
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0955.png",
+      "colors": 288
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1515": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1515",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1515",
+      "angle_deg": 151.5,
+      "angle_tenths": 1515,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_745700b97071_a:0"
+      ],
+      "origin": [
+        0.64,
+        0.502825
+      ],
+      "phaser_scale": 1.284146,
+      "fit_scale": 0.28472222,
+      "anchor_px": [
+        80,
+        89
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1515.png",
+      "colors": 287
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1520": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1520",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1520",
+      "angle_deg": 152.0,
+      "angle_tenths": 1520,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_68707e1f3375_b:0"
+      ],
+      "origin": [
+        0.64,
+        0.508475
+      ],
+      "phaser_scale": 1.284146,
+      "fit_scale": 0.28472222,
+      "anchor_px": [
+        80,
+        90
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1520.png",
+      "colors": 303
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a2415": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a2415",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a2415",
+      "angle_deg": 241.5,
+      "angle_tenths": 2415,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_b622c72a846b_a:0"
+      ],
+      "origin": [
+        0.232,
+        0.559322
+      ],
+      "phaser_scale": 1.236585,
+      "fit_scale": 0.29567308,
+      "anchor_px": [
+        29,
+        99
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a2415.png",
+      "colors": 270
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3300": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3300",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3300",
+      "angle_deg": 330.0,
+      "angle_tenths": 3300,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_c58f42a18762_b:0"
+      ],
+      "origin": [
+        0.352,
+        0.858757
+      ],
+      "phaser_scale": 1.290091,
+      "fit_scale": 0.28341014,
+      "anchor_px": [
+        44,
+        152
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3300.png",
+      "colors": 260
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3305": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3305",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3305",
+      "angle_deg": 330.5,
+      "angle_tenths": 3305,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_c947bd94fd03_b:0"
+      ],
+      "origin": [
+        0.352,
+        0.864407
+      ],
+      "phaser_scale": 1.290091,
+      "fit_scale": 0.28341014,
+      "anchor_px": [
+        44,
+        153
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3305.png",
+      "colors": 173
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1520": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1520",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1520",
+      "angle_deg": 152.0,
+      "angle_tenths": 1520,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_e9a3891eea08_a:0"
+      ],
+      "origin": [
+        0.64,
+        0.508475
+      ],
+      "phaser_scale": 1.284146,
+      "fit_scale": 0.28472222,
+      "anchor_px": [
+        80,
+        90
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1520.png",
+      "colors": 303
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1525": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1525",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1525",
+      "angle_deg": 152.5,
+      "angle_tenths": 1525,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_be0f773c3225_a:0"
+      ],
+      "origin": [
+        0.64,
+        0.502825
+      ],
+      "phaser_scale": 1.278201,
+      "fit_scale": 0.28604651,
+      "anchor_px": [
+        80,
+        89
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1525.png",
+      "colors": 258
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2395": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2395",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2395",
+      "angle_deg": 239.5,
+      "angle_tenths": 2395,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_280196e88715_b:0"
+      ],
+      "origin": [
+        0.24,
+        0.559322
+      ],
+      "phaser_scale": 1.254421,
+      "fit_scale": 0.29146919,
+      "anchor_px": [
+        30,
+        99
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2395.png",
+      "colors": 201
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2415": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2415",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2415",
+      "angle_deg": 241.5,
+      "angle_tenths": 2415,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_a2d458fddaee_b:0"
+      ],
+      "origin": [
+        0.232,
+        0.559322
+      ],
+      "phaser_scale": 1.236585,
+      "fit_scale": 0.29567308,
+      "anchor_px": [
+        29,
+        99
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2415.png",
+      "colors": 270
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2660": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2660",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2660",
+      "angle_deg": 266.0,
+      "angle_tenths": 2660,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_b323a827e0a1_b:0"
+      ],
+      "origin": [
+        0.136,
+        0.649718
+      ],
+      "phaser_scale": 1.044643,
+      "fit_scale": 0.35,
+      "anchor_px": [
+        17,
+        115
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2660.png",
+      "colors": 297
+    },
+    "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a3185": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a3185",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a3185",
+      "angle_deg": 318.5,
+      "angle_tenths": 3185,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_5d61b28a30eb_b:0",
+        "lot_4442994fdd49_a:0"
+      ],
+      "origin": [
+        0.304,
+        0.819209
+      ],
+      "phaser_scale": 1.313872,
+      "fit_scale": 0.27828054,
+      "anchor_px": [
+        38,
+        145
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a3185.png",
+      "colors": 223
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0055": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0055",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0055",
+      "angle_deg": 5.5,
+      "angle_tenths": 55,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_2d165c7dd77b_a:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 1.076067,
+      "fit_scale": 0.33977901,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0055.png",
+      "colors": 349
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0605": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0605",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0605",
+      "angle_deg": 60.5,
+      "angle_tenths": 605,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_44125fde4bf3_a:0"
+      ],
+      "origin": [
+        0.768,
+        0.768362
+      ],
+      "phaser_scale": 1.248476,
+      "fit_scale": 0.29285714,
+      "anchor_px": [
+        96,
+        136
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0605.png",
+      "colors": 188
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0620": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0620",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0620",
+      "angle_deg": 62.0,
+      "angle_tenths": 620,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_5b3606bba225_b:0",
+        "lot_cc3c303cec5e_a:0"
+      ],
+      "origin": [
+        0.768,
+        0.757062
+      ],
+      "phaser_scale": 1.236585,
+      "fit_scale": 0.29567308,
+      "anchor_px": [
+        96,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0620.png",
+      "colors": 279
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0625": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0625",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0625",
+      "angle_deg": 62.5,
+      "angle_tenths": 625,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_dd04f768f407_a:0"
+      ],
+      "origin": [
+        0.776,
+        0.757062
+      ],
+      "phaser_scale": 1.23064,
+      "fit_scale": 0.29710145,
+      "anchor_px": [
+        97,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0625.png",
+      "colors": 282
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0955": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0955",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0955",
+      "angle_deg": 95.5,
+      "angle_tenths": 955,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_64905ea99a8f_a:0"
+      ],
+      "origin": [
+        0.856,
+        0.644068
+      ],
+      "phaser_scale": 1.053,
+      "fit_scale": 0.34722222,
+      "anchor_px": [
+        107,
+        114
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0955.png",
+      "colors": 288
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a1565": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a1565",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a1565",
+      "angle_deg": 156.5,
+      "angle_tenths": 1565,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d065216a03ed:0"
+      ],
+      "origin": [
+        0.624,
+        0.491525
+      ],
+      "phaser_scale": 1.254421,
+      "fit_scale": 0.29146919,
+      "anchor_px": [
+        78,
+        87
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a1565.png",
+      "colors": 291
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a2390": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a2390",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a2390",
+      "angle_deg": 239.0,
+      "angle_tenths": 2390,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_22fb6860c05b_b:0"
+      ],
+      "origin": [
+        0.24,
+        0.559322
+      ],
+      "phaser_scale": 1.254421,
+      "fit_scale": 0.29146919,
+      "anchor_px": [
+        30,
+        99
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a2390.png",
+      "colors": 260
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a3560": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a3560",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a3560",
+      "angle_deg": 356.0,
+      "angle_tenths": 3560,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_598f975e1478_a:0"
+      ],
+      "origin": [
+        0.472,
+        0.960452
+      ],
+      "phaser_scale": 1.058232,
+      "fit_scale": 0.34550562,
+      "anchor_px": [
+        59,
+        170
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a3560.png",
+      "colors": 369
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a0050": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a0050",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a0050",
+      "angle_deg": 5.0,
+      "angle_tenths": 50,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d535fbbe970e_a:0"
+      ],
+      "origin": [
+        0.528,
+        0.954802
+      ],
+      "phaser_scale": 1.070122,
+      "fit_scale": 0.34166667,
+      "anchor_px": [
+        66,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a0050.png",
+      "colors": 411
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a1520": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a1520",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a1520",
+      "angle_deg": 152.0,
+      "angle_tenths": 1520,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_085b6d75baeb_b:0"
+      ],
+      "origin": [
+        0.64,
+        0.508475
+      ],
+      "phaser_scale": 1.284146,
+      "fit_scale": 0.28472222,
+      "anchor_px": [
+        80,
+        90
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a1520.png",
+      "colors": 303
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2390": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2390",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2390",
+      "angle_deg": 239.0,
+      "angle_tenths": 2390,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_fc4cff32b9c9_a:0"
+      ],
+      "origin": [
+        0.24,
+        0.559322
+      ],
+      "phaser_scale": 1.254421,
+      "fit_scale": 0.29146919,
+      "anchor_px": [
+        30,
+        99
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2390.png",
+      "colors": 260
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2410": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2410",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2410",
+      "angle_deg": 241.0,
+      "angle_tenths": 2410,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d7561917771f_b:0"
+      ],
+      "origin": [
+        0.232,
+        0.559322
+      ],
+      "phaser_scale": 1.24253,
+      "fit_scale": 0.29425837,
+      "anchor_px": [
+        29,
+        99
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2410.png",
+      "colors": 259
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2415": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2415",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2415",
+      "angle_deg": 241.5,
+      "angle_tenths": 2415,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_27a33db1354c_b:0",
+        "lot_b5b10aad5c9c_b:0"
+      ],
+      "origin": [
+        0.232,
+        0.559322
+      ],
+      "phaser_scale": 1.236585,
+      "fit_scale": 0.29567308,
+      "anchor_px": [
+        29,
+        99
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2415.png",
+      "colors": 270
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2420": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2420",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2420",
+      "angle_deg": 242.0,
+      "angle_tenths": 2420,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 3,
+      "lot_keys": [
+        "lot_6c097e646638_b:0",
+        "lot_52e6cca3fe0c_b:0",
+        "lot_ec3721ea4468_b:0"
+      ],
+      "origin": [
+        0.232,
+        0.564972
+      ],
+      "phaser_scale": 1.233613,
+      "fit_scale": 0.29638554,
+      "anchor_px": [
+        29,
+        100
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2420.png",
+      "colors": 289
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2425": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2425",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2425",
+      "angle_deg": 242.5,
+      "angle_tenths": 2425,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_7cd9d171024a_a:0"
+      ],
+      "origin": [
+        0.224,
+        0.564972
+      ],
+      "phaser_scale": 1.23064,
+      "fit_scale": 0.29710145,
+      "anchor_px": [
+        28,
+        100
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2425.png",
+      "colors": 277
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2750": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2750",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2750",
+      "angle_deg": 275.0,
+      "angle_tenths": 2750,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_ce4feb181447_b:0"
+      ],
+      "origin": [
+        0.136,
+        0.689266
+      ],
+      "phaser_scale": 1.053,
+      "fit_scale": 0.34722222,
+      "anchor_px": [
+        17,
+        122
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2750.png",
+      "colors": 345
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3175": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3175",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3175",
+      "angle_deg": 317.5,
+      "angle_tenths": 3175,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_b471973a241d_b:0"
+      ],
+      "origin": [
+        0.304,
+        0.819209
+      ],
+      "phaser_scale": 1.310899,
+      "fit_scale": 0.27891156,
+      "anchor_px": [
+        38,
+        145
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3175.png",
+      "colors": 233
+    },
+    "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3185": {
+      "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3185",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3185",
+      "angle_deg": 318.5,
+      "angle_tenths": 3185,
+      "width_px": 112,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_35f79da0381e_b:0"
+      ],
+      "origin": [
+        0.304,
+        0.819209
+      ],
+      "phaser_scale": 1.313872,
+      "fit_scale": 0.27828054,
+      "anchor_px": [
+        38,
+        145
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3185.png",
+      "colors": 223
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a0605": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a0605",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a0605",
+      "angle_deg": 60.5,
+      "angle_tenths": 605,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_51edb01fa73f_a:0"
+      ],
+      "origin": [
+        0.776,
+        0.768362
+      ],
+      "phaser_scale": 1.420884,
+      "fit_scale": 0.25732218,
+      "anchor_px": [
+        97,
+        136
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a0605.png",
+      "colors": 160
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1835": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1835",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1835",
+      "angle_deg": 183.5,
+      "angle_tenths": 1835,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_94bc3365d78e_b:0"
+      ],
+      "origin": [
+        0.48,
+        0.446328
+      ],
+      "phaser_scale": 1.189024,
+      "fit_scale": 0.3075,
+      "anchor_px": [
+        60,
+        79
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1835.png",
+      "colors": 327
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1845": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1845",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1845",
+      "angle_deg": 184.5,
+      "angle_tenths": 1845,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d427706664ac_b:0"
+      ],
+      "origin": [
+        0.472,
+        0.451977
+      ],
+      "phaser_scale": 1.20686,
+      "fit_scale": 0.30295567,
+      "anchor_px": [
+        59,
+        80
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1845.png",
+      "colors": 315
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a3200": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a3200",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a3200",
+      "angle_deg": 320.0,
+      "angle_tenths": 3200,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_1091aa4a446e_a:0"
+      ],
+      "origin": [
+        0.304,
+        0.830508
+      ],
+      "phaser_scale": 1.498171,
+      "fit_scale": 0.24404762,
+      "anchor_px": [
+        38,
+        147
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a3200.png",
+      "colors": 215
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a0050": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a0050",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a0050",
+      "angle_deg": 5.0,
+      "angle_tenths": 50,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_63e9e099aa0a_a:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 1.212805,
+      "fit_scale": 0.30147059,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a0050.png",
+      "colors": 359
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a1845": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a1845",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a1845",
+      "angle_deg": 184.5,
+      "angle_tenths": 1845,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_9e9c36eb48ae_b:0"
+      ],
+      "origin": [
+        0.472,
+        0.451977
+      ],
+      "phaser_scale": 1.20686,
+      "fit_scale": 0.30295567,
+      "anchor_px": [
+        59,
+        80
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a1845.png",
+      "colors": 315
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a2415": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a2415",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a2415",
+      "angle_deg": 241.5,
+      "angle_tenths": 2415,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_da1df9241bc8_b:0"
+      ],
+      "origin": [
+        0.224,
+        0.559322
+      ],
+      "phaser_scale": 1.414939,
+      "fit_scale": 0.25840336,
+      "anchor_px": [
+        28,
+        99
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a2415.png",
+      "colors": 243
+    },
+    "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a3310": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a3310",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a3310",
+      "angle_deg": 331.0,
+      "angle_tenths": 3310,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_23cd4828bc8b_a:0"
+      ],
+      "origin": [
+        0.352,
+        0.858757
+      ],
+      "phaser_scale": 1.4625,
+      "fit_scale": 0.25,
+      "anchor_px": [
+        44,
+        152
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a3310.png",
+      "colors": 261
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0050": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0050",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0050",
+      "angle_deg": 5.0,
+      "angle_tenths": 50,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_424fc7cba07c_a:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 1.212805,
+      "fit_scale": 0.30147059,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0050.png",
+      "colors": 353
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0630": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0630",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0630",
+      "angle_deg": 63.0,
+      "angle_tenths": 630,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_61946467143a_b:0"
+      ],
+      "origin": [
+        0.784,
+        0.757062
+      ],
+      "phaser_scale": 1.403049,
+      "fit_scale": 0.26059322,
+      "anchor_px": [
+        98,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0630.png",
+      "colors": 238
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0870": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0870",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0870",
+      "angle_deg": 87.0,
+      "angle_tenths": 870,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_e3f1c20feb1f_a:0"
+      ],
+      "origin": [
+        0.888,
+        0.672316
+      ],
+      "phaser_scale": 1.132393,
+      "fit_scale": 0.32287823,
+      "anchor_px": [
+        111,
+        119
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0870.png",
+      "colors": 320
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a1375": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a1375",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a1375",
+      "angle_deg": 137.5,
+      "angle_tenths": 1375,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_aaf51c562ddd_a:0"
+      ],
+      "origin": [
+        0.704,
+        0.519774
+      ],
+      "phaser_scale": 1.495198,
+      "fit_scale": 0.2445328,
+      "anchor_px": [
+        88,
+        92
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a1375.png",
+      "colors": 214
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a2390": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a2390",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a2390",
+      "angle_deg": 239.0,
+      "angle_tenths": 2390,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_8ac6a22ee0f4_a:0"
+      ],
+      "origin": [
+        0.232,
+        0.553672
+      ],
+      "phaser_scale": 1.432774,
+      "fit_scale": 0.25518672,
+      "anchor_px": [
+        29,
+        98
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a2390.png",
+      "colors": 226
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a3320": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a3320",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a3320",
+      "angle_deg": 332.0,
+      "angle_tenths": 3320,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_dfeda8032dbc_a:0"
+      ],
+      "origin": [
+        0.352,
+        0.864407
+      ],
+      "phaser_scale": 1.456555,
+      "fit_scale": 0.25102041,
+      "anchor_px": [
+        44,
+        153
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a3320.png",
+      "colors": 228
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a0050": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a0050",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a0050",
+      "angle_deg": 5.0,
+      "angle_tenths": 50,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_763cb5e05dd7_a:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 1.212805,
+      "fit_scale": 0.30147059,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a0050.png",
+      "colors": 359
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a2420": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a2420",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a2420",
+      "angle_deg": 242.0,
+      "angle_tenths": 2420,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_cc9df28b4b35_a:0",
+        "lot_57bf9f862060_b:0"
+      ],
+      "origin": [
+        0.224,
+        0.559322
+      ],
+      "phaser_scale": 1.408994,
+      "fit_scale": 0.25949367,
+      "anchor_px": [
+        28,
+        99
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a2420.png",
+      "colors": 217
+    },
+    "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a3325": {
+      "id": "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a3325",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a3325",
+      "angle_deg": 332.5,
+      "angle_tenths": 3325,
+      "width_px": 128,
+      "depth_px": 112,
+      "roof_rise_px": 19,
+      "model_id": "popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_46b6f03da213_a:0"
+      ],
+      "origin": [
+        0.36,
+        0.864407
+      ],
+      "phaser_scale": 1.456555,
+      "fit_scale": 0.25102041,
+      "anchor_px": [
+        45,
+        153
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a3325.png",
+      "colors": 262
+    },
+    "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0590": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0590",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0590",
+      "angle_deg": 59.0,
+      "angle_tenths": 590,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_a8798cbe90e9_b:0"
+      ],
+      "origin": [
+        0.744,
+        0.751412
+      ],
+      "phaser_scale": 1.32279,
+      "fit_scale": 0.27640449,
+      "anchor_px": [
+        93,
+        133
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0590.png",
+      "colors": 229
+    },
+    "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0620": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0620",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0620",
+      "angle_deg": 62.0,
+      "angle_tenths": 620,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_a9fc5f417194_b:0",
+        "lot_3f86829d1b89_b:0"
+      ],
+      "origin": [
+        0.76,
+        0.740113
+      ],
+      "phaser_scale": 1.296037,
+      "fit_scale": 0.28211009,
+      "anchor_px": [
+        95,
+        131
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0620.png",
+      "colors": 275
+    },
+    "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a1525": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a1525",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a1525",
+      "angle_deg": 152.5,
+      "angle_tenths": 1525,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d7e711ebef71_a:0"
+      ],
+      "origin": [
+        0.624,
+        0.536723
+      ],
+      "phaser_scale": 1.397104,
+      "fit_scale": 0.26170213,
+      "anchor_px": [
+        78,
+        95
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a1525.png",
+      "colors": 250
+    },
+    "cm_popular_compacta_match_w128_d96_r16_jp_dp2667_b2667_v3_a2755": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_jp_dp2667_b2667_v3_a2755",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_jp_dp2667_b2667_v3_a2755",
+      "angle_deg": 275.5,
+      "angle_tenths": 2755,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_jp_dp2667_b2667_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_bc954beabfcd_b:0"
+      ],
+      "origin": [
+        0.176,
+        0.677966
+      ],
+      "phaser_scale": 1.149107,
+      "fit_scale": 0.31818182,
+      "anchor_px": [
+        22,
+        120
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dp2667_b2667_v3_a2755.png",
+      "colors": 290
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0615": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0615",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0615",
+      "angle_deg": 61.5,
+      "angle_tenths": 615,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_f74b6a739157_a:0",
+        "lot_bb6b0fa8b8f1_b:0"
+      ],
+      "origin": [
+        0.76,
+        0.740113
+      ],
+      "phaser_scale": 1.301982,
+      "fit_scale": 0.28082192,
+      "anchor_px": [
+        95,
+        131
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0615.png",
+      "colors": 250
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0620": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0620",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0620",
+      "angle_deg": 62.0,
+      "angle_tenths": 620,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_709701c5b0f1_a:0"
+      ],
+      "origin": [
+        0.76,
+        0.740113
+      ],
+      "phaser_scale": 1.296037,
+      "fit_scale": 0.28211009,
+      "anchor_px": [
+        95,
+        131
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0620.png",
+      "colors": 275
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1505": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1505",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1505",
+      "angle_deg": 150.5,
+      "angle_tenths": 1505,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_2c84cac428c2_a:0"
+      ],
+      "origin": [
+        0.632,
+        0.536723
+      ],
+      "phaser_scale": 1.403049,
+      "fit_scale": 0.26059322,
+      "anchor_px": [
+        79,
+        95
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1505.png",
+      "colors": 167
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1855": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1855",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1855",
+      "angle_deg": 185.5,
+      "angle_tenths": 1855,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_df1094430ea7_b:0"
+      ],
+      "origin": [
+        0.472,
+        0.519774
+      ],
+      "phaser_scale": 1.20686,
+      "fit_scale": 0.30295567,
+      "anchor_px": [
+        59,
+        92
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1855.png",
+      "colors": 327
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a0045": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a0045",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a0045",
+      "angle_deg": 4.5,
+      "angle_tenths": 45,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_331adae6727b_a:0"
+      ],
+      "origin": [
+        0.528,
+        0.960452
+      ],
+      "phaser_scale": 1.19497,
+      "fit_scale": 0.30597015,
+      "anchor_px": [
+        66,
+        170
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a0045.png",
+      "colors": 328
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1515": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1515",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1515",
+      "angle_deg": 151.5,
+      "angle_tenths": 1515,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_1d7623aeccaf_a:0"
+      ],
+      "origin": [
+        0.632,
+        0.531073
+      ],
+      "phaser_scale": 1.397104,
+      "fit_scale": 0.26170213,
+      "anchor_px": [
+        79,
+        94
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1515.png",
+      "colors": 250
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1855": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1855",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1855",
+      "angle_deg": 185.5,
+      "angle_tenths": 1855,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_a929b07459d5_a:0"
+      ],
+      "origin": [
+        0.472,
+        0.519774
+      ],
+      "phaser_scale": 1.20686,
+      "fit_scale": 0.30295567,
+      "anchor_px": [
+        59,
+        92
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1855.png",
+      "colors": 327
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a2390": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a2390",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a2390",
+      "angle_deg": 239.0,
+      "angle_tenths": 2390,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_819335db45c4_a:0"
+      ],
+      "origin": [
+        0.256,
+        0.548023
+      ],
+      "phaser_scale": 1.325762,
+      "fit_scale": 0.27578475,
+      "anchor_px": [
+        32,
+        97
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a2390.png",
+      "colors": 238
+    },
+    "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a3300": {
+      "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a3300",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a3300",
+      "angle_deg": 330.0,
+      "angle_tenths": 3300,
+      "width_px": 128,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_9c700fef799f_b:0"
+      ],
+      "origin": [
+        0.36,
+        0.853107
+      ],
+      "phaser_scale": 1.403049,
+      "fit_scale": 0.26059322,
+      "anchor_px": [
+        45,
+        151
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a3300.png",
+      "colors": 256
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0615": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0615",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0615",
+      "angle_deg": 61.5,
+      "angle_tenths": 615,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 3,
+      "lot_keys": [
+        "lot_3aa2396d3b79_a:0",
+        "lot_2fdf67abb173_b:0",
+        "lot_fe636c735998_b:0"
+      ],
+      "origin": [
+        0.784,
+        0.757062
+      ],
+      "phaser_scale": 1.177134,
+      "fit_scale": 0.31060606,
+      "anchor_px": [
+        98,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0615.png",
+      "colors": 284
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0620": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0620",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0620",
+      "angle_deg": 62.0,
+      "angle_tenths": 620,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 3,
+      "lot_keys": [
+        "lot_5be7691735f3_a:0",
+        "lot_ad0a701fb288_b:0",
+        "lot_032a3f90a263_a:0"
+      ],
+      "origin": [
+        0.784,
+        0.762712
+      ],
+      "phaser_scale": 1.171189,
+      "fit_scale": 0.31218274,
+      "anchor_px": [
+        98,
+        135
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0620.png",
+      "colors": 259
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0630": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0630",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0630",
+      "angle_deg": 63.0,
+      "angle_tenths": 630,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d3b7a7e00531_a:0"
+      ],
+      "origin": [
+        0.792,
+        0.757062
+      ],
+      "phaser_scale": 1.165244,
+      "fit_scale": 0.31377551,
+      "anchor_px": [
+        99,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0630.png",
+      "colors": 296
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0635": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0635",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0635",
+      "angle_deg": 63.5,
+      "angle_tenths": 635,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_c7f293b08340_b:0"
+      ],
+      "origin": [
+        0.792,
+        0.757062
+      ],
+      "phaser_scale": 1.165244,
+      "fit_scale": 0.31377551,
+      "anchor_px": [
+        99,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0635.png",
+      "colors": 305
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0875": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0875",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0875",
+      "angle_deg": 87.5,
+      "angle_tenths": 875,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_ecca8b6946f5_a:0"
+      ],
+      "origin": [
+        0.888,
+        0.677966
+      ],
+      "phaser_scale": 0.971518,
+      "fit_scale": 0.37634409,
+      "anchor_px": [
+        111,
+        120
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0875.png",
+      "colors": 362
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1385": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1385",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1385",
+      "angle_deg": 138.5,
+      "angle_tenths": 1385,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_510a3e6e6746_b:0"
+      ],
+      "origin": [
+        0.704,
+        0.491525
+      ],
+      "phaser_scale": 1.224695,
+      "fit_scale": 0.29854369,
+      "anchor_px": [
+        88,
+        87
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1385.png",
+      "colors": 247
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1515": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1515",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1515",
+      "angle_deg": 151.5,
+      "angle_tenths": 1515,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_6f2767e18ac5_a:0"
+      ],
+      "origin": [
+        0.656,
+        0.463277
+      ],
+      "phaser_scale": 1.189024,
+      "fit_scale": 0.3075,
+      "anchor_px": [
+        82,
+        82
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1515.png",
+      "colors": 294
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2415": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2415",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2415",
+      "angle_deg": 241.5,
+      "angle_tenths": 2415,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_8762425ff05a_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.542373
+      ],
+      "phaser_scale": 1.177134,
+      "fit_scale": 0.31060606,
+      "anchor_px": [
+        27,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2415.png",
+      "colors": 276
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2420": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2420",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2420",
+      "angle_deg": 242.0,
+      "angle_tenths": 2420,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_0a54b8993764_a:0"
+      ],
+      "origin": [
+        0.216,
+        0.542373
+      ],
+      "phaser_scale": 1.171189,
+      "fit_scale": 0.31218274,
+      "anchor_px": [
+        27,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2420.png",
+      "colors": 278
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3305": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3305",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3305",
+      "angle_deg": 330.5,
+      "angle_tenths": 3305,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_1a86b41b693a_b:0"
+      ],
+      "origin": [
+        0.344,
+        0.864407
+      ],
+      "phaser_scale": 1.19497,
+      "fit_scale": 0.30597015,
+      "anchor_px": [
+        43,
+        153
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3305.png",
+      "colors": 237
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3320": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3320",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3320",
+      "angle_deg": 332.0,
+      "angle_tenths": 3320,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_f2510fc294fa_b:0"
+      ],
+      "origin": [
+        0.352,
+        0.870056
+      ],
+      "phaser_scale": 1.189024,
+      "fit_scale": 0.3075,
+      "anchor_px": [
+        44,
+        154
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3320.png",
+      "colors": 304
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0050": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0050",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0050",
+      "angle_deg": 5.0,
+      "angle_tenths": 50,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_69deb8ffbd8b_a:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 0.980945,
+      "fit_scale": 0.37272727,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0050.png",
+      "colors": 455
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0060": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0060",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0060",
+      "angle_deg": 6.0,
+      "angle_tenths": 60,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_dd4a00947fe4_b:0"
+      ],
+      "origin": [
+        0.544,
+        0.949153
+      ],
+      "phaser_scale": 0.992835,
+      "fit_scale": 0.36826347,
+      "anchor_px": [
+        68,
+        168
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0060.png",
+      "colors": 395
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1380": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1380",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1380",
+      "angle_deg": 138.0,
+      "angle_tenths": 1380,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_d7d7e8857689_a:0"
+      ],
+      "origin": [
+        0.712,
+        0.491525
+      ],
+      "phaser_scale": 1.224695,
+      "fit_scale": 0.29854369,
+      "anchor_px": [
+        89,
+        87
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1380.png",
+      "colors": 251
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1510": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1510",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1510",
+      "angle_deg": 151.0,
+      "angle_tenths": 1510,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_6550aecfcf0e_b:0"
+      ],
+      "origin": [
+        0.656,
+        0.468927
+      ],
+      "phaser_scale": 1.19497,
+      "fit_scale": 0.30597015,
+      "anchor_px": [
+        82,
+        83
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1510.png",
+      "colors": 273
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1840": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1840",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1840",
+      "angle_deg": 184.0,
+      "angle_tenths": 1840,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_da518f8bfeee_b:0"
+      ],
+      "origin": [
+        0.472,
+        0.40113
+      ],
+      "phaser_scale": 0.96311,
+      "fit_scale": 0.37962963,
+      "anchor_px": [
+        59,
+        71
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1840.png",
+      "colors": 413
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2390": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2390",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2390",
+      "angle_deg": 239.0,
+      "angle_tenths": 2390,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_734b481916eb:0"
+      ],
+      "origin": [
+        0.224,
+        0.536723
+      ],
+      "phaser_scale": 1.189024,
+      "fit_scale": 0.3075,
+      "anchor_px": [
+        28,
+        95
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2390.png",
+      "colors": 275
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2410": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2410",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2410",
+      "angle_deg": 241.0,
+      "angle_tenths": 2410,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_0bf894ad8f29_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.542373
+      ],
+      "phaser_scale": 1.177134,
+      "fit_scale": 0.31060606,
+      "anchor_px": [
+        27,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2410.png",
+      "colors": 292
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2415": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2415",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2415",
+      "angle_deg": 241.5,
+      "angle_tenths": 2415,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_2dba31359b3f_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.542373
+      ],
+      "phaser_scale": 1.177134,
+      "fit_scale": 0.31060606,
+      "anchor_px": [
+        27,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2415.png",
+      "colors": 276
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2420": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2420",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2420",
+      "angle_deg": 242.0,
+      "angle_tenths": 2420,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_552e2b5ef69c_b:0",
+        "lot_39cca9e75790_a:0"
+      ],
+      "origin": [
+        0.216,
+        0.542373
+      ],
+      "phaser_scale": 1.171189,
+      "fit_scale": 0.31218274,
+      "anchor_px": [
+        27,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2420.png",
+      "colors": 278
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2435": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2435",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2435",
+      "angle_deg": 243.5,
+      "angle_tenths": 2435,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_a38793434bbd_a:0"
+      ],
+      "origin": [
+        0.208,
+        0.548023
+      ],
+      "phaser_scale": 1.165244,
+      "fit_scale": 0.31377551,
+      "anchor_px": [
+        26,
+        97
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2435.png",
+      "colors": 303
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2660": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2660",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2660",
+      "angle_deg": 266.0,
+      "angle_tenths": 2660,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_4243552f7338_b:0"
+      ],
+      "origin": [
+        0.112,
+        0.644068
+      ],
+      "phaser_scale": 0.986143,
+      "fit_scale": 0.37076271,
+      "anchor_px": [
+        14,
+        114
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2660.png",
+      "colors": 350
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3190": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3190",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3190",
+      "angle_deg": 319.0,
+      "angle_tenths": 3190,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_35dc7afe8f53_a:0"
+      ],
+      "origin": [
+        0.296,
+        0.824859
+      ],
+      "phaser_scale": 1.224695,
+      "fit_scale": 0.29854369,
+      "anchor_px": [
+        37,
+        146
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3190.png",
+      "colors": 265
+    },
+    "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3325": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3325",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3325",
+      "angle_deg": 332.5,
+      "angle_tenths": 3325,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3",
+      "layout_id": "janela-porta",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_4d8306962493_a:0"
+      ],
+      "origin": [
+        0.352,
+        0.864407
+      ],
+      "phaser_scale": 1.183079,
+      "fit_scale": 0.30904523,
+      "anchor_px": [
+        44,
+        153
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3325.png",
+      "colors": 298
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0605": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0605",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0605",
+      "angle_deg": 60.5,
+      "angle_tenths": 605,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_6d2ebc3846e9_b:0"
+      ],
+      "origin": [
+        0.784,
+        0.768362
+      ],
+      "phaser_scale": 1.183079,
+      "fit_scale": 0.30904523,
+      "anchor_px": [
+        98,
+        136
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0605.png",
+      "colors": 217
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0615": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0615",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0615",
+      "angle_deg": 61.5,
+      "angle_tenths": 615,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 5,
+      "lot_keys": [
+        "lot_6455903ad6f8_a:0",
+        "lot_c8cef8629ee5_b:0",
+        "lot_4679306fdf79_b:0",
+        "lot_47dcee73aeca_b:0",
+        "lot_79c0d4175465_b:0"
+      ],
+      "origin": [
+        0.784,
+        0.757062
+      ],
+      "phaser_scale": 1.177134,
+      "fit_scale": 0.31060606,
+      "anchor_px": [
+        98,
+        134
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0615.png",
+      "colors": 284
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0620": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0620",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0620",
+      "angle_deg": 62.0,
+      "angle_tenths": 620,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 3,
+      "lot_keys": [
+        "lot_cd0795570006_b:0",
+        "lot_acdeccea1dba_b:0",
+        "lot_ee1315c47246_b:0"
+      ],
+      "origin": [
+        0.784,
+        0.762712
+      ],
+      "phaser_scale": 1.171189,
+      "fit_scale": 0.31218274,
+      "anchor_px": [
+        98,
+        135
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0620.png",
+      "colors": 259
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1320": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1320",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1320",
+      "angle_deg": 132.0,
+      "angle_tenths": 1320,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_5928cb5eebc3_a:0",
+        "lot_71dac9ff49bc_a:0"
+      ],
+      "origin": [
+        0.736,
+        0.502825
+      ],
+      "phaser_scale": 1.221723,
+      "fit_scale": 0.29927007,
+      "anchor_px": [
+        92,
+        89
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1320.png",
+      "colors": 235
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1375": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1375",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1375",
+      "angle_deg": 137.5,
+      "angle_tenths": 1375,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_35f79da0381e_a:0"
+      ],
+      "origin": [
+        0.712,
+        0.497175
+      ],
+      "phaser_scale": 1.224695,
+      "fit_scale": 0.29854369,
+      "anchor_px": [
+        89,
+        88
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1375.png",
+      "colors": 242
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1385": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1385",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1385",
+      "angle_deg": 138.5,
+      "angle_tenths": 1385,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_13a3649620d7_a:0",
+        "lot_4442994fdd49_b:0"
+      ],
+      "origin": [
+        0.704,
+        0.491525
+      ],
+      "phaser_scale": 1.224695,
+      "fit_scale": 0.29854369,
+      "anchor_px": [
+        88,
+        87
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1385.png",
+      "colors": 247
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1520": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1520",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1520",
+      "angle_deg": 152.0,
+      "angle_tenths": 1520,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_9d0c06abde8f_a:0"
+      ],
+      "origin": [
+        0.648,
+        0.463277
+      ],
+      "phaser_scale": 1.189024,
+      "fit_scale": 0.3075,
+      "anchor_px": [
+        81,
+        82
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1520.png",
+      "colors": 292
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1850": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1850",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1850",
+      "angle_deg": 185.0,
+      "angle_tenths": 1850,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_9259c7cc023e_b:0"
+      ],
+      "origin": [
+        0.464,
+        0.40678
+      ],
+      "phaser_scale": 0.980945,
+      "fit_scale": 0.37272727,
+      "anchor_px": [
+        58,
+        72
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1850.png",
+      "colors": 464
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2390": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2390",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2390",
+      "angle_deg": 239.0,
+      "angle_tenths": 2390,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_93a175acf569_a:0"
+      ],
+      "origin": [
+        0.224,
+        0.536723
+      ],
+      "phaser_scale": 1.189024,
+      "fit_scale": 0.3075,
+      "anchor_px": [
+        28,
+        95
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2390.png",
+      "colors": 274
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2410": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2410",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2410",
+      "angle_deg": 241.0,
+      "angle_tenths": 2410,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_4f08e41be826_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.542373
+      ],
+      "phaser_scale": 1.177134,
+      "fit_scale": 0.31060606,
+      "anchor_px": [
+        27,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2410.png",
+      "colors": 292
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0055": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0055",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0055",
+      "angle_deg": 5.5,
+      "angle_tenths": 55,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_ef3b7655c041_a:0"
+      ],
+      "origin": [
+        0.536,
+        0.954802
+      ],
+      "phaser_scale": 0.98689,
+      "fit_scale": 0.37048193,
+      "anchor_px": [
+        67,
+        169
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0055.png",
+      "colors": 429
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0620": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0620",
+      "atlas_key": "compacta-match-v3-angle-q0",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0620",
+      "angle_deg": 62.0,
+      "angle_tenths": 620,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_ffaa4d5c27b2_b:0"
+      ],
+      "origin": [
+        0.784,
+        0.762712
+      ],
+      "phaser_scale": 1.171189,
+      "fit_scale": 0.31218274,
+      "anchor_px": [
+        98,
+        135
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0620.png",
+      "colors": 257
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0965": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0965",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0965",
+      "angle_deg": 96.5,
+      "angle_tenths": 965,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_354c1918d49d:0"
+      ],
+      "origin": [
+        0.872,
+        0.627119
+      ],
+      "phaser_scale": 1.011214,
+      "fit_scale": 0.36157025,
+      "anchor_px": [
+        109,
+        111
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0965.png",
+      "colors": 304
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a1510": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a1510",
+      "atlas_key": "compacta-match-v3-angle-q1",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a1510",
+      "angle_deg": 151.0,
+      "angle_tenths": 1510,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_ffc054d51f10_b:0"
+      ],
+      "origin": [
+        0.656,
+        0.468927
+      ],
+      "phaser_scale": 1.19497,
+      "fit_scale": 0.30597015,
+      "anchor_px": [
+        82,
+        83
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a1510.png",
+      "colors": 273
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2280": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2280",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2280",
+      "angle_deg": 228.0,
+      "angle_tenths": 2280,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_0ee4f46ca92d_a:0"
+      ],
+      "origin": [
+        0.264,
+        0.502825
+      ],
+      "phaser_scale": 1.221723,
+      "fit_scale": 0.29927007,
+      "anchor_px": [
+        33,
+        89
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2280.png",
+      "colors": 241
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2295": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2295",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2295",
+      "angle_deg": 229.5,
+      "angle_tenths": 2295,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_54e10c3e4046_a:0"
+      ],
+      "origin": [
+        0.264,
+        0.502825
+      ],
+      "phaser_scale": 1.21875,
+      "fit_scale": 0.3,
+      "anchor_px": [
+        33,
+        89
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2295.png",
+      "colors": 249
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2385": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2385",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2385",
+      "angle_deg": 238.5,
+      "angle_tenths": 2385,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_1e3a263e2974_b:0"
+      ],
+      "origin": [
+        0.224,
+        0.536723
+      ],
+      "phaser_scale": 1.189024,
+      "fit_scale": 0.3075,
+      "anchor_px": [
+        28,
+        95
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2385.png",
+      "colors": 237
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2410": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2410",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2410",
+      "angle_deg": 241.0,
+      "angle_tenths": 2410,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_f64fd720a329_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.542373
+      ],
+      "phaser_scale": 1.177134,
+      "fit_scale": 0.31060606,
+      "anchor_px": [
+        27,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2410.png",
+      "colors": 292
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2415": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2415",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2415",
+      "angle_deg": 241.5,
+      "angle_tenths": 2415,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 8,
+      "lot_keys": [
+        "lot_55328da22ab5_b:0",
+        "lot_42d473e66aad_a:0",
+        "lot_71b9bb0cc178_a:0",
+        "lot_d497210a1d01_a:0",
+        "lot_5b3606bba225_a:0",
+        "lot_d36450c2ab36_a:0",
+        "lot_d11350c74ae5_b:0",
+        "lot_8276c3ae7342_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.542373
+      ],
+      "phaser_scale": 1.177134,
+      "fit_scale": 0.31060606,
+      "anchor_px": [
+        27,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2415.png",
+      "colors": 276
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2420": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2420",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2420",
+      "angle_deg": 242.0,
+      "angle_tenths": 2420,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_91e75962bbd4_b:0"
+      ],
+      "origin": [
+        0.216,
+        0.542373
+      ],
+      "phaser_scale": 1.171189,
+      "fit_scale": 0.31218274,
+      "anchor_px": [
+        27,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2420.png",
+      "colors": 278
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2430": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2430",
+      "atlas_key": "compacta-match-v3-angle-q2",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2430",
+      "angle_deg": 243.0,
+      "angle_tenths": 2430,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 2,
+      "lot_keys": [
+        "lot_fb553b27330e_a:0",
+        "lot_907e8561f819_a:0"
+      ],
+      "origin": [
+        0.208,
+        0.542373
+      ],
+      "phaser_scale": 1.165244,
+      "fit_scale": 0.31377551,
+      "anchor_px": [
+        26,
+        96
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2430.png",
+      "colors": 289
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2755": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2755",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2755",
+      "angle_deg": 275.5,
+      "angle_tenths": 2755,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_c9cfab1a27d9_b:0"
+      ],
+      "origin": [
+        0.12,
+        0.689266
+      ],
+      "phaser_scale": 0.998679,
+      "fit_scale": 0.36610879,
+      "anchor_px": [
+        15,
+        122
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2755.png",
+      "colors": 328
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3185": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3185",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3185",
+      "angle_deg": 318.5,
+      "angle_tenths": 3185,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_1385639e459b_b:0"
+      ],
+      "origin": [
+        0.296,
+        0.824859
+      ],
+      "phaser_scale": 1.224695,
+      "fit_scale": 0.29854369,
+      "anchor_px": [
+        37,
+        146
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3185.png",
+      "colors": 247
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3190": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3190",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3190",
+      "angle_deg": 319.0,
+      "angle_tenths": 3190,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_54e10c3e4046_b:0"
+      ],
+      "origin": [
+        0.296,
+        0.824859
+      ],
+      "phaser_scale": 1.224695,
+      "fit_scale": 0.29854369,
+      "anchor_px": [
+        37,
+        146
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3190.png",
+      "colors": 265
+    },
+    "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3320": {
+      "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3320",
+      "atlas_key": "compacta-match-v3-angle-q3",
+      "mirror_local_x": true,
+      "frame": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3320",
+      "angle_deg": 332.0,
+      "angle_tenths": 3320,
+      "width_px": 96,
+      "depth_px": 96,
+      "roof_rise_px": 16,
+      "model_id": "popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3",
+      "layout_id": "porta-janela",
+      "lot_count": 1,
+      "lot_keys": [
+        "lot_054c74283cce_b:0"
+      ],
+      "origin": [
+        0.352,
+        0.870056
+      ],
+      "phaser_scale": 1.189024,
+      "fit_scale": 0.3075,
+      "anchor_px": [
+        44,
+        154
+      ],
+      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3320.png",
+      "colors": 301
+    }
+  }
+}
