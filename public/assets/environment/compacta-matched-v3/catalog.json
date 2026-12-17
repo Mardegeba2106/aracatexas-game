@@ -8,49 +8,49 @@
   "world_pixel_scale": 0.365625,
   "vertical_compensation": 1.4142135623730951,
   "canvas": [
-    125,
-    177
+    188,
+    238
   ],
   "candidate_lots": 197,
   "variant_count": 159,
   "atlases": {
     "0": {
       "key": "compacta-match-v3-angle-q0",
-      "png": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q0.png",
-      "json": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q0.json",
+      "png": "output/game-compatible-v3b/atlases/compacta_match_v3_angle_q0.png",
+      "json": "output/game-compatible-v3b/atlases/compacta_match_v3_angle_q0.json",
       "size": [
-        1032,
-        1267
+        1536,
+        1694
       ],
       "frame_count": 49
     },
     "1": {
       "key": "compacta-match-v3-angle-q1",
-      "png": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q1.png",
-      "json": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q1.json",
+      "png": "output/game-compatible-v3b/atlases/compacta_match_v3_angle_q1.png",
+      "json": "output/game-compatible-v3b/atlases/compacta_match_v3_angle_q1.json",
       "size": [
-        1032,
-        724
+        1536,
+        968
       ],
       "frame_count": 32
     },
     "2": {
       "key": "compacta-match-v3-angle-q2",
-      "png": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q2.png",
-      "json": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q2.json",
+      "png": "output/game-compatible-v3b/atlases/compacta_match_v3_angle_q2.png",
+      "json": "output/game-compatible-v3b/atlases/compacta_match_v3_angle_q2.json",
       "size": [
-        1032,
-        1267
+        1536,
+        1694
       ],
       "frame_count": 53
     },
     "3": {
       "key": "compacta-match-v3-angle-q3",
-      "png": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q3.png",
-      "json": "output/game-compatible-v3/atlases/compacta_match_v3_angle_q3.json",
+      "png": "output/game-compatible-v3b/atlases/compacta_match_v3_angle_q3.png",
+      "json": "output/game-compatible-v3b/atlases/compacta_match_v3_angle_q3.json",
       "size": [
-        1032,
-        724
+        1536,
+        968
       ],
       "frame_count": 25
     }
@@ -73,17 +73,17 @@
         "lot_2c67180ce942_a:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.526596,
+        0.970588
       ],
-      "phaser_scale": 1.087957,
-      "fit_scale": 0.33606557,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        99,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0055.png",
-      "colors": 367
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0055.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0495": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0495",
@@ -103,17 +103,17 @@
         "lot_66c0ddf75555_b:0"
       ],
       "origin": [
-        0.744,
-        0.813559
+        0.728723,
+        0.815126
       ],
-      "phaser_scale": 1.400076,
-      "fit_scale": 0.2611465,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        93,
-        144
+        137,
+        194
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0495.png",
-      "colors": 202
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0495.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0620": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0620",
@@ -132,17 +132,17 @@
         "lot_26f3b7533147_a:0"
       ],
       "origin": [
-        0.792,
-        0.779661
+        0.760638,
+        0.789916
       ],
-      "phaser_scale": 1.349543,
-      "fit_scale": 0.27092511,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        99,
-        138
+        143,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0620.png",
-      "colors": 248
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0620.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0625": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0625",
@@ -161,17 +161,17 @@
         "lot_e5c948a6125e:0"
       ],
       "origin": [
-        0.792,
-        0.779661
+        0.760638,
+        0.785714
       ],
-      "phaser_scale": 1.34657,
-      "fit_scale": 0.27152318,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        99,
-        138
+        143,
+        187
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0625.png",
-      "colors": 250
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0625.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0740": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0740",
@@ -190,17 +190,17 @@
         "lot_806c723a8619_b:0"
       ],
       "origin": [
-        0.84,
-        0.740113
+        0.787234,
+        0.768908
       ],
-      "phaser_scale": 1.239558,
-      "fit_scale": 0.29496403,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        105,
-        131
+        148,
+        183
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0740.png",
-      "colors": 283
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0740.png",
+      "colors": 32
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0880": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0880",
@@ -219,17 +219,17 @@
         "lot_95da1ce8741b_b:0"
       ],
       "origin": [
-        0.928,
-        0.689266
+        0.797872,
+        0.756303
       ],
-      "phaser_scale": 1.043369,
-      "fit_scale": 0.35042735,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        116,
-        122
+        150,
+        180
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0880.png",
-      "colors": 376
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0880.png",
+      "colors": 32
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0945": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0945",
@@ -248,17 +248,17 @@
         "lot_154e335a4976_a:0"
       ],
       "origin": [
-        0.904,
-        0.655367
+        0.797872,
+        0.722689
       ],
-      "phaser_scale": 1.084985,
-      "fit_scale": 0.3369863,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        113,
-        116
+        150,
+        172
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0945.png",
-      "colors": 301
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a0945.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1390": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1390",
@@ -277,17 +277,17 @@
         "lot_36a824e821cb_a:0"
       ],
       "origin": [
-        0.712,
-        0.508475
+        0.696809,
+        0.487395
       ],
-      "phaser_scale": 1.400076,
-      "fit_scale": 0.2611465,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        89,
-        90
+        131,
+        116
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1390.png",
-      "colors": 196
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1390.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1520": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1520",
@@ -306,17 +306,17 @@
         "lot_7018958e63e6_a:0"
       ],
       "origin": [
-        0.656,
-        0.468927
+        0.638298,
+        0.466387
       ],
-      "phaser_scale": 1.343598,
-      "fit_scale": 0.27212389,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        82,
-        83
+        120,
+        111
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1520.png",
-      "colors": 262
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a1520.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2280": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2280",
@@ -335,17 +335,17 @@
         "lot_9de74230a20e_a:0"
       ],
       "origin": [
-        0.264,
-        0.525424
+        0.276596,
+        0.504202
       ],
-      "phaser_scale": 1.403049,
-      "fit_scale": 0.26059322,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        33,
-        93
+        52,
+        120
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2280.png",
-      "colors": 198
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2280.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2415": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2415",
@@ -364,17 +364,17 @@
         "lot_78d34cd90f81_a:0"
       ],
       "origin": [
-        0.216,
-        0.564972
+        0.234043,
+        0.567227
       ],
-      "phaser_scale": 1.352515,
-      "fit_scale": 0.27032967,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        100
+        44,
+        135
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2415.png",
-      "colors": 257
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dm2400_b2400_v3_a2415.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a0050": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a0050",
@@ -393,17 +393,17 @@
         "lot_b226e8103567_b:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.521277,
+        0.970588
       ],
-      "phaser_scale": 1.082012,
-      "fit_scale": 0.33791209,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        98,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a0050.png",
-      "colors": 402
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a0050.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1385": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1385",
@@ -422,17 +422,17 @@
         "lot_03c340af5611_b:0"
       ],
       "origin": [
-        0.712,
-        0.508475
+        0.696809,
+        0.487395
       ],
-      "phaser_scale": 1.400076,
-      "fit_scale": 0.2611465,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        89,
-        90
+        131,
+        116
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1385.png",
-      "colors": 208
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1385.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1520": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1520",
@@ -451,17 +451,17 @@
         "lot_c58f42a18762_a:0"
       ],
       "origin": [
-        0.656,
-        0.468927
+        0.638298,
+        0.466387
       ],
-      "phaser_scale": 1.343598,
-      "fit_scale": 0.27212389,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        82,
-        83
+        120,
+        111
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1520.png",
-      "colors": 262
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1520.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1565": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1565",
@@ -480,17 +480,17 @@
         "lot_b92e56646961:0"
       ],
       "origin": [
-        0.64,
-        0.457627
+        0.617021,
+        0.470588
       ],
-      "phaser_scale": 1.307927,
-      "fit_scale": 0.27954545,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        80,
-        81
+        116,
+        112
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1565.png",
-      "colors": 275
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1565.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1845": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1845",
@@ -509,17 +509,17 @@
         "lot_d2ca14aeab2a_b:0"
       ],
       "origin": [
-        0.464,
-        0.384181
+        0.478723,
+        0.508403
       ],
-      "phaser_scale": 1.076067,
-      "fit_scale": 0.33977901,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        58,
-        68
+        90,
+        121
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1845.png",
-      "colors": 363
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a1845.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2400": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2400",
@@ -538,17 +538,17 @@
         "lot_4842de6fc16c_b:0"
       ],
       "origin": [
-        0.216,
-        0.564972
+        0.239362,
+        0.558824
       ],
-      "phaser_scale": 1.361433,
-      "fit_scale": 0.26855895,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        100
+        45,
+        133
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2400.png",
-      "colors": 248
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2400.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2420": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2420",
@@ -570,17 +570,17 @@
         "lot_0ca9266c7a88_a:0"
       ],
       "origin": [
-        0.208,
-        0.570621
+        0.234043,
+        0.567227
       ],
-      "phaser_scale": 1.349543,
-      "fit_scale": 0.27092511,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        26,
-        101
+        44,
+        135
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2420.png",
-      "colors": 251
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2420.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2565": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2565",
@@ -599,17 +599,17 @@
         "lot_b1edcc97b1a4:0"
       ],
       "origin": [
-        0.144,
-        0.615819
+        0.207447,
+        0.651261
       ],
-      "phaser_scale": 1.209832,
-      "fit_scale": 0.3022113,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        18,
-        109
+        39,
+        155
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2565.png",
-      "colors": 262
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a2565.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a3360": {
       "id": "cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a3360",
@@ -628,17 +628,17 @@
         "lot_a164fb942862_b:0"
       ],
       "origin": [
-        0.36,
-        0.881356
+        0.37766,
+        0.89916
       ],
-      "phaser_scale": 1.313872,
-      "fit_scale": 0.27828054,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        45,
-        156
+        71,
+        214
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a3360.png",
-      "colors": 294
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_jp_dp2400_b2400_v3_a3360.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0045": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0045",
@@ -657,17 +657,17 @@
         "lot_df1094430ea7_a:0"
       ],
       "origin": [
-        0.536,
-        0.960452
+        0.526596,
+        0.97479
       ],
-      "phaser_scale": 1.076067,
-      "fit_scale": 0.33977901,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        170
+        99,
+        232
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0045.png",
-      "colors": 384
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0045.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0050": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0050",
@@ -686,17 +686,17 @@
         "lot_dfe87c0a20eb_a:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.521277,
+        0.970588
       ],
-      "phaser_scale": 1.082012,
-      "fit_scale": 0.33791209,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        98,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0050.png",
-      "colors": 404
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0050.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0480": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0480",
@@ -715,17 +715,17 @@
         "lot_7510e71e6e62_a:0"
       ],
       "origin": [
-        0.736,
-        0.819209
+        0.723404,
+        0.819328
       ],
-      "phaser_scale": 1.403049,
-      "fit_scale": 0.26059322,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        92,
-        145
+        136,
+        195
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0480.png",
-      "colors": 210
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0480.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0495": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0495",
@@ -744,17 +744,17 @@
         "lot_d9750d2ca7e0_b:0"
       ],
       "origin": [
-        0.744,
-        0.813559
+        0.728723,
+        0.815126
       ],
-      "phaser_scale": 1.400076,
-      "fit_scale": 0.2611465,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        93,
-        144
+        137,
+        194
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0495.png",
-      "colors": 202
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0495.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0615": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0615",
@@ -773,17 +773,17 @@
         "lot_4b3c521b8b01_a:0"
       ],
       "origin": [
-        0.784,
-        0.785311
+        0.760638,
+        0.789916
       ],
-      "phaser_scale": 1.352515,
-      "fit_scale": 0.27032967,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        98,
-        139
+        143,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0615.png",
-      "colors": 253
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0615.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0940": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0940",
@@ -802,17 +802,17 @@
         "lot_592d1dc480d1_b:0"
       ],
       "origin": [
-        0.912,
-        0.661017
+        0.797872,
+        0.722689
       ],
-      "phaser_scale": 1.07904,
-      "fit_scale": 0.33884298,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        114,
-        117
+        150,
+        172
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0940.png",
-      "colors": 360
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0940.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0950": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0950",
@@ -831,17 +831,17 @@
         "lot_165ba252e248_a:0"
       ],
       "origin": [
-        0.904,
-        0.649718
+        0.792553,
+        0.714286
       ],
-      "phaser_scale": 1.09093,
-      "fit_scale": 0.33514986,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        113,
-        115
+        149,
+        170
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0950.png",
-      "colors": 306
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a0950.png",
+      "colors": 32
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1500": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1500",
@@ -860,17 +860,17 @@
         "lot_8e6dd54d7da9_a:0"
       ],
       "origin": [
-        0.664,
-        0.474576
+        0.643617,
+        0.470588
       ],
-      "phaser_scale": 1.355488,
-      "fit_scale": 0.26973684,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        83,
-        84
+        121,
+        112
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1500.png",
-      "colors": 271
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1500.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1860": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1860",
@@ -889,17 +889,17 @@
         "lot_e5c31d17a01b:0"
       ],
       "origin": [
-        0.456,
-        0.384181
+        0.468085,
+        0.5
       ],
-      "phaser_scale": 1.099848,
-      "fit_scale": 0.33243243,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        57,
-        68
+        88,
+        119
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1860.png",
-      "colors": 359
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a1860.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2295": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2295",
@@ -918,17 +918,17 @@
         "lot_7de11a646e40_a:0"
       ],
       "origin": [
-        0.256,
-        0.531073
+        0.271277,
+        0.512605
       ],
-      "phaser_scale": 1.400076,
-      "fit_scale": 0.2611465,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        32,
-        94
+        51,
+        122
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2295.png",
-      "colors": 199
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2295.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2420": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2420",
@@ -947,17 +947,17 @@
         "lot_604294da0ee3_a:0"
       ],
       "origin": [
-        0.208,
-        0.570621
+        0.234043,
+        0.567227
       ],
-      "phaser_scale": 1.349543,
-      "fit_scale": 0.27092511,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        26,
-        101
+        44,
+        135
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2420.png",
-      "colors": 251
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a2420.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a3560": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a3560",
@@ -977,17 +977,17 @@
         "lot_3bbad43f2c11_a:0"
       ],
       "origin": [
-        0.472,
-        0.954802
+        0.478723,
+        0.970588
       ],
-      "phaser_scale": 1.070122,
-      "fit_scale": 0.34166667,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        59,
-        169
+        90,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a3560.png",
-      "colors": 334
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dm2400_b2400_v3_a3560.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a0615": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a0615",
@@ -1006,17 +1006,17 @@
         "lot_8276c3ae7342_a:0"
       ],
       "origin": [
-        0.784,
-        0.785311
+        0.760638,
+        0.789916
       ],
-      "phaser_scale": 1.352515,
-      "fit_scale": 0.27032967,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        98,
-        139
+        143,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a0615.png",
-      "colors": 258
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a0615.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a1860": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a1860",
@@ -1035,17 +1035,17 @@
         "lot_f311d1efeeb3_b:0"
       ],
       "origin": [
-        0.456,
-        0.384181
+        0.468085,
+        0.5
       ],
-      "phaser_scale": 1.099848,
-      "fit_scale": 0.33243243,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        57,
-        68
+        88,
+        119
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a1860.png",
-      "colors": 359
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a1860.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2395": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2395",
@@ -1064,17 +1064,17 @@
         "lot_6c36256721b0_b:0"
       ],
       "origin": [
-        0.216,
-        0.564972
+        0.239362,
+        0.554622
       ],
-      "phaser_scale": 1.367378,
-      "fit_scale": 0.2673913,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        100
+        45,
+        132
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2395.png",
-      "colors": 227
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2395.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2410": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2410",
@@ -1093,17 +1093,17 @@
         "lot_06c5b72dcf9e_b:0"
       ],
       "origin": [
-        0.216,
-        0.564972
+        0.239362,
+        0.567227
       ],
-      "phaser_scale": 1.355488,
-      "fit_scale": 0.26973684,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        100
+        45,
+        135
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2410.png",
-      "colors": 244
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2410.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2415": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2415",
@@ -1122,17 +1122,17 @@
         "lot_b99744579409_a:0"
       ],
       "origin": [
-        0.216,
-        0.564972
+        0.234043,
+        0.567227
       ],
-      "phaser_scale": 1.352515,
-      "fit_scale": 0.27032967,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        100
+        44,
+        135
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2415.png",
-      "colors": 257
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2415.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2420": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2420",
@@ -1154,17 +1154,17 @@
         "lot_15b926e60d11_a:0"
       ],
       "origin": [
-        0.208,
-        0.570621
+        0.234043,
+        0.567227
       ],
-      "phaser_scale": 1.349543,
-      "fit_scale": 0.27092511,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        26,
-        101
+        44,
+        135
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2420.png",
-      "colors": 251
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2420.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2435": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2435",
@@ -1183,17 +1183,17 @@
         "lot_8d5395777529_a:0"
       ],
       "origin": [
-        0.2,
-        0.576271
+        0.234043,
+        0.57563
       ],
-      "phaser_scale": 1.337652,
-      "fit_scale": 0.27333333,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        25,
-        102
+        44,
+        137
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2435.png",
-      "colors": 227
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2435.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2760": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2760",
@@ -1212,17 +1212,17 @@
         "lot_bf2d7a75dc76_b:0"
       ],
       "origin": [
-        0.104,
-        0.706215
+        0.202128,
+        0.756303
       ],
-      "phaser_scale": 1.108765,
-      "fit_scale": 0.32975871,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        13,
-        125
+        38,
+        180
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2760.png",
-      "colors": 284
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a2760.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a3185": {
       "id": "cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a3185",
@@ -1241,17 +1241,17 @@
         "lot_452f4e5dedd2_a:0"
       ],
       "origin": [
-        0.288,
-        0.836158
+        0.303191,
+        0.840336
       ],
-      "phaser_scale": 1.400076,
-      "fit_scale": 0.2611465,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        36,
-        148
+        57,
+        200
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a3185.png",
-      "colors": 213
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d112_r19_pj_dp2400_b2400_v3_a3185.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d88_r15_jp_dm2400_b2400_v3_a0810": {
       "id": "cm_popular_compacta_match_w112_d88_r15_jp_dm2400_b2400_v3_a0810",
@@ -1270,17 +1270,17 @@
         "lot_c9088a1e97e0:0"
       ],
       "origin": [
-        0.816,
-        0.700565
+        0.728723,
+        0.760504
       ],
-      "phaser_scale": 1.078071,
-      "fit_scale": 0.33914729,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        102,
-        124
+        137,
+        181
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d88_r15_jp_dm2400_b2400_v3_a0810.png",
-      "colors": 329
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d88_r15_jp_dm2400_b2400_v3_a0810.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d88_r15_jp_dp2400_b2400_v3_a0800": {
       "id": "cm_popular_compacta_match_w112_d88_r15_jp_dp2400_b2400_v3_a0800",
@@ -1299,17 +1299,17 @@
         "lot_fb553b27330e_b:0"
       ],
       "origin": [
-        0.808,
-        0.706215
+        0.734043,
+        0.760504
       ],
-      "phaser_scale": 1.086429,
-      "fit_scale": 0.33653846,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        101,
-        125
+        138,
+        181
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d88_r15_jp_dp2400_b2400_v3_a0800.png",
-      "colors": 316
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d88_r15_jp_dp2400_b2400_v3_a0800.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0055": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0055",
@@ -1328,17 +1328,17 @@
         "lot_3b1d9119a6d1_b:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.526596,
+        0.970588
       ],
-      "phaser_scale": 1.076067,
-      "fit_scale": 0.33977901,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        99,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0055.png",
-      "colors": 349
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0055.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0060": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0060",
@@ -1357,17 +1357,17 @@
         "lot_ea21324ef844_b:0"
       ],
       "origin": [
-        0.536,
-        0.949153
+        0.526596,
+        0.970588
       ],
-      "phaser_scale": 1.082012,
-      "fit_scale": 0.33791209,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        168
+        99,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0060.png",
-      "colors": 389
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0060.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0605": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0605",
@@ -1386,17 +1386,17 @@
         "lot_6c36256721b0_a:0"
       ],
       "origin": [
-        0.768,
-        0.768362
+        0.723404,
+        0.794118
       ],
-      "phaser_scale": 1.248476,
-      "fit_scale": 0.29285714,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        96,
-        136
+        136,
+        189
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0605.png",
-      "colors": 188
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0605.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0615": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0615",
@@ -1415,17 +1415,17 @@
         "lot_d1c0861977ab_b:0"
       ],
       "origin": [
-        0.768,
-        0.757062
+        0.723404,
+        0.794118
       ],
-      "phaser_scale": 1.236585,
-      "fit_scale": 0.29567308,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        96,
-        134
+        136,
+        189
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0615.png",
-      "colors": 256
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0615.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0620": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0620",
@@ -1445,17 +1445,17 @@
         "lot_3ee3da37438f_a:0"
       ],
       "origin": [
-        0.768,
-        0.757062
+        0.723404,
+        0.789916
       ],
-      "phaser_scale": 1.236585,
-      "fit_scale": 0.29567308,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        96,
-        134
+        136,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0620.png",
-      "colors": 279
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0620.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0635": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0635",
@@ -1474,17 +1474,17 @@
         "lot_f64fd720a329_a:0"
       ],
       "origin": [
-        0.776,
-        0.757062
+        0.728723,
+        0.785714
       ],
-      "phaser_scale": 1.221723,
-      "fit_scale": 0.29927007,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        97,
-        134
+        137,
+        187
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0635.png",
-      "colors": 275
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0635.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0950": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0950",
@@ -1503,17 +1503,17 @@
         "lot_ce4feb181447_a:0"
       ],
       "origin": [
-        0.856,
-        0.644068
+        0.75,
+        0.722689
       ],
-      "phaser_scale": 1.053,
-      "fit_scale": 0.34722222,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        107,
-        114
+        141,
+        172
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0950.png",
-      "colors": 339
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0950.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0955": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0955",
@@ -1532,17 +1532,17 @@
         "lot_4243552f7338_a:0"
       ],
       "origin": [
-        0.856,
-        0.644068
+        0.755319,
+        0.722689
       ],
-      "phaser_scale": 1.053,
-      "fit_scale": 0.34722222,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        107,
-        114
+        142,
+        172
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0955.png",
-      "colors": 288
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a0955.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1515": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1515",
@@ -1561,17 +1561,17 @@
         "lot_745700b97071_a:0"
       ],
       "origin": [
-        0.64,
-        0.502825
+        0.62234,
+        0.52521
       ],
-      "phaser_scale": 1.284146,
-      "fit_scale": 0.28472222,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        80,
-        89
+        117,
+        125
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1515.png",
-      "colors": 287
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1515.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1520": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1520",
@@ -1590,17 +1590,17 @@
         "lot_68707e1f3375_b:0"
       ],
       "origin": [
-        0.64,
-        0.508475
+        0.62234,
+        0.529412
       ],
-      "phaser_scale": 1.284146,
-      "fit_scale": 0.28472222,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        80,
-        90
+        117,
+        126
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1520.png",
-      "colors": 303
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a1520.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a2415": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a2415",
@@ -1619,17 +1619,17 @@
         "lot_b622c72a846b_a:0"
       ],
       "origin": [
-        0.232,
-        0.559322
+        0.276596,
+        0.60084
       ],
-      "phaser_scale": 1.236585,
-      "fit_scale": 0.29567308,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        29,
-        99
+        52,
+        143
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a2415.png",
-      "colors": 270
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a2415.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3300": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3300",
@@ -1648,17 +1648,17 @@
         "lot_c58f42a18762_b:0"
       ],
       "origin": [
-        0.352,
-        0.858757
+        0.367021,
+        0.878151
       ],
-      "phaser_scale": 1.290091,
-      "fit_scale": 0.28341014,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        44,
-        152
+        69,
+        209
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3300.png",
-      "colors": 260
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3300.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3305": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3305",
@@ -1677,17 +1677,17 @@
         "lot_c947bd94fd03_b:0"
       ],
       "origin": [
-        0.352,
-        0.864407
+        0.37234,
+        0.878151
       ],
-      "phaser_scale": 1.290091,
-      "fit_scale": 0.28341014,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        44,
-        153
+        70,
+        209
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3305.png",
-      "colors": 173
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dm2400_b2400_v3_a3305.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1520": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1520",
@@ -1706,17 +1706,17 @@
         "lot_e9a3891eea08_a:0"
       ],
       "origin": [
-        0.64,
-        0.508475
+        0.62234,
+        0.529412
       ],
-      "phaser_scale": 1.284146,
-      "fit_scale": 0.28472222,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        80,
-        90
+        117,
+        126
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1520.png",
-      "colors": 303
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1520.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1525": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1525",
@@ -1735,17 +1735,17 @@
         "lot_be0f773c3225_a:0"
       ],
       "origin": [
-        0.64,
-        0.502825
+        0.617021,
+        0.52521
       ],
-      "phaser_scale": 1.278201,
-      "fit_scale": 0.28604651,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        80,
-        89
+        116,
+        125
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1525.png",
-      "colors": 258
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a1525.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2395": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2395",
@@ -1764,17 +1764,17 @@
         "lot_280196e88715_b:0"
       ],
       "origin": [
-        0.24,
-        0.559322
+        0.276596,
+        0.592437
       ],
-      "phaser_scale": 1.254421,
-      "fit_scale": 0.29146919,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        30,
-        99
+        52,
+        141
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2395.png",
-      "colors": 201
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2395.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2415": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2415",
@@ -1793,17 +1793,17 @@
         "lot_a2d458fddaee_b:0"
       ],
       "origin": [
-        0.232,
-        0.559322
+        0.276596,
+        0.60084
       ],
-      "phaser_scale": 1.236585,
-      "fit_scale": 0.29567308,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        29,
-        99
+        52,
+        143
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2415.png",
-      "colors": 270
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2415.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2660": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2660",
@@ -1822,17 +1822,17 @@
         "lot_b323a827e0a1_b:0"
       ],
       "origin": [
-        0.136,
-        0.649718
+        0.244681,
+        0.726891
       ],
-      "phaser_scale": 1.044643,
-      "fit_scale": 0.35,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        17,
-        115
+        46,
+        173
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2660.png",
-      "colors": 297
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a2660.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a3185": {
       "id": "cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a3185",
@@ -1852,17 +1852,17 @@
         "lot_4442994fdd49_a:0"
       ],
       "origin": [
-        0.304,
-        0.819209
+        0.329787,
+        0.840336
       ],
-      "phaser_scale": 1.313872,
-      "fit_scale": 0.27828054,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        38,
-        145
+        62,
+        200
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a3185.png",
-      "colors": 223
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_jp_dp2400_b2400_v3_a3185.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0055": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0055",
@@ -1881,17 +1881,17 @@
         "lot_2d165c7dd77b_a:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.526596,
+        0.970588
       ],
-      "phaser_scale": 1.076067,
-      "fit_scale": 0.33977901,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        99,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0055.png",
-      "colors": 349
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0055.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0605": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0605",
@@ -1910,17 +1910,17 @@
         "lot_44125fde4bf3_a:0"
       ],
       "origin": [
-        0.768,
-        0.768362
+        0.723404,
+        0.794118
       ],
-      "phaser_scale": 1.248476,
-      "fit_scale": 0.29285714,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        96,
-        136
+        136,
+        189
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0605.png",
-      "colors": 188
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0605.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0620": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0620",
@@ -1940,17 +1940,17 @@
         "lot_cc3c303cec5e_a:0"
       ],
       "origin": [
-        0.768,
-        0.757062
+        0.723404,
+        0.789916
       ],
-      "phaser_scale": 1.236585,
-      "fit_scale": 0.29567308,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        96,
-        134
+        136,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0620.png",
-      "colors": 279
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0620.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0625": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0625",
@@ -1969,17 +1969,17 @@
         "lot_dd04f768f407_a:0"
       ],
       "origin": [
-        0.776,
-        0.757062
+        0.723404,
+        0.785714
       ],
-      "phaser_scale": 1.23064,
-      "fit_scale": 0.29710145,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        97,
-        134
+        136,
+        187
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0625.png",
-      "colors": 282
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0625.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0955": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0955",
@@ -1998,17 +1998,17 @@
         "lot_64905ea99a8f_a:0"
       ],
       "origin": [
-        0.856,
-        0.644068
+        0.755319,
+        0.722689
       ],
-      "phaser_scale": 1.053,
-      "fit_scale": 0.34722222,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        107,
-        114
+        142,
+        172
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0955.png",
-      "colors": 288
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a0955.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a1565": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a1565",
@@ -2027,17 +2027,17 @@
         "lot_d065216a03ed:0"
       ],
       "origin": [
-        0.624,
-        0.491525
+        0.601064,
+        0.529412
       ],
-      "phaser_scale": 1.254421,
-      "fit_scale": 0.29146919,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        78,
-        87
+        113,
+        126
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a1565.png",
-      "colors": 291
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a1565.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a2390": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a2390",
@@ -2056,17 +2056,17 @@
         "lot_22fb6860c05b_b:0"
       ],
       "origin": [
-        0.24,
-        0.559322
+        0.281915,
+        0.588235
       ],
-      "phaser_scale": 1.254421,
-      "fit_scale": 0.29146919,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        30,
-        99
+        53,
+        140
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a2390.png",
-      "colors": 260
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a2390.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a3560": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a3560",
@@ -2085,17 +2085,17 @@
         "lot_598f975e1478_a:0"
       ],
       "origin": [
-        0.472,
-        0.960452
+        0.484043,
+        0.970588
       ],
-      "phaser_scale": 1.058232,
-      "fit_scale": 0.34550562,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        59,
-        170
+        91,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a3560.png",
-      "colors": 369
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dm2400_b2400_v3_a3560.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a0050": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a0050",
@@ -2114,17 +2114,17 @@
         "lot_d535fbbe970e_a:0"
       ],
       "origin": [
-        0.528,
-        0.954802
+        0.521277,
+        0.966387
       ],
-      "phaser_scale": 1.070122,
-      "fit_scale": 0.34166667,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        66,
-        169
+        98,
+        230
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a0050.png",
-      "colors": 411
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a0050.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a1520": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a1520",
@@ -2143,17 +2143,17 @@
         "lot_085b6d75baeb_b:0"
       ],
       "origin": [
-        0.64,
-        0.508475
+        0.62234,
+        0.529412
       ],
-      "phaser_scale": 1.284146,
-      "fit_scale": 0.28472222,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        80,
-        90
+        117,
+        126
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a1520.png",
-      "colors": 303
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a1520.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2390": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2390",
@@ -2172,17 +2172,17 @@
         "lot_fc4cff32b9c9_a:0"
       ],
       "origin": [
-        0.24,
-        0.559322
+        0.281915,
+        0.588235
       ],
-      "phaser_scale": 1.254421,
-      "fit_scale": 0.29146919,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        30,
-        99
+        53,
+        140
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2390.png",
-      "colors": 260
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2390.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2410": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2410",
@@ -2201,17 +2201,17 @@
         "lot_d7561917771f_b:0"
       ],
       "origin": [
-        0.232,
-        0.559322
+        0.276596,
+        0.596639
       ],
-      "phaser_scale": 1.24253,
-      "fit_scale": 0.29425837,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        29,
-        99
+        52,
+        142
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2410.png",
-      "colors": 259
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2410.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2415": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2415",
@@ -2231,17 +2231,17 @@
         "lot_b5b10aad5c9c_b:0"
       ],
       "origin": [
-        0.232,
-        0.559322
+        0.276596,
+        0.60084
       ],
-      "phaser_scale": 1.236585,
-      "fit_scale": 0.29567308,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        29,
-        99
+        52,
+        143
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2415.png",
-      "colors": 270
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2415.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2420": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2420",
@@ -2262,17 +2262,17 @@
         "lot_ec3721ea4468_b:0"
       ],
       "origin": [
-        0.232,
-        0.564972
+        0.271277,
+        0.60084
       ],
-      "phaser_scale": 1.233613,
-      "fit_scale": 0.29638554,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        29,
-        100
+        51,
+        143
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2420.png",
-      "colors": 289
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2420.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2425": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2425",
@@ -2291,17 +2291,17 @@
         "lot_7cd9d171024a_a:0"
       ],
       "origin": [
-        0.224,
-        0.564972
+        0.271277,
+        0.60084
       ],
-      "phaser_scale": 1.23064,
-      "fit_scale": 0.29710145,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        28,
-        100
+        51,
+        143
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2425.png",
-      "colors": 277
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2425.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2750": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2750",
@@ -2320,17 +2320,17 @@
         "lot_ce4feb181447_b:0"
       ],
       "origin": [
-        0.136,
-        0.689266
+        0.244681,
+        0.760504
       ],
-      "phaser_scale": 1.053,
-      "fit_scale": 0.34722222,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        17,
-        122
+        46,
+        181
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2750.png",
-      "colors": 345
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a2750.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3175": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3175",
@@ -2349,17 +2349,17 @@
         "lot_b471973a241d_b:0"
       ],
       "origin": [
-        0.304,
-        0.819209
+        0.324468,
+        0.836134
       ],
-      "phaser_scale": 1.310899,
-      "fit_scale": 0.27891156,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        38,
-        145
+        61,
+        199
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3175.png",
-      "colors": 233
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3175.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3185": {
       "id": "cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3185",
@@ -2378,17 +2378,17 @@
         "lot_35f79da0381e_b:0"
       ],
       "origin": [
-        0.304,
-        0.819209
+        0.329787,
+        0.840336
       ],
-      "phaser_scale": 1.313872,
-      "fit_scale": 0.27828054,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        38,
-        145
+        62,
+        200
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3185.png",
-      "colors": 223
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w112_d96_r16_pj_dp2400_b2400_v3_a3185.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a0605": {
       "id": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a0605",
@@ -2407,17 +2407,17 @@
         "lot_51edb01fa73f_a:0"
       ],
       "origin": [
-        0.776,
-        0.768362
+        0.760638,
+        0.764706
       ],
-      "phaser_scale": 1.420884,
-      "fit_scale": 0.25732218,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        97,
-        136
+        143,
+        182
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a0605.png",
-      "colors": 160
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a0605.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1835": {
       "id": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1835",
@@ -2436,17 +2436,17 @@
         "lot_94bc3365d78e_b:0"
       ],
       "origin": [
-        0.48,
-        0.446328
+        0.484043,
+        0.504202
       ],
-      "phaser_scale": 1.189024,
-      "fit_scale": 0.3075,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        60,
-        79
+        91,
+        120
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1835.png",
-      "colors": 327
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1835.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1845": {
       "id": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1845",
@@ -2465,17 +2465,17 @@
         "lot_d427706664ac_b:0"
       ],
       "origin": [
-        0.472,
-        0.451977
+        0.478723,
+        0.504202
       ],
-      "phaser_scale": 1.20686,
-      "fit_scale": 0.30295567,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        59,
-        80
+        90,
+        120
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1845.png",
-      "colors": 315
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a1845.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a3200": {
       "id": "cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a3200",
@@ -2494,17 +2494,17 @@
         "lot_1091aa4a446e_a:0"
       ],
       "origin": [
-        0.304,
-        0.830508
+        0.308511,
+        0.823529
       ],
-      "phaser_scale": 1.498171,
-      "fit_scale": 0.24404762,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        38,
-        147
+        58,
+        196
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a3200.png",
-      "colors": 215
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dm2667_b2667_v3_a3200.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a0050": {
       "id": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a0050",
@@ -2523,17 +2523,17 @@
         "lot_63e9e099aa0a_a:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.521277,
+        0.966387
       ],
-      "phaser_scale": 1.212805,
-      "fit_scale": 0.30147059,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        98,
+        230
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a0050.png",
-      "colors": 359
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a0050.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a1845": {
       "id": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a1845",
@@ -2552,17 +2552,17 @@
         "lot_9e9c36eb48ae_b:0"
       ],
       "origin": [
-        0.472,
-        0.451977
+        0.478723,
+        0.504202
       ],
-      "phaser_scale": 1.20686,
-      "fit_scale": 0.30295567,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        59,
-        80
+        90,
+        120
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a1845.png",
-      "colors": 315
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a1845.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a2415": {
       "id": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a2415",
@@ -2581,17 +2581,17 @@
         "lot_da1df9241bc8_b:0"
       ],
       "origin": [
-        0.224,
-        0.559322
+        0.234043,
+        0.537815
       ],
-      "phaser_scale": 1.414939,
-      "fit_scale": 0.25840336,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        28,
-        99
+        44,
+        128
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a2415.png",
-      "colors": 243
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a2415.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a3310": {
       "id": "cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a3310",
@@ -2610,17 +2610,17 @@
         "lot_23cd4828bc8b_a:0"
       ],
       "origin": [
-        0.352,
-        0.858757
+        0.356383,
+        0.865546
       ],
-      "phaser_scale": 1.4625,
-      "fit_scale": 0.25,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        44,
-        152
+        67,
+        206
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a3310.png",
-      "colors": 261
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_jp_dp2667_b2667_v3_a3310.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0050": {
       "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0050",
@@ -2639,17 +2639,17 @@
         "lot_424fc7cba07c_a:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.521277,
+        0.970588
       ],
-      "phaser_scale": 1.212805,
-      "fit_scale": 0.30147059,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        98,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0050.png",
-      "colors": 353
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0050.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0630": {
       "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0630",
@@ -2668,17 +2668,17 @@
         "lot_61946467143a_b:0"
       ],
       "origin": [
-        0.784,
-        0.757062
+        0.765957,
+        0.756303
       ],
-      "phaser_scale": 1.403049,
-      "fit_scale": 0.26059322,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        98,
-        134
+        144,
+        180
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0630.png",
-      "colors": 238
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0630.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0870": {
       "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0870",
@@ -2697,17 +2697,17 @@
         "lot_e3f1c20feb1f_a:0"
       ],
       "origin": [
-        0.888,
-        0.672316
+        0.797872,
+        0.722689
       ],
-      "phaser_scale": 1.132393,
-      "fit_scale": 0.32287823,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        111,
-        119
+        150,
+        172
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0870.png",
-      "colors": 320
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a0870.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a1375": {
       "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a1375",
@@ -2726,17 +2726,17 @@
         "lot_aaf51c562ddd_a:0"
       ],
       "origin": [
-        0.704,
-        0.519774
+        0.702128,
+        0.470588
       ],
-      "phaser_scale": 1.495198,
-      "fit_scale": 0.2445328,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        88,
-        92
+        132,
+        112
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a1375.png",
-      "colors": 214
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a1375.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a2390": {
       "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a2390",
@@ -2755,17 +2755,17 @@
         "lot_8ac6a22ee0f4_a:0"
       ],
       "origin": [
-        0.232,
-        0.553672
+        0.244681,
+        0.529412
       ],
-      "phaser_scale": 1.432774,
-      "fit_scale": 0.25518672,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        29,
-        98
+        46,
+        126
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a2390.png",
-      "colors": 226
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a2390.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a3320": {
       "id": "cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a3320",
@@ -2784,17 +2784,17 @@
         "lot_dfeda8032dbc_a:0"
       ],
       "origin": [
-        0.352,
-        0.864407
+        0.356383,
+        0.869748
       ],
-      "phaser_scale": 1.456555,
-      "fit_scale": 0.25102041,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        44,
-        153
+        67,
+        207
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a3320.png",
-      "colors": 228
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dm2667_b2667_v3_a3320.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a0050": {
       "id": "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a0050",
@@ -2813,17 +2813,17 @@
         "lot_763cb5e05dd7_a:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.521277,
+        0.966387
       ],
-      "phaser_scale": 1.212805,
-      "fit_scale": 0.30147059,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        98,
+        230
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a0050.png",
-      "colors": 359
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a0050.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a2420": {
       "id": "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a2420",
@@ -2843,17 +2843,17 @@
         "lot_57bf9f862060_b:0"
       ],
       "origin": [
-        0.224,
-        0.559322
+        0.234043,
+        0.537815
       ],
-      "phaser_scale": 1.408994,
-      "fit_scale": 0.25949367,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        28,
-        99
+        44,
+        128
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a2420.png",
-      "colors": 217
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a2420.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a3325": {
       "id": "cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a3325",
@@ -2872,17 +2872,17 @@
         "lot_46b6f03da213_a:0"
       ],
       "origin": [
-        0.36,
-        0.864407
+        0.361702,
+        0.87395
       ],
-      "phaser_scale": 1.456555,
-      "fit_scale": 0.25102041,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        45,
-        153
+        68,
+        208
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a3325.png",
-      "colors": 262
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d112_r19_pj_dp2667_b2667_v3_a3325.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0590": {
       "id": "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0590",
@@ -2901,17 +2901,17 @@
         "lot_a8798cbe90e9_b:0"
       ],
       "origin": [
-        0.744,
-        0.751412
+        0.718085,
+        0.768908
       ],
-      "phaser_scale": 1.32279,
-      "fit_scale": 0.27640449,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        93,
-        133
+        135,
+        183
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0590.png",
-      "colors": 229
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0590.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0620": {
       "id": "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0620",
@@ -2931,17 +2931,17 @@
         "lot_3f86829d1b89_b:0"
       ],
       "origin": [
-        0.76,
-        0.740113
+        0.723404,
+        0.760504
       ],
-      "phaser_scale": 1.296037,
-      "fit_scale": 0.28211009,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        95,
-        131
+        136,
+        181
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0620.png",
-      "colors": 275
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a0620.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a1525": {
       "id": "cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a1525",
@@ -2960,17 +2960,17 @@
         "lot_d7e711ebef71_a:0"
       ],
       "origin": [
-        0.624,
-        0.536723
+        0.617021,
+        0.516807
       ],
-      "phaser_scale": 1.397104,
-      "fit_scale": 0.26170213,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        78,
-        95
+        116,
+        123
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a1525.png",
-      "colors": 250
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dm2667_b2667_v3_a1525.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_jp_dp2667_b2667_v3_a2755": {
       "id": "cm_popular_compacta_match_w128_d96_r16_jp_dp2667_b2667_v3_a2755",
@@ -2989,17 +2989,17 @@
         "lot_bc954beabfcd_b:0"
       ],
       "origin": [
-        0.176,
-        0.677966
+        0.244681,
+        0.722689
       ],
-      "phaser_scale": 1.149107,
-      "fit_scale": 0.31818182,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        22,
-        120
+        46,
+        172
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dp2667_b2667_v3_a2755.png",
-      "colors": 290
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_jp_dp2667_b2667_v3_a2755.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0615": {
       "id": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0615",
@@ -3019,17 +3019,17 @@
         "lot_bb6b0fa8b8f1_b:0"
       ],
       "origin": [
-        0.76,
-        0.740113
+        0.723404,
+        0.760504
       ],
-      "phaser_scale": 1.301982,
-      "fit_scale": 0.28082192,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        95,
-        131
+        136,
+        181
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0615.png",
-      "colors": 250
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0615.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0620": {
       "id": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0620",
@@ -3048,17 +3048,17 @@
         "lot_709701c5b0f1_a:0"
       ],
       "origin": [
-        0.76,
-        0.740113
+        0.723404,
+        0.760504
       ],
-      "phaser_scale": 1.296037,
-      "fit_scale": 0.28211009,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        95,
-        131
+        136,
+        181
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0620.png",
-      "colors": 275
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a0620.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1505": {
       "id": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1505",
@@ -3077,17 +3077,17 @@
         "lot_2c84cac428c2_a:0"
       ],
       "origin": [
-        0.632,
-        0.536723
+        0.62234,
+        0.512605
       ],
-      "phaser_scale": 1.403049,
-      "fit_scale": 0.26059322,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        79,
-        95
+        117,
+        122
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1505.png",
-      "colors": 167
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1505.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1855": {
       "id": "cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1855",
@@ -3106,17 +3106,17 @@
         "lot_df1094430ea7_b:0"
       ],
       "origin": [
-        0.472,
-        0.519774
+        0.478723,
+        0.567227
       ],
-      "phaser_scale": 1.20686,
-      "fit_scale": 0.30295567,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        59,
-        92
+        90,
+        135
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1855.png",
-      "colors": 327
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dm2667_b2667_v3_a1855.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a0045": {
       "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a0045",
@@ -3135,17 +3135,17 @@
         "lot_331adae6727b_a:0"
       ],
       "origin": [
-        0.528,
-        0.960452
+        0.515957,
+        0.966387
       ],
-      "phaser_scale": 1.19497,
-      "fit_scale": 0.30597015,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        66,
-        170
+        97,
+        230
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a0045.png",
-      "colors": 328
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a0045.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1515": {
       "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1515",
@@ -3164,17 +3164,17 @@
         "lot_1d7623aeccaf_a:0"
       ],
       "origin": [
-        0.632,
-        0.531073
+        0.62234,
+        0.516807
       ],
-      "phaser_scale": 1.397104,
-      "fit_scale": 0.26170213,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        79,
-        94
+        117,
+        123
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1515.png",
-      "colors": 250
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1515.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1855": {
       "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1855",
@@ -3193,17 +3193,17 @@
         "lot_a929b07459d5_a:0"
       ],
       "origin": [
-        0.472,
-        0.519774
+        0.478723,
+        0.567227
       ],
-      "phaser_scale": 1.20686,
-      "fit_scale": 0.30295567,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        59,
-        92
+        90,
+        135
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1855.png",
-      "colors": 327
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a1855.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a2390": {
       "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a2390",
@@ -3222,17 +3222,17 @@
         "lot_819335db45c4_a:0"
       ],
       "origin": [
-        0.256,
-        0.548023
+        0.281915,
+        0.563025
       ],
-      "phaser_scale": 1.325762,
-      "fit_scale": 0.27578475,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        32,
-        97
+        53,
+        134
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a2390.png",
-      "colors": 238
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a2390.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a3300": {
       "id": "cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a3300",
@@ -3251,17 +3251,17 @@
         "lot_9c700fef799f_b:0"
       ],
       "origin": [
-        0.36,
-        0.853107
+        0.367021,
+        0.865546
       ],
-      "phaser_scale": 1.403049,
-      "fit_scale": 0.26059322,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        45,
-        151
+        69,
+        206
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a3300.png",
-      "colors": 256
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w128_d96_r16_pj_dp2667_b2667_v3_a3300.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0615": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0615",
@@ -3282,17 +3282,17 @@
         "lot_fe636c735998_b:0"
       ],
       "origin": [
-        0.784,
-        0.757062
+        0.723404,
+        0.789916
       ],
-      "phaser_scale": 1.177134,
-      "fit_scale": 0.31060606,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        98,
-        134
+        136,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0615.png",
-      "colors": 284
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0615.png",
+      "colors": 32
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0620": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0620",
@@ -3313,17 +3313,17 @@
         "lot_032a3f90a263_a:0"
       ],
       "origin": [
-        0.784,
-        0.762712
+        0.723404,
+        0.789916
       ],
-      "phaser_scale": 1.171189,
-      "fit_scale": 0.31218274,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        98,
-        135
+        136,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0620.png",
-      "colors": 259
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0620.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0630": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0630",
@@ -3342,17 +3342,17 @@
         "lot_d3b7a7e00531_a:0"
       ],
       "origin": [
-        0.792,
-        0.757062
+        0.723404,
+        0.789916
       ],
-      "phaser_scale": 1.165244,
-      "fit_scale": 0.31377551,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        99,
-        134
+        136,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0630.png",
-      "colors": 296
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0630.png",
+      "colors": 32
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0635": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0635",
@@ -3371,17 +3371,17 @@
         "lot_c7f293b08340_b:0"
       ],
       "origin": [
-        0.792,
-        0.757062
+        0.723404,
+        0.785714
       ],
-      "phaser_scale": 1.165244,
-      "fit_scale": 0.31377551,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        99,
-        134
+        136,
+        187
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0635.png",
-      "colors": 305
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0635.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0875": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0875",
@@ -3400,17 +3400,17 @@
         "lot_ecca8b6946f5_a:0"
       ],
       "origin": [
-        0.888,
-        0.677966
+        0.755319,
+        0.764706
       ],
-      "phaser_scale": 0.971518,
-      "fit_scale": 0.37634409,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        111,
-        120
+        142,
+        182
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0875.png",
-      "colors": 362
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a0875.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1385": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1385",
@@ -3429,17 +3429,17 @@
         "lot_510a3e6e6746_b:0"
       ],
       "origin": [
-        0.704,
-        0.491525
+        0.664894,
+        0.537815
       ],
-      "phaser_scale": 1.224695,
-      "fit_scale": 0.29854369,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        88,
-        87
+        125,
+        128
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1385.png",
-      "colors": 247
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1385.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1515": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1515",
@@ -3458,17 +3458,17 @@
         "lot_6f2767e18ac5_a:0"
       ],
       "origin": [
-        0.656,
-        0.463277
+        0.62234,
+        0.52521
       ],
-      "phaser_scale": 1.189024,
-      "fit_scale": 0.3075,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        82,
-        82
+        117,
+        125
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1515.png",
-      "colors": 294
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a1515.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2415": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2415",
@@ -3487,17 +3487,17 @@
         "lot_8762425ff05a_b:0"
       ],
       "origin": [
-        0.216,
-        0.542373
+        0.276596,
+        0.596639
       ],
-      "phaser_scale": 1.177134,
-      "fit_scale": 0.31060606,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        96
+        52,
+        142
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2415.png",
-      "colors": 276
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2415.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2420": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2420",
@@ -3516,17 +3516,17 @@
         "lot_0a54b8993764_a:0"
       ],
       "origin": [
-        0.216,
-        0.542373
+        0.271277,
+        0.60084
       ],
-      "phaser_scale": 1.171189,
-      "fit_scale": 0.31218274,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        96
+        51,
+        143
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2420.png",
-      "colors": 278
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a2420.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3305": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3305",
@@ -3545,17 +3545,17 @@
         "lot_1a86b41b693a_b:0"
       ],
       "origin": [
-        0.344,
-        0.864407
+        0.37234,
+        0.878151
       ],
-      "phaser_scale": 1.19497,
-      "fit_scale": 0.30597015,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        43,
-        153
+        70,
+        209
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3305.png",
-      "colors": 237
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3305.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3320": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3320",
@@ -3574,17 +3574,17 @@
         "lot_f2510fc294fa_b:0"
       ],
       "origin": [
-        0.352,
-        0.870056
+        0.382979,
+        0.882353
       ],
-      "phaser_scale": 1.189024,
-      "fit_scale": 0.3075,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        44,
-        154
+        72,
+        210
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3320.png",
-      "colors": 304
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dm2133_b2133_v3_a3320.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0050": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0050",
@@ -3603,17 +3603,17 @@
         "lot_69deb8ffbd8b_a:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.521277,
+        0.966387
       ],
-      "phaser_scale": 0.980945,
-      "fit_scale": 0.37272727,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        98,
+        230
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0050.png",
-      "colors": 455
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0050.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0060": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0060",
@@ -3632,17 +3632,17 @@
         "lot_dd4a00947fe4_b:0"
       ],
       "origin": [
-        0.544,
-        0.949153
+        0.526596,
+        0.966387
       ],
-      "phaser_scale": 0.992835,
-      "fit_scale": 0.36826347,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        68,
-        168
+        99,
+        230
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0060.png",
-      "colors": 395
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a0060.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1380": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1380",
@@ -3661,17 +3661,17 @@
         "lot_d7d7e8857689_a:0"
       ],
       "origin": [
-        0.712,
-        0.491525
+        0.664894,
+        0.537815
       ],
-      "phaser_scale": 1.224695,
-      "fit_scale": 0.29854369,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        89,
-        87
+        125,
+        128
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1380.png",
-      "colors": 251
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1380.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1510": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1510",
@@ -3690,17 +3690,17 @@
         "lot_6550aecfcf0e_b:0"
       ],
       "origin": [
-        0.656,
-        0.468927
+        0.62234,
+        0.529412
       ],
-      "phaser_scale": 1.19497,
-      "fit_scale": 0.30597015,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        82,
-        83
+        117,
+        126
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1510.png",
-      "colors": 273
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1510.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1840": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1840",
@@ -3719,17 +3719,17 @@
         "lot_da518f8bfeee_b:0"
       ],
       "origin": [
-        0.472,
-        0.40113
+        0.484043,
+        0.57563
       ],
-      "phaser_scale": 0.96311,
-      "fit_scale": 0.37962963,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        59,
-        71
+        91,
+        137
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1840.png",
-      "colors": 413
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a1840.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2390": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2390",
@@ -3748,17 +3748,17 @@
         "lot_734b481916eb:0"
       ],
       "origin": [
-        0.224,
-        0.536723
+        0.281915,
+        0.588235
       ],
-      "phaser_scale": 1.189024,
-      "fit_scale": 0.3075,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        28,
-        95
+        53,
+        140
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2390.png",
-      "colors": 275
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2390.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2410": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2410",
@@ -3777,17 +3777,17 @@
         "lot_0bf894ad8f29_b:0"
       ],
       "origin": [
-        0.216,
-        0.542373
+        0.276596,
+        0.596639
       ],
-      "phaser_scale": 1.177134,
-      "fit_scale": 0.31060606,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        96
+        52,
+        142
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2410.png",
-      "colors": 292
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2410.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2415": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2415",
@@ -3806,17 +3806,17 @@
         "lot_2dba31359b3f_b:0"
       ],
       "origin": [
-        0.216,
-        0.542373
+        0.276596,
+        0.596639
       ],
-      "phaser_scale": 1.177134,
-      "fit_scale": 0.31060606,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        96
+        52,
+        142
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2415.png",
-      "colors": 276
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2415.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2420": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2420",
@@ -3836,17 +3836,17 @@
         "lot_39cca9e75790_a:0"
       ],
       "origin": [
-        0.216,
-        0.542373
+        0.271277,
+        0.60084
       ],
-      "phaser_scale": 1.171189,
-      "fit_scale": 0.31218274,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        96
+        51,
+        143
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2420.png",
-      "colors": 278
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2420.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2435": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2435",
@@ -3865,17 +3865,17 @@
         "lot_a38793434bbd_a:0"
       ],
       "origin": [
-        0.208,
-        0.548023
+        0.265957,
+        0.609244
       ],
-      "phaser_scale": 1.165244,
-      "fit_scale": 0.31377551,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        26,
-        97
+        50,
+        145
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2435.png",
-      "colors": 303
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2435.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2660": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2660",
@@ -3894,17 +3894,17 @@
         "lot_4243552f7338_b:0"
       ],
       "origin": [
-        0.112,
-        0.644068
+        0.244681,
+        0.735294
       ],
-      "phaser_scale": 0.986143,
-      "fit_scale": 0.37076271,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        14,
-        114
+        46,
+        175
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2660.png",
-      "colors": 350
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a2660.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3190": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3190",
@@ -3923,17 +3923,17 @@
         "lot_35dc7afe8f53_a:0"
       ],
       "origin": [
-        0.296,
-        0.824859
+        0.329787,
+        0.840336
       ],
-      "phaser_scale": 1.224695,
-      "fit_scale": 0.29854369,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        37,
-        146
+        62,
+        200
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3190.png",
-      "colors": 265
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3190.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3325": {
       "id": "cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3325",
@@ -3952,17 +3952,17 @@
         "lot_4d8306962493_a:0"
       ],
       "origin": [
-        0.352,
-        0.864407
+        0.382979,
+        0.886555
       ],
-      "phaser_scale": 1.183079,
-      "fit_scale": 0.30904523,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        44,
-        153
+        72,
+        211
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3325.png",
-      "colors": 298
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_jp_dp2133_b2133_v3_a3325.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0605": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0605",
@@ -3981,17 +3981,17 @@
         "lot_6d2ebc3846e9_b:0"
       ],
       "origin": [
-        0.784,
-        0.768362
+        0.718085,
+        0.794118
       ],
-      "phaser_scale": 1.183079,
-      "fit_scale": 0.30904523,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        98,
-        136
+        135,
+        189
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0605.png",
-      "colors": 217
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0605.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0615": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0615",
@@ -4014,17 +4014,17 @@
         "lot_79c0d4175465_b:0"
       ],
       "origin": [
-        0.784,
-        0.757062
+        0.723404,
+        0.789916
       ],
-      "phaser_scale": 1.177134,
-      "fit_scale": 0.31060606,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        98,
-        134
+        136,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0615.png",
-      "colors": 284
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0615.png",
+      "colors": 32
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0620": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0620",
@@ -4045,17 +4045,17 @@
         "lot_ee1315c47246_b:0"
       ],
       "origin": [
-        0.784,
-        0.762712
+        0.723404,
+        0.789916
       ],
-      "phaser_scale": 1.171189,
-      "fit_scale": 0.31218274,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        98,
-        135
+        136,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0620.png",
-      "colors": 259
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a0620.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1320": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1320",
@@ -4075,17 +4075,17 @@
         "lot_71dac9ff49bc_a:0"
       ],
       "origin": [
-        0.736,
-        0.502825
+        0.691489,
+        0.55042
       ],
-      "phaser_scale": 1.221723,
-      "fit_scale": 0.29927007,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        92,
-        89
+        130,
+        131
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1320.png",
-      "colors": 235
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1320.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1375": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1375",
@@ -4104,17 +4104,17 @@
         "lot_35f79da0381e_a:0"
       ],
       "origin": [
-        0.712,
-        0.497175
+        0.670213,
+        0.537815
       ],
-      "phaser_scale": 1.224695,
-      "fit_scale": 0.29854369,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        89,
-        88
+        126,
+        128
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1375.png",
-      "colors": 242
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1375.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1385": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1385",
@@ -4134,17 +4134,17 @@
         "lot_4442994fdd49_b:0"
       ],
       "origin": [
-        0.704,
-        0.491525
+        0.664894,
+        0.537815
       ],
-      "phaser_scale": 1.224695,
-      "fit_scale": 0.29854369,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        88,
-        87
+        125,
+        128
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1385.png",
-      "colors": 247
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1385.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1520": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1520",
@@ -4163,17 +4163,17 @@
         "lot_9d0c06abde8f_a:0"
       ],
       "origin": [
-        0.648,
-        0.463277
+        0.62234,
+        0.52521
       ],
-      "phaser_scale": 1.189024,
-      "fit_scale": 0.3075,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        81,
-        82
+        117,
+        125
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1520.png",
-      "colors": 292
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1520.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1850": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1850",
@@ -4192,17 +4192,17 @@
         "lot_9259c7cc023e_b:0"
       ],
       "origin": [
-        0.464,
-        0.40678
+        0.473404,
+        0.571429
       ],
-      "phaser_scale": 0.980945,
-      "fit_scale": 0.37272727,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        58,
-        72
+        89,
+        136
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1850.png",
-      "colors": 464
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a1850.png",
+      "colors": 32
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2390": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2390",
@@ -4221,17 +4221,17 @@
         "lot_93a175acf569_a:0"
       ],
       "origin": [
-        0.224,
-        0.536723
+        0.281915,
+        0.588235
       ],
-      "phaser_scale": 1.189024,
-      "fit_scale": 0.3075,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        28,
-        95
+        53,
+        140
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2390.png",
-      "colors": 274
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2390.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2410": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2410",
@@ -4250,17 +4250,17 @@
         "lot_4f08e41be826_b:0"
       ],
       "origin": [
-        0.216,
-        0.542373
+        0.276596,
+        0.596639
       ],
-      "phaser_scale": 1.177134,
-      "fit_scale": 0.31060606,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        96
+        52,
+        142
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2410.png",
-      "colors": 292
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dm2133_b2133_v3_a2410.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0055": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0055",
@@ -4279,17 +4279,17 @@
         "lot_ef3b7655c041_a:0"
       ],
       "origin": [
-        0.536,
-        0.954802
+        0.521277,
+        0.970588
       ],
-      "phaser_scale": 0.98689,
-      "fit_scale": 0.37048193,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        67,
-        169
+        98,
+        231
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0055.png",
-      "colors": 429
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0055.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0620": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0620",
@@ -4308,17 +4308,17 @@
         "lot_ffaa4d5c27b2_b:0"
       ],
       "origin": [
-        0.784,
-        0.762712
+        0.723404,
+        0.789916
       ],
-      "phaser_scale": 1.171189,
-      "fit_scale": 0.31218274,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        98,
-        135
+        136,
+        188
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0620.png",
-      "colors": 257
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0620.png",
+      "colors": 32
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0965": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0965",
@@ -4337,17 +4337,17 @@
         "lot_354c1918d49d:0"
       ],
       "origin": [
-        0.872,
-        0.627119
+        0.755319,
+        0.718487
       ],
-      "phaser_scale": 1.011214,
-      "fit_scale": 0.36157025,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        109,
-        111
+        142,
+        171
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0965.png",
-      "colors": 304
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a0965.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a1510": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a1510",
@@ -4366,17 +4366,17 @@
         "lot_ffc054d51f10_b:0"
       ],
       "origin": [
-        0.656,
-        0.468927
+        0.62234,
+        0.529412
       ],
-      "phaser_scale": 1.19497,
-      "fit_scale": 0.30597015,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        82,
-        83
+        117,
+        126
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a1510.png",
-      "colors": 273
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a1510.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2280": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2280",
@@ -4395,17 +4395,17 @@
         "lot_0ee4f46ca92d_a:0"
       ],
       "origin": [
-        0.264,
-        0.502825
+        0.308511,
+        0.55042
       ],
-      "phaser_scale": 1.221723,
-      "fit_scale": 0.29927007,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        33,
-        89
+        58,
+        131
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2280.png",
-      "colors": 241
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2280.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2295": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2295",
@@ -4424,17 +4424,17 @@
         "lot_54e10c3e4046_a:0"
       ],
       "origin": [
-        0.264,
-        0.502825
+        0.303191,
+        0.55042
       ],
-      "phaser_scale": 1.21875,
-      "fit_scale": 0.3,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        33,
-        89
+        57,
+        131
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2295.png",
-      "colors": 249
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2295.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2385": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2385",
@@ -4453,17 +4453,17 @@
         "lot_1e3a263e2974_b:0"
       ],
       "origin": [
-        0.224,
-        0.536723
+        0.281915,
+        0.584034
       ],
-      "phaser_scale": 1.189024,
-      "fit_scale": 0.3075,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        28,
-        95
+        53,
+        139
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2385.png",
-      "colors": 237
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2385.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2410": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2410",
@@ -4482,17 +4482,17 @@
         "lot_f64fd720a329_b:0"
       ],
       "origin": [
-        0.216,
-        0.542373
+        0.276596,
+        0.596639
       ],
-      "phaser_scale": 1.177134,
-      "fit_scale": 0.31060606,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        96
+        52,
+        142
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2410.png",
-      "colors": 292
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2410.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2415": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2415",
@@ -4518,17 +4518,17 @@
         "lot_8276c3ae7342_b:0"
       ],
       "origin": [
-        0.216,
-        0.542373
+        0.276596,
+        0.596639
       ],
-      "phaser_scale": 1.177134,
-      "fit_scale": 0.31060606,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        96
+        52,
+        142
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2415.png",
-      "colors": 276
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2415.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2420": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2420",
@@ -4547,17 +4547,17 @@
         "lot_91e75962bbd4_b:0"
       ],
       "origin": [
-        0.216,
-        0.542373
+        0.271277,
+        0.60084
       ],
-      "phaser_scale": 1.171189,
-      "fit_scale": 0.31218274,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        27,
-        96
+        51,
+        143
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2420.png",
-      "colors": 278
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2420.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2430": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2430",
@@ -4577,17 +4577,17 @@
         "lot_907e8561f819_a:0"
       ],
       "origin": [
-        0.208,
-        0.542373
+        0.271277,
+        0.605042
       ],
-      "phaser_scale": 1.165244,
-      "fit_scale": 0.31377551,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        26,
-        96
+        51,
+        144
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2430.png",
-      "colors": 289
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2430.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2755": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2755",
@@ -4606,17 +4606,17 @@
         "lot_c9cfab1a27d9_b:0"
       ],
       "origin": [
-        0.12,
-        0.689266
+        0.244681,
+        0.764706
       ],
-      "phaser_scale": 0.998679,
-      "fit_scale": 0.36610879,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        15,
-        122
+        46,
+        182
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2755.png",
-      "colors": 328
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a2755.png",
+      "colors": 33
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3185": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3185",
@@ -4635,17 +4635,17 @@
         "lot_1385639e459b_b:0"
       ],
       "origin": [
-        0.296,
-        0.824859
+        0.329787,
+        0.840336
       ],
-      "phaser_scale": 1.224695,
-      "fit_scale": 0.29854369,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        37,
-        146
+        62,
+        200
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3185.png",
-      "colors": 247
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3185.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3190": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3190",
@@ -4664,17 +4664,17 @@
         "lot_54e10c3e4046_b:0"
       ],
       "origin": [
-        0.296,
-        0.824859
+        0.329787,
+        0.840336
       ],
-      "phaser_scale": 1.224695,
-      "fit_scale": 0.29854369,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        37,
-        146
+        62,
+        200
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3190.png",
-      "colors": 265
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3190.png",
+      "colors": 34
     },
     "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3320": {
       "id": "cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3320",
@@ -4693,17 +4693,17 @@
         "lot_054c74283cce_b:0"
       ],
       "origin": [
-        0.352,
-        0.870056
+        0.382979,
+        0.882353
       ],
-      "phaser_scale": 1.189024,
-      "fit_scale": 0.3075,
+      "phaser_scale": 1.0,
+      "fit_scale": 0.365625,
       "anchor_px": [
-        44,
-        154
+        72,
+        210
       ],
-      "file": "output/game-compatible-v3/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3320.png",
-      "colors": 301
+      "file": "output/game-compatible-v3b/sprites/cm_popular_compacta_match_w96_d96_r16_pj_dp2133_b2133_v3_a3320.png",
+      "colors": 34
     }
   }
 }

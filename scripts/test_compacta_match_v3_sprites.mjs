@@ -42,7 +42,7 @@ const lotKeysInCatalog = new Set();
 for (const [frameName, variant] of Object.entries(catalog.variants)) {
   const frames = atlasFrames.get(variant.atlas_key);
   assert.ok(frames && Object.hasOwn(frames, frameName), "Missing atlas frame " + frameName);
-  assert.deepEqual(frames[frameName].sourceSize, { w: 125, h: 177 });
+  assert.deepEqual(frames[frameName].sourceSize, { w: catalog.canvas[0], h: catalog.canvas[1] });
   assert.equal(variant.frame, frameName);
   assert.ok(variant.phaser_scale > 0);
   assert.equal(variant.mirror_local_x, true, "The game lot basis requires local-X mirroring before 3D rotation");
