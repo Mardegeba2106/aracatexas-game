@@ -11,7 +11,6 @@ import { mixColor } from "../lotWalls.js";
 import { buildHouseQuads, packQuadStrip, roofColorOf, ATLAS_KEY } from "./houseQuads.js";
 import { chooseHouseSprite } from "../environmentAssets.js";
 import { chooseMapMatchedCompactaSprite } from "./compactaAngleSprites.js";
-import { ySortDepth } from "../depthLayers.js";
 const OUTLINE = 0x2b1c15;
 
 function scaled(pts, k) {
@@ -162,12 +161,14 @@ export default class HouseRenderer {
             x: spec.frame.origin.x + spec.frame.u.x * frontS + spec.frame.v.x * frontT,
             y: spec.frame.origin.y + spec.frame.u.y * frontS + spec.frame.v.y * frontT
           };
-          const matchedAtlas = !!spriteAsset.atlasKey;
           const textureKey = spriteAsset.atlasKey || "exp-construcoes";
           const frameName = spriteAsset.frameName || spriteAsset.id;
           const scaleX = spriteAsset.phaserScale ?? spriteAsset.scaleX;
           const scaleY = spriteAsset.phaserScale ?? spriteAsset.scaleY;
-          const spriteDepth = matchedAtlas ? ySortDepth(anchor.y) : 31;
+          // Camada fixa das casas (31): muros (33-35) e componentes da propriedade
+          // (edicula/garagem 30,5 atras ou 31,5 na frente) ja se ordenam em torno dela.
+          // O y-sort (40-80) colocava o sprite acima de TUDO isso.
+          const spriteDepth = 31;
           const sprite = m.scene.add.image(
             anchor.x, anchor.y, textureKey, frameName
           ).setOrigin(...spriteAsset.origin)

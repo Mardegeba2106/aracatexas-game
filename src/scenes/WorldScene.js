@@ -144,6 +144,13 @@ export default class WorldScene extends Phaser.Scene {
   }
 
   create() {
+    // Os sprites 3D das casas sao reduzidos por variante (phaser_scale 0,96-1,5, nunca inteiro).
+    // Com NEAREST isso estica pixels de forma desigual e a textura "granula" ao mover a camera;
+    // LINEAR suaviza o reamostragem so nesses atlases (o resto do jogo segue pixel art).
+    for (let quadrant = 0; quadrant < 4; quadrant++) {
+      this.textures.get("compacta-match-v3-angle-q" + quadrant)
+        ?.setFilter(Phaser.Textures.FilterMode.LINEAR);
+    }
     this.cameras.main.setBackgroundColor("#3f6b43");
     this.hudObjects = new Set();
     this.hudCamera = this.cameras.add(0, 0, this.scale.width, this.scale.height, false, "HUD");
