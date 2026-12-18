@@ -1,0 +1,182 @@
+{
+  "frames": {
+    "compacta_pilot_96x96_pd_hip_u_v1_a0170": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 232,
+        "h": 275
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 275
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 275
+      },
+      "pivot": {
+        "x": 0.50431,
+        "y": 0.621818
+      }
+    },
+    "compacta_pilot_96x96_pd_hip_u_v1_a0635": {
+      "frame": {
+        "x": 238,
+        "y": 2,
+        "w": 232,
+        "h": 275
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 275
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 275
+      },
+      "pivot": {
+        "x": 0.50431,
+        "y": 0.621818
+      }
+    },
+    "compacta_pilot_96x96_pd_hip_u_v1_a0970": {
+      "frame": {
+        "x": 474,
+        "y": 2,
+        "w": 232,
+        "h": 275
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 275
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 275
+      },
+      "pivot": {
+        "x": 0.50431,
+        "y": 0.621818
+      }
+    },
+    "compacta_pilot_96x96_pd_hip_u_v1_a1850": {
+      "frame": {
+        "x": 710,
+        "y": 2,
+        "w": 232,
+        "h": 275
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 275
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 275
+      },
+      "pivot": {
+        "x": 0.50431,
+        "y": 0.621818
+      }
+    },
+    "compacta_pilot_96x96_pd_hip_u_v1_a2420": {
+      "frame": {
+        "x": 2,
+        "y": 281,
+        "w": 232,
+        "h": 275
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 275
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 275
+      },
+      "pivot": {
+        "x": 0.50431,
+        "y": 0.621818
+      }
+    },
+    "compacta_pilot_96x96_pd_hip_u_v1_a2760": {
+      "frame": {
+        "x": 238,
+        "y": 281,
+        "w": 232,
+        "h": 275
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 275
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 275
+      },
+      "pivot": {
+        "x": 0.50431,
+        "y": 0.621818
+      }
+    },
+    "compacta_pilot_96x96_pd_hip_u_v1_a3185": {
+      "frame": {
+        "x": 474,
+        "y": 281,
+        "w": 232,
+        "h": 275
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 275
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 275
+      },
+      "pivot": {
+        "x": 0.50431,
+        "y": 0.621818
+      }
+    }
+  },
+  "meta": {
+    "app": "Aracatexas Compacta Sprite Factory v1",
+    "image": "compacta_96x96_pd_v1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 944,
+      "h": 558
+    },
+    "scale": "1"
+  }
+}

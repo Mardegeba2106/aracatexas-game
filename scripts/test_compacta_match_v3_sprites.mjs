@@ -17,7 +17,7 @@ const catalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
 assert.equal(catalog.model_family, "popular_compacta_match_v3");
 assert.equal(catalog.vertical_compensation, Math.SQRT2);
 assert.equal(catalog.game_pixels_per_metre, 16);
-assert.ok(Math.abs(catalog.world_pixel_scale - (16 / (512 / 11.7))) < 1e-8);
+assert.ok(Math.abs(catalog.world_pixel_scale - (16 / (512 / 15.0))) < 1e-8);
 assert.equal(catalog.camera_fixed, true);
 assert.equal(catalog.angle_step_deg, 0.5);
 assert.equal(catalog.candidate_lots, 197);

@@ -11,6 +11,7 @@ import { mixColor } from "../lotWalls.js";
 import { buildHouseQuads, packQuadStrip, roofColorOf, ATLAS_KEY } from "./houseQuads.js";
 import { chooseHouseSprite } from "../environmentAssets.js";
 import { chooseMapMatchedCompactaSprite } from "./compactaAngleSprites.js";
+import { chooseMapMatchedCompactaProfileSprite } from "./compactaProfileSprites.js";
 import { chooseArchitectureFamilySprite } from "./architectureFamilySprites.js";
 const OUTLINE = 0x2b1c15;
 
@@ -25,7 +26,7 @@ export default class HouseRenderer {
     this.specs = new Map();   // lotKey -> resultado de buildHouseSpec (determinístico, barato de guardar)
     this.faces = new Map();   // lotKey -> faces 2D
     this.v3LotKeys = null;    // V3 lot keys stay pinned to the exact HouseSpec used to bake their sprites.
-    this.stats = { specsBuilt: 0, specHits: 0, housesDrawn: 0, architectureSprites: 0, compactaV3Sprites: 0, lastChunkMs: 0, totalMs: 0, chunks: 0, maxChunkMs: 0, over6ms: 0, slow: [], planMs: 0, specMs: 0, facesMs: 0, paintMs: 0 };
+    this.stats = { specsBuilt: 0, specHits: 0, housesDrawn: 0, architectureSprites: 0, compactaProfileSprites: 0, compactaV3Sprites: 0, lastChunkMs: 0, totalMs: 0, chunks: 0, maxChunkMs: 0, over6ms: 0, slow: [], planMs: 0, specMs: 0, facesMs: 0, paintMs: 0 };
     this.tex = null; // atlas de texturas (modo ?housetex=1); null = desenho procedural
     this.initTexture();
   }
@@ -141,6 +142,7 @@ export default class HouseRenderer {
 
         const catalog = m.scene.cache?.json?.get("exp-asset-catalog") || [];
         const compactaCatalog = m.scene.cache?.json?.get("compacta-match-v3-catalog") || null;
+        const compactaProfileCatalog = m.scene.cache?.json?.get("compacta-profile-v1-catalog") || null;
         const commercialLot = item.feature?.zone === "mixed" && spec.seed % 6 === 0;
 
         // Prioriza a família 3D correspondente ao HouseSpec exato do lote.
@@ -153,18 +155,25 @@ export default class HouseRenderer {
           m.scene.textures.exists(architectureCandidate.atlasKey)
             ? architectureCandidate
             : null;
-        const compactaCandidate = !architectureSprite && !commercialLot
+        const compactaProfileCandidate = !architectureSprite && !commercialLot
+          ? chooseMapMatchedCompactaProfileSprite(spec, lotKey, compactaProfileCatalog)
+          : null;
+        const compactaProfileSprite = compactaProfileCandidate &&
+          m.scene.textures.exists(compactaProfileCandidate.atlasKey)
+            ? compactaProfileCandidate
+            : null;
+        const compactaCandidate = !architectureSprite && !compactaProfileSprite && !commercialLot
           ? chooseMapMatchedCompactaSprite(spec, compactaCatalog)
           : null;
         const compactaSprite = compactaCandidate &&
           m.scene.textures.exists(compactaCandidate.atlasKey)
             ? compactaCandidate
             : null;
-        const legacySprite = !architectureSprite && !compactaSprite && catalog.length &&
+        const legacySprite = !architectureSprite && !compactaProfileSprite && !compactaSprite && catalog.length &&
           m.scene.textures.exists("exp-construcoes")
             ? chooseHouseSprite(spec, catalog, { commercial: commercialLot })
             : null;
-        const spriteAsset = architectureSprite || compactaSprite || legacySprite;
+        const spriteAsset = architectureSprite || compactaProfileSprite || compactaSprite || legacySprite;
 
         if (!far) {
           far = m.addWorldObject(chunk, m.scene.add.graphics().setDepth(31), "houseFar");
@@ -197,6 +206,7 @@ export default class HouseRenderer {
             .setDepth(spriteDepth);
           m.addWorldObject(chunk, sprite, "houseBody");
           if (architectureSprite) this.stats.architectureSprites++;
+          else if (compactaProfileSprite) this.stats.compactaProfileSprites++;
           else if (compactaSprite) this.stats.compactaV3Sprites++;
           far.fillStyle(mixColor(roofColorOf(spec), 0.95), 1);
           far.fillPoints(set.silhouette, true);

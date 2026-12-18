@@ -1,0 +1,93 @@
+{
+  "schema": "aracatexas.house-sprite-coverage",
+  "version": 1,
+  "verified_at": "2026-12-18",
+  "house_specs_in_map": 1424,
+  "residential": {
+    "total": 1361,
+    "updated_with_new_prerendered_sprites": 1361,
+    "coverage_percent": 100
+  },
+  "mixed_use_commercial": {
+    "total": 63,
+    "legacy_commercial_sprites": 2,
+    "procedural_fallbacks": 61,
+    "note": "These lots intentionally follow the separate commercial-renderer branch and are not counted as residential houses."
+  },
+  "sprite_sources": {
+    "architecture_families_v1": {
+      "families": 8,
+      "map_matched_lots": 761,
+      "residential_runtime_lots": 729,
+      "unique_angle_frames": 242
+    },
+    "compacta_profiles_v1": {
+      "profiles": 199,
+      "map_matched_lots": 466,
+      "residential_runtime_lots": 441,
+      "rendered_frames": 428,
+      "atlases": 14
+    },
+    "compacta_v3_refreshed": {
+      "editable_blender_models": 22,
+      "map_matched_lots": 197,
+      "residential_runtime_lots": 191,
+      "rendered_frames": 159,
+      "atlases": 4
+    }
+  },
+  "aggregate": {
+    "residential_new_sprite_lots": 1361,
+    "total_house_renderer_specs": 1424,
+    "all_specs_new_generation_coverage_percent": 95.57584269662921
+  },
+  "validation": {
+    "compacta_profile_selector": "PASS",
+    "compacta_v3_selector": "PASS",
+    "architecture_family_selector": "PASS",
+    "house_spec_tests": "PASS",
+    "house_face_tests": "PASS",
+    "house_quad_tests": "PASS",
+    "environment_asset_tests": "PASS",
+    "production_build": "PASS"
+  },
+  "delivery": {
+    "local_project_updated": true,
+    "pushed_to_github": false,
+    "old_source_assets_deleted": false
+  },
+  "gable_roof_wall_fix": {
+    "status": "PASS",
+    "date": "2026-12-18",
+    "root_cause": "Gable end-wall triangles were assigned to the roof-slope sides instead of the two end planes.",
+    "profiles_rerendered": 121,
+    "lots_covered": 213,
+    "frames_rerendered": 206,
+    "by_ridge_axis": {
+      "u": {
+        "profiles": 56,
+        "lots": 87
+      },
+      "v": {
+        "profiles": 65,
+        "lots": 126
+      }
+    },
+    "runtime_catalog_synced": true,
+    "atlas_count": 14,
+    "validation": {
+      "compacta_profile_selector": "PASS",
+      "compacta_v3_selector": "PASS",
+      "architecture_family_selector": "PASS",
+      "house_geometry_tests": "PASS",
+      "environment_asset_tests": "PASS",
+      "production_build": "PASS",
+      "asset_distribution_audit": "PASS"
+    },
+    "visual_samples": {
+      "ridge_axis_u": "PASS",
+      "ridge_axis_v": "PASS"
+    },
+    "github_pushed": false
+  }
+}\n

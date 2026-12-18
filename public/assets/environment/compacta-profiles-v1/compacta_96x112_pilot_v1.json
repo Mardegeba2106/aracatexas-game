@@ -1,0 +1,134 @@
+{
+  "frames": {
+    "compacta_pilot_96x112_pj_hip_v1_a2275": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 183,
+        "h": 306
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 183,
+        "h": 306
+      },
+      "sourceSize": {
+        "w": 183,
+        "h": 306
+      },
+      "pivot": {
+        "x": 0.284153,
+        "y": 0.611111
+      }
+    },
+    "compacta_pilot_96x112_pj_hip_v1_a2415": {
+      "frame": {
+        "x": 189,
+        "y": 2,
+        "w": 183,
+        "h": 306
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 183,
+        "h": 306
+      },
+      "sourceSize": {
+        "w": 183,
+        "h": 306
+      },
+      "pivot": {
+        "x": 0.284153,
+        "y": 0.611111
+      }
+    },
+    "compacta_pilot_96x112_pj_hip_v1_a2420": {
+      "frame": {
+        "x": 376,
+        "y": 2,
+        "w": 183,
+        "h": 306
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 183,
+        "h": 306
+      },
+      "sourceSize": {
+        "w": 183,
+        "h": 306
+      },
+      "pivot": {
+        "x": 0.284153,
+        "y": 0.611111
+      }
+    },
+    "compacta_pilot_96x112_pj_hip_v1_a2760": {
+      "frame": {
+        "x": 563,
+        "y": 2,
+        "w": 183,
+        "h": 306
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 183,
+        "h": 306
+      },
+      "sourceSize": {
+        "w": 183,
+        "h": 306
+      },
+      "pivot": {
+        "x": 0.284153,
+        "y": 0.611111
+      }
+    },
+    "compacta_pilot_96x112_pj_hip_v1_a3305": {
+      "frame": {
+        "x": 2,
+        "y": 312,
+        "w": 183,
+        "h": 306
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 183,
+        "h": 306
+      },
+      "sourceSize": {
+        "w": 183,
+        "h": 306
+      },
+      "pivot": {
+        "x": 0.284153,
+        "y": 0.611111
+      }
+    }
+  },
+  "meta": {
+    "app": "Aracatexas Compacta Sprite Factory v1",
+    "image": "compacta_96x112_pilot_v1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 748,
+      "h": 620
+    },
+    "scale": "1"
+  }
+}

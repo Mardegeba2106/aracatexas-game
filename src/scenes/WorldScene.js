@@ -140,6 +140,51 @@ export default class WorldScene extends Phaser.Scene {
       );
     }
 
+    // First map-matched compacta profile expansion. The existing V3 and new
+    // architectural families remain unchanged; this atlas only covers exact pilot lot keys.
+    const compactaProfileBase = "assets/environment/compacta-profiles-v1/";
+    this.load.json(
+      "compacta-profile-v1-catalog",
+      assetUrl(compactaProfileBase + "catalog.json")
+    );
+    this.load.atlas(
+      "compacta-profile-v1-pilot-96x128",
+      assetUrl(compactaProfileBase + "compacta_pilot_v1.png"),
+      assetUrl(compactaProfileBase + "compacta_pilot_v1.json")
+    );
+    this.load.atlas(
+      "compacta-profile-v1-pilot-96x112",
+      assetUrl(compactaProfileBase + "compacta_96x112_pilot_v1.png"),
+      assetUrl(compactaProfileBase + "compacta_96x112_pilot_v1.json")
+    );
+    this.load.atlas(
+      "compacta-profile-v1-pilot-96x96-dp",
+      assetUrl(compactaProfileBase + "compacta_96x96_dp_v1.png"),
+      assetUrl(compactaProfileBase + "compacta_96x96_dp_v1.json")
+    );
+    this.load.atlas(
+      "compacta-profile-v1-pilot-96x112-dp2",
+      assetUrl(compactaProfileBase + "compacta_96x112_dp2_v1.png"),
+      assetUrl(compactaProfileBase + "compacta_96x112_dp2_v1.json")
+    );
+    this.load.atlas(
+      "compacta-profile-v1-pilot-96x96-pd",
+      assetUrl(compactaProfileBase + "compacta_96x96_pd_v1.png"),
+      assetUrl(compactaProfileBase + "compacta_96x96_pd_v1.json")
+    );
+
+    // Map-matched batch library: all remaining compacta profiles are split
+    // across nine atlases to keep individual GPU textures comfortably sized.
+    for (let atlasIndex = 0; atlasIndex < 9; atlasIndex++) {
+      const suffix = String(atlasIndex).padStart(2, "0");
+      const file = "compacta_batch_v1_" + suffix;
+      this.load.atlas(
+        "compacta-profile-v1-batch-" + suffix,
+        assetUrl(compactaProfileBase + file + ".png"),
+        assetUrl(compactaProfileBase + file + ".json")
+      );
+    }
+
     // New Blender architectural families. Each family has its own small atlas;
     // the catalog preserves body dimensions, visual envelope, anchor and orientation.
     const architectureFamilyBase = "assets/environment/architecture-families-v1/";
