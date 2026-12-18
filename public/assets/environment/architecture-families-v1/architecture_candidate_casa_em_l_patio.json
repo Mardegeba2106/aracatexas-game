@@ -1,0 +1,206 @@
+{
+  "frames": {
+    "casa_em_l_patio_a0000": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 256,
+        "h": 318
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 318
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 318
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.930818
+      }
+    },
+    "casa_em_l_patio_a0450": {
+      "frame": {
+        "x": 262,
+        "y": 2,
+        "w": 256,
+        "h": 318
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 318
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 318
+      },
+      "pivot": {
+        "x": 0.761719,
+        "y": 0.830189
+      }
+    },
+    "casa_em_l_patio_a0900": {
+      "frame": {
+        "x": 522,
+        "y": 2,
+        "w": 256,
+        "h": 318
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 318
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 318
+      },
+      "pivot": {
+        "x": 0.84375,
+        "y": 0.767296
+      }
+    },
+    "casa_em_l_patio_a1350": {
+      "frame": {
+        "x": 782,
+        "y": 2,
+        "w": 256,
+        "h": 318
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 318
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 318
+      },
+      "pivot": {
+        "x": 0.765625,
+        "y": 0.396226
+      }
+    },
+    "casa_em_l_patio_a1800": {
+      "frame": {
+        "x": 2,
+        "y": 324,
+        "w": 256,
+        "h": 318
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 318
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 318
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.380503
+      }
+    },
+    "casa_em_l_patio_a2250": {
+      "frame": {
+        "x": 262,
+        "y": 324,
+        "w": 256,
+        "h": 318
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 318
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 318
+      },
+      "pivot": {
+        "x": 0.238281,
+        "y": 0.396226
+      }
+    },
+    "casa_em_l_patio_a2700": {
+      "frame": {
+        "x": 522,
+        "y": 324,
+        "w": 256,
+        "h": 318
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 318
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 318
+      },
+      "pivot": {
+        "x": 0.15625,
+        "y": 0.764151
+      }
+    },
+    "casa_em_l_patio_a3150": {
+      "frame": {
+        "x": 782,
+        "y": 324,
+        "w": 256,
+        "h": 318
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 318
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 318
+      },
+      "pivot": {
+        "x": 0.234375,
+        "y": 0.823899
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas Architecture Candidate Exporter",
+    "image": "architecture_candidate_casa_em_l_patio.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1040,
+      "h": 644
+    },
+    "scale": "1"
+  }
+}

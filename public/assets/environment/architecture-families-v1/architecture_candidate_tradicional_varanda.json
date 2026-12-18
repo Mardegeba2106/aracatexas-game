@@ -1,0 +1,422 @@
+{
+  "frames": {
+    "tradicional_varanda_a0005_mx": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.504065,
+        "y": 0.892361
+      }
+    },
+    "tradicional_varanda_a0010_mx": {
+      "frame": {
+        "x": 252,
+        "y": 2,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.504065,
+        "y": 0.895833
+      }
+    },
+    "tradicional_varanda_a0045_mx": {
+      "frame": {
+        "x": 502,
+        "y": 2,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.52439,
+        "y": 0.888889
+      }
+    },
+    "tradicional_varanda_a0050_mx": {
+      "frame": {
+        "x": 752,
+        "y": 2,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.528455,
+        "y": 0.885417
+      }
+    },
+    "tradicional_varanda_a0055_mx": {
+      "frame": {
+        "x": 1002,
+        "y": 2,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.528455,
+        "y": 0.885417
+      }
+    },
+    "tradicional_varanda_a0060_mx": {
+      "frame": {
+        "x": 1252,
+        "y": 2,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.53252,
+        "y": 0.881944
+      }
+    },
+    "tradicional_varanda_a1385_mx": {
+      "frame": {
+        "x": 1502,
+        "y": 2,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.715447,
+        "y": 0.420139
+      }
+    },
+    "tradicional_varanda_a1515_mx": {
+      "frame": {
+        "x": 1752,
+        "y": 2,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.654472,
+        "y": 0.392361
+      }
+    },
+    "tradicional_varanda_a1520_mx": {
+      "frame": {
+        "x": 2,
+        "y": 294,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.654472,
+        "y": 0.392361
+      }
+    },
+    "tradicional_varanda_a1525_mx": {
+      "frame": {
+        "x": 252,
+        "y": 294,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.646341,
+        "y": 0.392361
+      }
+    },
+    "tradicional_varanda_a1845_mx": {
+      "frame": {
+        "x": 502,
+        "y": 294,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.47561,
+        "y": 0.420139
+      }
+    },
+    "tradicional_varanda_a1850_mx": {
+      "frame": {
+        "x": 752,
+        "y": 294,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.471545,
+        "y": 0.420139
+      }
+    },
+    "tradicional_varanda_a1855_mx": {
+      "frame": {
+        "x": 1002,
+        "y": 294,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.46748,
+        "y": 0.416667
+      }
+    },
+    "tradicional_varanda_a3185_mx": {
+      "frame": {
+        "x": 1252,
+        "y": 294,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.284553,
+        "y": 0.836806
+      }
+    },
+    "tradicional_varanda_a3305_mx": {
+      "frame": {
+        "x": 1502,
+        "y": 294,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.341463,
+        "y": 0.850694
+      }
+    },
+    "tradicional_varanda_a3320_mx": {
+      "frame": {
+        "x": 1752,
+        "y": 294,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.345528,
+        "y": 0.850694
+      }
+    },
+    "tradicional_varanda_a3340_mx": {
+      "frame": {
+        "x": 2,
+        "y": 586,
+        "w": 246,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 246,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 246,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.357724,
+        "y": 0.854167
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas Architecture Candidate Exporter",
+    "image": "architecture_candidate_tradicional_varanda.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2000,
+      "h": 876
+    },
+    "scale": "1"
+  }
+}

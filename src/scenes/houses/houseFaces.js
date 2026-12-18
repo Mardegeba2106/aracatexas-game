@@ -131,21 +131,22 @@ export function buildHouseFaces(spec) {
   const roofLines = [];
   const pushLine = (a, b, tone, shade) => roofLines.push({ a, b, tone, shade });
   const metallic = spec.roof.material === "telhado_metalico";
+  const lineSpacing = Math.max(4, Number(spec.roof.lineSpacingPx) || 4);
   for (const f of faces) {
     if (f.kind !== "roof") continue;
     const p = f.pts;
     if (p.length === 4) {
       // p0-p1 = beiral, p3-p2 = cumeeira (mesma correspondência: p0<->p3, p1<->p2)
       if (metallic) {
-        const n = Math.max(2, Math.round(dist2(p[0], p[1]) / 6));
+        const n = Math.max(2, Math.round(dist2(p[0], p[1]) / Math.max(6, lineSpacing)));
         for (let k = 1; k < n; k++) pushLine(lerp2(p[0], p[1], k / n), lerp2(p[3], p[2], k / n), k % 2 ? 0.86 : 1.1, f.shade);
       } else {
-        const n = Math.max(2, Math.round(dist2(p[0], p[3]) / 4));
+        const n = Math.max(2, Math.round(dist2(p[0], p[3]) / lineSpacing));
         for (let k = 1; k < n; k++) pushLine(lerp2(p[0], p[3], k / n), lerp2(p[1], p[2], k / n), 0.8, f.shade);
       }
     } else if (p.length === 3) {
       const apex = p[2];
-      const n = Math.max(2, Math.round(Math.max(dist2(p[0], apex), dist2(p[1], apex)) / 4));
+      const n = Math.max(2, Math.round(Math.max(dist2(p[0], apex), dist2(p[1], apex)) / lineSpacing));
       for (let k = 1; k < n; k++) pushLine(lerp2(p[0], apex, k / n), lerp2(p[1], apex, k / n), 0.8, f.shade);
     }
   }

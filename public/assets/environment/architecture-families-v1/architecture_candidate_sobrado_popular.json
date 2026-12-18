@@ -1,0 +1,206 @@
+{
+  "frames": {
+    "sobrado_popular_a0050_mx": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 210,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 300
+      },
+      "pivot": {
+        "x": 0.528571,
+        "y": 0.976667
+      }
+    },
+    "sobrado_popular_a0055_mx": {
+      "frame": {
+        "x": 216,
+        "y": 2,
+        "w": 210,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 300
+      },
+      "pivot": {
+        "x": 0.533333,
+        "y": 0.973333
+      }
+    },
+    "sobrado_popular_a1510_mx": {
+      "frame": {
+        "x": 430,
+        "y": 2,
+        "w": 210,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 300
+      },
+      "pivot": {
+        "x": 0.671429,
+        "y": 0.463333
+      }
+    },
+    "sobrado_popular_a1520_mx": {
+      "frame": {
+        "x": 644,
+        "y": 2,
+        "w": 210,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 300
+      },
+      "pivot": {
+        "x": 0.666667,
+        "y": 0.46
+      }
+    },
+    "sobrado_popular_a1530_mx": {
+      "frame": {
+        "x": 858,
+        "y": 2,
+        "w": 210,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 300
+      },
+      "pivot": {
+        "x": 0.657143,
+        "y": 0.463333
+      }
+    },
+    "sobrado_popular_a1835_mx": {
+      "frame": {
+        "x": 1072,
+        "y": 2,
+        "w": 210,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 300
+      },
+      "pivot": {
+        "x": 0.480952,
+        "y": 0.49
+      }
+    },
+    "sobrado_popular_a1850_mx": {
+      "frame": {
+        "x": 1286,
+        "y": 2,
+        "w": 210,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 300
+      },
+      "pivot": {
+        "x": 0.471429,
+        "y": 0.486667
+      }
+    },
+    "sobrado_popular_a3310_mx": {
+      "frame": {
+        "x": 1500,
+        "y": 2,
+        "w": 210,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 300
+      },
+      "pivot": {
+        "x": 0.328571,
+        "y": 0.893333
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas Architecture Candidate Exporter",
+    "image": "architecture_candidate_sobrado_popular.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1712,
+      "h": 304
+    },
+    "scale": "1"
+  }
+}

@@ -26,7 +26,9 @@
         "test:environment-assets": "node scripts/test_environment_assets.mjs",
         "test:compacta-match-v3": "node scripts/test_compacta_match_v3_sprites.mjs",
         "analyze:sprite-eligibility": "node scripts/analyze_sprite_eligibility.mjs",
-        "test:sidewalks:unified": "node scripts/test_sidewalks_unified.mjs"
+        "test:sidewalks:unified": "node scripts/test_sidewalks_unified.mjs",
+        "test:architecture-family": "node scripts/test_architecture_family_sprites.mjs",
+        "generate:architecture-angle-demand": "node scripts/generate_architecture_angle_demand.mjs"
     },
     "dependencies": {
         "phaser": "3.90.0"

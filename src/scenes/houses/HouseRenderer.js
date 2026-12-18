@@ -11,6 +11,7 @@ import { mixColor } from "../lotWalls.js";
 import { buildHouseQuads, packQuadStrip, roofColorOf, ATLAS_KEY } from "./houseQuads.js";
 import { chooseHouseSprite } from "../environmentAssets.js";
 import { chooseMapMatchedCompactaSprite } from "./compactaAngleSprites.js";
+import { chooseArchitectureFamilySprite } from "./architectureFamilySprites.js";
 const OUTLINE = 0x2b1c15;
 
 function scaled(pts, k) {
@@ -23,7 +24,8 @@ export default class HouseRenderer {
     this.manager = manager;
     this.specs = new Map();   // lotKey -> resultado de buildHouseSpec (determinístico, barato de guardar)
     this.faces = new Map();   // lotKey -> faces 2D
-    this.stats = { specsBuilt: 0, specHits: 0, housesDrawn: 0, lastChunkMs: 0, totalMs: 0, chunks: 0, maxChunkMs: 0, over6ms: 0, slow: [], planMs: 0, specMs: 0, facesMs: 0, paintMs: 0 };
+    this.v3LotKeys = null;    // V3 lot keys stay pinned to the exact HouseSpec used to bake their sprites.
+    this.stats = { specsBuilt: 0, specHits: 0, housesDrawn: 0, architectureSprites: 0, compactaV3Sprites: 0, lastChunkMs: 0, totalMs: 0, chunks: 0, maxChunkMs: 0, over6ms: 0, slow: [], planMs: 0, specMs: 0, facesMs: 0, paintMs: 0 };
     this.tex = null; // atlas de texturas (modo ?housetex=1); null = desenho procedural
     this.initTexture();
   }
@@ -64,8 +66,18 @@ export default class HouseRenderer {
   specFor(lotKey, item, plan) {
     let res = this.specs.get(lotKey);
     if (res) { this.stats.specHits++; return res; }
+    if (!this.v3LotKeys) {
+      const catalog = this.manager.scene.cache?.json?.get("compacta-match-v3-catalog");
+      this.v3LotKeys = new Set(
+        Object.values(catalog?.variants || {}).flatMap(variant => variant.lot_keys || [])
+      );
+    }
+    // The pre-existing V3 atlas is keyed to exact compacta dimensions/openings.
+    // Reserve its lots so introducing new families cannot silently invalidate that mapping.
+    const pinnedModelId = this.v3LotKeys.has(lotKey) ? "popular_compacta" : null;
     res = buildHouseSpec({
-      lotKey, lotKind: item.feature?.lot_kind ?? "regular", plan, chunkSize: this.manager.chunkSize
+      lotKey, lotKind: item.feature?.lot_kind ?? "regular", plan,
+      modelId: pinnedModelId, chunkSize: this.manager.chunkSize
     });
     this.specs.set(lotKey, res);
     this.stats.specsBuilt++;
@@ -133,18 +145,26 @@ export default class HouseRenderer {
 
         // Prioriza a família 3D correspondente ao HouseSpec exato do lote.
         // Se qualquer medida, abertura ou material não coincidir, mantém o renderer existente.
-        const compactaCandidate = !commercialLot
+        const architectureCatalog = m.scene.cache?.json?.get("architecture-family-v1-catalog") || null;
+        const architectureCandidate = !commercialLot
+          ? chooseArchitectureFamilySprite(spec, architectureCatalog)
+          : null;
+        const architectureSprite = architectureCandidate &&
+          m.scene.textures.exists(architectureCandidate.atlasKey)
+            ? architectureCandidate
+            : null;
+        const compactaCandidate = !architectureSprite && !commercialLot
           ? chooseMapMatchedCompactaSprite(spec, compactaCatalog)
           : null;
         const compactaSprite = compactaCandidate &&
           m.scene.textures.exists(compactaCandidate.atlasKey)
             ? compactaCandidate
             : null;
-        const legacySprite = !compactaSprite && catalog.length &&
+        const legacySprite = !architectureSprite && !compactaSprite && catalog.length &&
           m.scene.textures.exists("exp-construcoes")
             ? chooseHouseSprite(spec, catalog, { commercial: commercialLot })
             : null;
-        const spriteAsset = compactaSprite || legacySprite;
+        const spriteAsset = architectureSprite || compactaSprite || legacySprite;
 
         if (!far) {
           far = m.addWorldObject(chunk, m.scene.add.graphics().setDepth(31), "houseFar");
@@ -176,6 +196,8 @@ export default class HouseRenderer {
             .setFlipX(spriteAsset.flipX)
             .setDepth(spriteDepth);
           m.addWorldObject(chunk, sprite, "houseBody");
+          if (architectureSprite) this.stats.architectureSprites++;
+          else if (compactaSprite) this.stats.compactaV3Sprites++;
           far.fillStyle(mixColor(roofColorOf(spec), 0.95), 1);
           far.fillPoints(set.silhouette, true);
         } else if (tex) {

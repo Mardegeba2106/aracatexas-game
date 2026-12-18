@@ -1,0 +1,470 @@
+{
+  "frames": {
+    "sobrado_contemporaneo_a0045_mx": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.525424,
+        "y": 0.97619
+      }
+    },
+    "sobrado_contemporaneo_a0050_mx": {
+      "frame": {
+        "x": 242,
+        "y": 2,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.529661,
+        "y": 0.97619
+      }
+    },
+    "sobrado_contemporaneo_a0055_mx": {
+      "frame": {
+        "x": 482,
+        "y": 2,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.533898,
+        "y": 0.973214
+      }
+    },
+    "sobrado_contemporaneo_a0065_mx": {
+      "frame": {
+        "x": 722,
+        "y": 2,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.538136,
+        "y": 0.970238
+      }
+    },
+    "sobrado_contemporaneo_a0605_mx": {
+      "frame": {
+        "x": 962,
+        "y": 2,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.817797,
+        "y": 0.809524
+      }
+    },
+    "sobrado_contemporaneo_a0615_mx": {
+      "frame": {
+        "x": 1202,
+        "y": 2,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.822034,
+        "y": 0.803571
+      }
+    },
+    "sobrado_contemporaneo_a0620_mx": {
+      "frame": {
+        "x": 1442,
+        "y": 2,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.822034,
+        "y": 0.800595
+      }
+    },
+    "sobrado_contemporaneo_a1395_mx": {
+      "frame": {
+        "x": 1682,
+        "y": 2,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.737288,
+        "y": 0.464286
+      }
+    },
+    "sobrado_contemporaneo_a1505_mx": {
+      "frame": {
+        "x": 2,
+        "y": 342,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.682203,
+        "y": 0.440476
+      }
+    },
+    "sobrado_contemporaneo_a1510_mx": {
+      "frame": {
+        "x": 242,
+        "y": 342,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.673729,
+        "y": 0.440476
+      }
+    },
+    "sobrado_contemporaneo_a1515_mx": {
+      "frame": {
+        "x": 482,
+        "y": 342,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.673729,
+        "y": 0.440476
+      }
+    },
+    "sobrado_contemporaneo_a1520_mx": {
+      "frame": {
+        "x": 722,
+        "y": 342,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.673729,
+        "y": 0.440476
+      }
+    },
+    "sobrado_contemporaneo_a1835_mx": {
+      "frame": {
+        "x": 962,
+        "y": 342,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.478814,
+        "y": 0.467262
+      }
+    },
+    "sobrado_contemporaneo_a1845_mx": {
+      "frame": {
+        "x": 1202,
+        "y": 342,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.470339,
+        "y": 0.464286
+      }
+    },
+    "sobrado_contemporaneo_a1850_mx": {
+      "frame": {
+        "x": 1442,
+        "y": 342,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.466102,
+        "y": 0.464286
+      }
+    },
+    "sobrado_contemporaneo_a1855_mx": {
+      "frame": {
+        "x": 1682,
+        "y": 342,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.466102,
+        "y": 0.46131
+      }
+    },
+    "sobrado_contemporaneo_a2420_mx": {
+      "frame": {
+        "x": 2,
+        "y": 682,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.177966,
+        "y": 0.559524
+      }
+    },
+    "sobrado_contemporaneo_a3190_mx": {
+      "frame": {
+        "x": 242,
+        "y": 682,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.258475,
+        "y": 0.854167
+      }
+    },
+    "sobrado_contemporaneo_a3320_mx": {
+      "frame": {
+        "x": 482,
+        "y": 682,
+        "w": 236,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.326271,
+        "y": 0.895833
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas Architecture Candidate Exporter",
+    "image": "architecture_candidate_sobrado_contemporaneo.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1920,
+      "h": 1020
+    },
+    "scale": "1"
+  }
+}

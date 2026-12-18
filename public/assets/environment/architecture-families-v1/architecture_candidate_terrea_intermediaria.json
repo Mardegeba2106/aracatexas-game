@@ -1,0 +1,350 @@
+{
+  "frames": {
+    "terrea_intermediaria_a0045_mx": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.522822,
+        "y": 0.918728
+      }
+    },
+    "terrea_intermediaria_a0050_mx": {
+      "frame": {
+        "x": 247,
+        "y": 2,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.526971,
+        "y": 0.915194
+      }
+    },
+    "terrea_intermediaria_a0055_mx": {
+      "frame": {
+        "x": 492,
+        "y": 2,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.53112,
+        "y": 0.915194
+      }
+    },
+    "terrea_intermediaria_a1385_mx": {
+      "frame": {
+        "x": 737,
+        "y": 2,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.721992,
+        "y": 0.409894
+      }
+    },
+    "terrea_intermediaria_a1515_mx": {
+      "frame": {
+        "x": 982,
+        "y": 2,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.655602,
+        "y": 0.381625
+      }
+    },
+    "terrea_intermediaria_a1520_mx": {
+      "frame": {
+        "x": 1227,
+        "y": 2,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.655602,
+        "y": 0.378092
+      }
+    },
+    "terrea_intermediaria_a1845_mx": {
+      "frame": {
+        "x": 1472,
+        "y": 2,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.473029,
+        "y": 0.413428
+      }
+    },
+    "terrea_intermediaria_a1850_mx": {
+      "frame": {
+        "x": 1717,
+        "y": 2,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.473029,
+        "y": 0.409894
+      }
+    },
+    "terrea_intermediaria_a1855_mx": {
+      "frame": {
+        "x": 2,
+        "y": 289,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.46888,
+        "y": 0.40636
+      }
+    },
+    "terrea_intermediaria_a3185_mx": {
+      "frame": {
+        "x": 247,
+        "y": 289,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.278008,
+        "y": 0.833922
+      }
+    },
+    "terrea_intermediaria_a3305_mx": {
+      "frame": {
+        "x": 492,
+        "y": 289,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.3361,
+        "y": 0.872792
+      }
+    },
+    "terrea_intermediaria_a3320_mx": {
+      "frame": {
+        "x": 737,
+        "y": 289,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.344398,
+        "y": 0.876325
+      }
+    },
+    "terrea_intermediaria_a3340_mx": {
+      "frame": {
+        "x": 982,
+        "y": 289,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.352697,
+        "y": 0.886926
+      }
+    },
+    "terrea_intermediaria_a3355_mx": {
+      "frame": {
+        "x": 1227,
+        "y": 289,
+        "w": 241,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 283
+      },
+      "pivot": {
+        "x": 0.360996,
+        "y": 0.893993
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas Architecture Candidate Exporter",
+    "image": "architecture_candidate_terrea_intermediaria.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1960,
+      "h": 574
+    },
+    "scale": "1"
+  }
+}

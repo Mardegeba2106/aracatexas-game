@@ -104,7 +104,9 @@ for (const [lotKey, { lot, ring }] of lots) {
   const result = buildHouseSpec({
     lotKey,
     lotKind: lot.lot_kind ?? "regular",
-    plan
+    plan,
+    // Preserve the exact V3 HouseSpec for every lot whose sprite was baked against it.
+    modelId: lotKeysInCatalog.has(lotKey) ? "popular_compacta" : null
   });
   if (!result.ok) continue;
   specs++;
@@ -133,7 +135,7 @@ for (const [lotKey, { lot, ring }] of lots) {
   }
 }
 
-assert.equal(specs, 1420, "Map's valid house-spec count changed; review inventory");
+assert.equal(specs, 1424, "Map's valid house-spec count changed; review inventory");
 assert.equal(selectedCount, 197);
 assert.equal(outsideFilter, specs - selectedCount);
 assert.equal(selectedCount, catalog.candidate_lots);

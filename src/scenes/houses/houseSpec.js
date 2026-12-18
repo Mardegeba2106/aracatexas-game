@@ -48,6 +48,30 @@ const stepsDown = (target, min) => {
 };
 
 // Pontos brutos da silhueta (antes do casco convexo): base, beiral elevado e pontas da cumeeira.
+function spriteEnvelopePoints(frame, rect, envelope, minOverhangPx = 0, minHeightPx = 0) {
+  // The Blender envelope protects the real rendered sprite. The procedural fallback
+  // may be slightly wider/taller, so the reserved silhouette must contain both.
+  const left = Math.max(envelope.leftPx, minOverhangPx);
+  const right = Math.max(envelope.rightPx, minOverhangPx);
+  const front = Math.max(envelope.frontPx, minOverhangPx);
+  const back = Math.max(envelope.backPx, minOverhangPx);
+  const height = Math.max(envelope.visualHeightPx, minHeightPx);
+  const s0 = rect.s0 - left;
+  const s1 = rect.s1 + right;
+  const t0 = rect.t0 - front;
+  const t1 = rect.t1 + back;
+  const ground = [[s0, t0], [s1, t0], [s1, t1], [s0, t1]]
+    .map(([s, t]) => toWorld(frame, s, t));
+  const raised = ground.map(p => ({ x: p.x, y: p.y - height }));
+  return [...ground, ...raised];
+}
+
+function supportsSpriteAngle() {
+  // Sprite angles are generated from the actual lot angle by the Blender demand build.
+  // Do not reject a lot merely because its frontage is between pre-rendered cardinal angles.
+  return true;
+}
+
 function silhouettePoints(frame, rect, wallH, roofRise, overhang, roof, ridgeAxis) {
   const { s0, s1, t0, t1 } = rect;
   const o = overhang;
@@ -187,7 +211,9 @@ function placeFootprint({ model, frame, ext, inner, rng, wallH, roof, owner, chu
           }
           if (outside) continue;
           specCounters.edgeOk++;
-          const raw = silhouettePoints(frame, rect, wallH, roofRise, o, roof, ridgeAxis);
+          const raw = model.spriteEnvelopePx
+            ? spriteEnvelopePoints(frame, rect, model.spriteEnvelopePx, o, wallH + roofRise)
+            : silhouettePoints(frame, rect, wallH, roofRise, o, roof, ridgeAxis);
           const rawBox = boxOf(raw);
           if (!boxInside(rawBox, ringBox)) continue;
           if (rawBox.minX < loX - PRUNE_TOL || rawBox.maxX > hiX + PRUNE_TOL ||
@@ -286,8 +312,13 @@ export function buildHouseSpec({ lotKey, lotKind = null, plan, variant = 0, mode
 
   const fits = model => {
     const clear = model.setbacks.clearancePx;
-    return ext.sMax - ext.sMin >= model.minFootprint.widthPx + 2 * clear &&
-      ext.tMax >= model.setbacks.minFrontPx + model.minFootprint.depthPx + clear;
+    const lotWidth = ext.sMax - ext.sMin;
+    if (model.minLotPx &&
+        (lotWidth + 1e-6 < model.minLotPx.widthPx ||
+         ext.tMax + 1e-6 < model.minLotPx.depthPx)) return false;
+    return lotWidth >= model.minFootprint.widthPx + 2 * clear &&
+      ext.tMax >= model.setbacks.minFrontPx + model.minFootprint.depthPx + clear &&
+      supportsSpriteAngle(frame, model);
   };
   let candidates = (modelId ? [modelId] : MODEL_IDS).map(id => HOUSE_MODELS[id]).filter(fits);
   if (!candidates.length) return fail("lot_too_small");
@@ -359,7 +390,8 @@ export function buildHouseSpec({ lotKey, lotKind = null, plan, variant = 0, mode
         },
         roof: {
           type: roof.type, material: roof.material, pitch: roof.pitch,
-          ridgeAxis: placed.ridgeAxis, overhangPx: model.roofOverhangPx
+          ridgeAxis: placed.ridgeAxis, overhangPx: model.roofOverhangPx,
+          lineSpacingPx: model.roofLineSpacingPx ?? 4
         },
         facade: {
           wallMaterial: "reboco",

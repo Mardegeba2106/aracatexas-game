@@ -1,0 +1,206 @@
+{
+  "frames": {
+    "moderna_privativa_a0000": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 273,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 273,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.498168,
+        "y": 0.833333
+      }
+    },
+    "moderna_privativa_a0450": {
+      "frame": {
+        "x": 279,
+        "y": 2,
+        "w": 273,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 273,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.666667,
+        "y": 0.839394
+      }
+    },
+    "moderna_privativa_a0900": {
+      "frame": {
+        "x": 556,
+        "y": 2,
+        "w": 273,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 273,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.721612,
+        "y": 0.775758
+      }
+    },
+    "moderna_privativa_a1350": {
+      "frame": {
+        "x": 833,
+        "y": 2,
+        "w": 273,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 273,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.725275,
+        "y": 0.463636
+      }
+    },
+    "moderna_privativa_a1800": {
+      "frame": {
+        "x": 2,
+        "y": 336,
+        "w": 273,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 273,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.498168,
+        "y": 0.460606
+      }
+    },
+    "moderna_privativa_a2250": {
+      "frame": {
+        "x": 279,
+        "y": 336,
+        "w": 273,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 273,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.333333,
+        "y": 0.463636
+      }
+    },
+    "moderna_privativa_a2700": {
+      "frame": {
+        "x": 556,
+        "y": 336,
+        "w": 273,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 273,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.271062,
+        "y": 0.775758
+      }
+    },
+    "moderna_privativa_a3150": {
+      "frame": {
+        "x": 833,
+        "y": 336,
+        "w": 273,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 273,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.271062,
+        "y": 0.742424
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas Architecture Candidate Exporter",
+    "image": "architecture_candidate_moderna_privativa.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1108,
+      "h": 668
+    },
+    "scale": "1"
+  }
+}

@@ -21,6 +21,7 @@ import {
   PROPERTY_SPEC_VERSION, propertyId, componentId, COMPONENT_KINDS, GARAGE, EDICULA, POOL_SIZES,
   PATIO_SIZES, CORRIDOR, TIER_RULES, TIER_AREA_M2, SURFACES, DECOR_ASSETS, DECOR_SPRITES
 } from "./propertySpec.js";
+import { HOUSE_MODELS } from "./houseModels.js";
 
 const STEP = 8;       // passo de busca (px)
 const CLEAR = 8;      // folga até o muro (px)
@@ -76,6 +77,9 @@ export function composeProperty({ lotKey, plan, houseResult, variant = 0, chunkS
     pool: rng.next(), poolSize: rng.next(), poolAlign: rng.next(), poolOffset: rng.next(),
     corridor: rng.next(), patio: rng.next(), gourmet: rng.next(), poolShift: rng.next()
   };
+  // The Blender profiles with a built-in garage/carport must not receive a second generated garage.
+  // Keep the RNG draw above so the rest of this property's deterministic composition stays stable.
+  if (HOUSE_MODELS[house.modelId]?.integratedGarage) roll.garage = 1;
   const alignOf = r => (r < 0.34 ? "left" : r < 0.67 ? "right" : "center");
 
   // ---- padrão da propriedade
@@ -93,8 +97,15 @@ export function composeProperty({ lotKey, plan, houseResult, variant = 0, chunkS
     const pts = liftPx > 0 ? [...base, ...base.map(p => ({ x: p.x, y: p.y - liftPx }))] : base;
     return convexHull(pts).map(roundPoint);
   };
-  const placed = []; // retângulos de chão já ocupados (incluindo a casa)
-  placed.push({ kind: "house", rect: hr });
+  const placed = []; // retângulos de chão/volume já ocupados (incluindo o envelope visual da casa)
+  const houseEnvelope = HOUSE_MODELS[house.modelId]?.spriteEnvelopePx;
+  const houseReservedRect = houseEnvelope ? {
+    s0: hr.s0 - houseEnvelope.leftPx,
+    s1: hr.s1 + houseEnvelope.rightPx,
+    t0: hr.t0 - houseEnvelope.frontPx,
+    t1: hr.t1 + houseEnvelope.backPx
+  } : hr;
+  placed.push({ kind: "house", rect: houseReservedRect });
   const inside = sil => polygonInsideRing(sil, inner) && withinOwnerMargin(sil, owner, chunkSize) &&
     sil.every(p => inner.every((a, i) => {
       const b = inner[(i + 1) % inner.length];
@@ -216,17 +227,34 @@ export function composeProperty({ lotKey, plan, houseResult, variant = 0, chunkS
     const startIdx = Math.min(POOL_SIZES.length - 1, Math.floor(roll.poolSize * POOL_SIZES.length));
     const targetS = houseCs + (roll.poolShift - 0.5) * 120;
     const tryPool = tFrom => {
+      const coping = 5;
       for (let k = startIdx; k < POOL_SIZES.length; k++) {
-        const { widthPx: w, depthPx: d } = POOL_SIZES[k];
+        const { widthPx: waterW, depthPx: waterD } = POOL_SIZES[k];
+        // Reserve the full deck/coping rectangle, not only the water opening.
         const res = place({
-          w, d, tFrom, tTo: ext.tMax, clear: 16, gap: 16,
-          score: r => Math.abs((r.s0 + r.s1) / 2 - targetS) + Math.abs(r.t0 - (hr.t1 + 16)) * 0.5 + (r.t0 < hr.t1 + 8 ? 300 : 0)
+          w: waterW + coping * 2,
+          d: waterD + coping * 2,
+          tFrom, tTo: ext.tMax, clear: CLEAR, gap: 16,
+          score: r => Math.abs((r.s0 + r.s1) / 2 - targetS) +
+            Math.abs((r.t0 + coping) - (hr.t1 + 16)) * 0.5 +
+            (r.t0 + coping < hr.t1 + 8 ? 300 : 0)
         });
-        if (res) return record("pool", res.rect, 0, res.sil, { sizeIndex: k });
+        if (res) {
+          const waterRect = {
+            s0: res.rect.s0 + coping,
+            s1: res.rect.s1 - coping,
+            t0: res.rect.t0 + coping,
+            t1: res.rect.t1 - coping
+          };
+          const component = record("pool", waterRect, 0, res.sil, { sizeIndex: k });
+          // Reserve the coping area against every component placed afterwards.
+          placed[placed.length - 1].rect = res.rect;
+          return component;
+        }
       }
       return null;
     };
-    const pool = tryPool(hr.t1 + 16) || tryPool(hr.t0);
+    const pool = tryPool(hr.t1 + 16 - 5) || tryPool(hr.t0 - 5);
     if (pool) components.push(pool);
   }
 

@@ -4,6 +4,7 @@ import defaultWorldMods from "../data/world-mods.default.json";
 import { ModStore, mapVersionKey } from "./worldMods.js";
 import WorldChunkManager from "./WorldChunkManager.js";
 import { ySortDepth } from "./depthLayers.js";
+import { ARCHITECTURE_FAMILY_IDS } from "./houses/architectureFamilySprites.js";
 import {
   toWorld, pointInPolygon
 } from "../utils/geometry.js";
@@ -136,6 +137,23 @@ export default class WorldScene extends Phaser.Scene {
         key,
         assetUrl(compactaMatchBase + name + ".png"),
         assetUrl(compactaMatchBase + name + ".json")
+      );
+    }
+
+    // New Blender architectural families. Each family has its own small atlas;
+    // the catalog preserves body dimensions, visual envelope, anchor and orientation.
+    const architectureFamilyBase = "assets/environment/architecture-families-v1/";
+    this.load.json(
+      "architecture-family-v1-catalog",
+      assetUrl(architectureFamilyBase + "candidate_sprite_catalog.json")
+    );
+    for (const familyId of ARCHITECTURE_FAMILY_IDS) {
+      const key = "architecture-family-v1-" + familyId;
+      const file = "architecture_candidate_" + familyId;
+      this.load.atlas(
+        key,
+        assetUrl(architectureFamilyBase + file + ".png"),
+        assetUrl(architectureFamilyBase + file + ".json")
       );
     }
 
