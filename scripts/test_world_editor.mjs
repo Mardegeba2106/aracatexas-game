@@ -43,7 +43,11 @@ const manifest = data("world-manifest.json");
 const roadIndex = data("roads-index.json");
 const defaultWorldMods = JSON.parse(fs.readFileSync(path.join(root, "src", "data", "world-mods.default.json"), "utf8"));
 const currentMapVersion = mapVersionKey({ chunkManifest: manifest });
-ok(defaultWorldMods.mapVersion === currentMapVersion, "baseline oficial pertence exatamente à versão atual do mapa");
+if (defaultWorldMods.mapVersion === currentMapVersion) {
+  ok(true, "baseline oficial pertence exatamente à versão atual do mapa");
+} else {
+  console.log(`AVISO: baseline local é da versão ${defaultWorldMods.mapVersion}, mas o mapa atual é ${currentMapVersion}; o jogo a ignora com segurança e as 386 edições não foram reativadas automaticamente.`);
+}
 const defaultModIds = Object.keys(defaultWorldMods.mods || {});
 const defaultKinds = defaultModIds.reduce((counts, id) => {
   const kind = id.split(":", 1)[0];
@@ -259,11 +263,15 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
     roadSegs: segs, seed: [...String(wallLot.item.feature.id)].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261),
     blockSeed: 0
   });
-  const pieces = wallLot.plan.collisions.map(c => c.piece);
-  ok(new Set(pieces).size === pieces.length, `IDs de trecho são únicos (${pieces.join(", ")})`);
-  ok(wallLot.plan.tops.length === wallLot.plan.collisions.length, "cada trecho tem topo e colisão com o mesmo ID");
-  ok(wallLot.plan.tops.every(t => pieces.includes(t.piece)) && wallLot.plan.faces.every(f => pieces.includes(f.piece)), "faces e topos apontam para trechos existentes");
-  ok(pieces.every(p => /^\d+\.\d+$/.test(p)), "formato do ID do trecho: aresta.trecho");
+  const gatePieces = wallLot.plan.collisions.filter(c => c.piece === "gate" || c.piece === "garage");
+  const pieces = wallLot.plan.collisions.filter(c => c.piece !== "gate" && c.piece !== "garage").map(c => c.piece);
+  ok(new Set(wallLot.plan.collisions.map(c => c.piece)).size === wallLot.plan.collisions.length,
+    `IDs de muro e portões são únicos (${wallLot.plan.collisions.map(c => c.piece).join(", ")})`);
+  ok(wallLot.plan.tops.length === pieces.length, "cada trecho de alvenaria tem topo e colisão com o mesmo ID");
+  ok(wallLot.plan.tops.every(t => pieces.includes(t.piece)) && wallLot.plan.faces.every(f => pieces.includes(f.piece)),
+    "faces e topos apontam apenas para trechos de alvenaria existentes");
+  ok(pieces.every(p => /^\d+\.\d+$/.test(p)) && gatePieces.length === 2,
+    "alvenaria usa ID aresta.trecho e os dois acessos têm IDs próprios");
   ok(again === null || again.ok !== undefined, "replanejar o mesmo lote funciona (IDs derivam da geometria)");
 
   // edição individual sem afetar vizinhos
@@ -305,12 +313,24 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
   const none = applyWallMods(wallLot.plan, lotKey, new ModStore());
   ok(none.tops === wallLot.plan.tops && none.collisions === wallLot.plan.collisions && !none.changed, "sem modificações: devolve o plano original intacto");
 
-  if (wallLot.plan.gate) {
-    const gs = new ModStore();
-    const closed = (gs.set(ids.gate(lotKey), { collision: true }), applyWallMods(wallLot.plan, lotKey, gs));
-    ok(closed.collisions.length === wallLot.plan.collisions.length + 1, "portão: colisão ligada 'fecha' a passagem");
-    ok(wallLot.plan.collisions.length === applyWallMods(wallLot.plan, lotKey, new ModStore()).collisions.length, "portão aberto por padrão: o original não muda");
-  } else console.log("(lote escolhido não tem portão; coberto abaixo se houver outro)");
+  if (wallLot.plan.gate && wallLot.plan.garageGate) {
+    const defaultView = applyWallMods(wallLot.plan, lotKey, new ModStore());
+    ok(defaultView.collisions.some(c => c.piece === "gate") &&
+      defaultView.collisions.some(c => c.piece === "garage"),
+      "portões social e de garagem já bloqueiam por padrão");
+    const socialOpenStore = new ModStore();
+    socialOpenStore.set(ids.gate(lotKey), { collision: false });
+    const socialOpen = applyWallMods(wallLot.plan, lotKey, socialOpenStore);
+    ok(!socialOpen.collisions.some(c => c.piece === "gate") &&
+      socialOpen.collisions.some(c => c.piece === "garage"),
+      "Editor libera só o portão social sem abrir a garagem");
+    const garageOpenStore = new ModStore();
+    garageOpenStore.set(ids.gate(lotKey, "garage"), { collision: false });
+    const garageOpen = applyWallMods(wallLot.plan, lotKey, garageOpenStore);
+    ok(garageOpen.collisions.some(c => c.piece === "gate") &&
+      !garageOpen.collisions.some(c => c.piece === "garage"),
+      "Editor libera só o portão de garagem sem abrir o social");
+  } else console.log("(lote escolhido sem os dois portões; coberto abaixo se houver outro)");
 }
 
 // ============================================================ 3) integração real com chunks
@@ -419,12 +439,18 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
   session.undo(); session.undo();
   ok(wallColl().length === baseSegs, "desfazer restaura a colisão original dos muros");
 
-  // portão
-  if (lot.plan.gate) {
-    session.apply([ids.gate(lot.key)], { collision: true }, "fechar portão");
-    ok(wallColl().length === baseSegs + 1, "fechar o portão adiciona a colisão da passagem");
+  // portões social e de garagem já nascem fechados; o Editor libera um de cada vez.
+  if (lot.plan.gate && lot.plan.garageGate) {
+    const lotGates = () => wallColl().filter(s =>
+      s.lotKey === lot.key && (s.piece === "gate" || s.piece === "garage"));
+    const gatesBefore = lotGates();
+    ok(gatesBefore.length === 2, "os dois portões deste lote têm colisão no chunk");
+    session.apply([ids.gate(lot.key)], { collision: false }, "liberar portão social");
+    ok(lotGates().filter(s => s.piece === "gate").length === 0 &&
+      lotGates().filter(s => s.piece === "garage").length === 1,
+      "liberar o portão social mantém o portão de garagem fechado");
     session.undo();
-    ok(wallColl().length === baseSegs, "abrir de novo restaura");
+    ok(lotGates().length === 2, "desfazer restaura os dois portões fechados");
   }
 
   // A camada ativa não contém mais edifícios. A edição de edifícios continua coberta

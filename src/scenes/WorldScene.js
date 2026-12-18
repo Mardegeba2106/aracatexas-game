@@ -42,6 +42,7 @@ export default class WorldScene extends Phaser.Scene {
     this.mapData = null;
     this.chunkManager = null;
     this.buildingCollision = [];
+    this.houseCollision = [];
     this.wallCollision = [];
     this.player = null;
     this.keys = null;
@@ -325,6 +326,7 @@ export default class WorldScene extends Phaser.Scene {
     }
 
     this.buildingCollision = this.chunkManager.buildingCollision;
+    this.houseCollision = this.chunkManager.houseCollision;
     this.wallCollision = this.chunkManager.wallCollision;
     this.treeCollision = this.chunkManager.treeCollision;
 
@@ -515,7 +517,7 @@ export default class WorldScene extends Phaser.Scene {
       `Streaming: ${chunks?.visibleKeys.size || 0} visíveis · ${reserveChunks} em reserva · LOD ${chunks?.lodManager.level ?? 0}`,
       `Mapa: ${buildings} edifícios · ${trees} árvores · ${roads} vias`,
       `Terrenos: ${lots} lotes · ${blocks} quadras`,
-      `Colisões carregadas: ${this.buildingCollision.length} edifícios · ${this.treeCollision?.length || 0} árvores`,
+      `Colisões carregadas: ${this.houseCollision?.length || 0} casas · ${this.buildingCollision.length} edifícios antigos · ${this.treeCollision?.length || 0} árvores`,
       `Testes de colisão: ${metrics.checksPerSecond.toFixed(0)} por segundo`,
       `Câmera: zoom ${camera.zoom.toFixed(2)} · viewport ${Math.round(view.width)}×${Math.round(view.height)}`,
       `Radar: área 3× · ${coverage.width.toFixed(0)} × ${coverage.height.toFixed(0)} m`,
@@ -537,7 +539,8 @@ export default class WorldScene extends Phaser.Scene {
     ];
     const candidates = this.chunkManager
       ? this.chunkManager.getCollisionCandidates(x, y, PLAYER_RADIUS + 13)
-      : new Set([...(this.treeCollision || []), ...(this.buildingCollision || []), ...(this.wallCollision || [])]);
+      : new Set([...(this.treeCollision || []), ...(this.buildingCollision || []),
+        ...(this.houseCollision || []), ...(this.wallCollision || [])]);
 
     for (const candidate of candidates) {
       this.performanceMetrics.collisionChecks++;
@@ -632,7 +635,7 @@ export default class WorldScene extends Phaser.Scene {
   interact() {
     const nearby = this.chunkManager
       ? this.chunkManager.getCollisionCandidates(this.player.x, this.player.y, 82)
-      : new Set(this.buildingCollision);
+      : new Set([...(this.buildingCollision || []), ...(this.houseCollision || [])]);
     let closest = null, min = Infinity;
     for (const building of nearby) {
       if (!building.rings) continue;

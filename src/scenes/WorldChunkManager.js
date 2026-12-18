@@ -309,8 +309,10 @@ export default class WorldChunkManager {
     this.lastZoomBand = null;
     this.cameraDirection = { x: 0, y: 0, strength: 0 };
     this.buildingCollision = [];
+    this.houseCollision = [];
     this.wallCollision = [];
     this.treeCollision = [];
+    this.collisionSpatialIndex = new Map();
     this.frontageRoads = (mapData.roads || []).map(road => ({
       feature: road,
       roadWidth: (road.width_m || 7) * PPM,
@@ -586,18 +588,23 @@ export default class WorldChunkManager {
 
   syncCollisionArrays() {
     const buildings = new Map();
+    const houses = new Map();
     const walls = new Map();
     const trees = new Map();
     for (const chunk of this.loaded.values()) {
       if (chunk.state !== "loaded") continue;
       for (const collision of chunk.record?.collisions || []) {
-        if (collision.rings) buildings.set(collision.key, collision);
+        if (collision.rings && collision.buildingType === "house") houses.set(collision.key, collision);
+        else if (collision.rings) buildings.set(collision.key, collision);
         else if (collision.segments) walls.set(collision.key, collision);
         else trees.set(collision.key, collision);
       }
     }
     this.buildingCollision.splice(
       0, this.buildingCollision.length, ...buildings.values()
+    );
+    this.houseCollision.splice(
+      0, this.houseCollision.length, ...houses.values()
     );
     this.wallCollision.splice(
       0, this.wallCollision.length, ...walls.values()
@@ -606,8 +613,34 @@ export default class WorldChunkManager {
       0, this.treeCollision.length, ...trees.values()
     );
     this.scene.buildingCollision = this.buildingCollision;
+    this.scene.houseCollision = this.houseCollision;
     this.scene.wallCollision = this.wallCollision;
     this.scene.treeCollision = this.treeCollision;
+
+    // Índice espacial por chunk, baseado nos limites físicos dos objetos.
+    // A geometria completa de uma casa/muro pertence à chunk âncora, mas pode
+    // avançar sobre chunks vizinhos. Indexar pelo bounds evita brechas na colisão.
+    const index = new Map();
+    const all = [...buildings.values(), ...houses.values(), ...walls.values(), ...trees.values()];
+    for (const item of all) {
+      const bounds = item.bounds || (Number.isFinite(item.radius) ? {
+        minX: item.x - item.radius, minY: item.y - item.radius,
+        maxX: item.x + item.radius, maxY: item.y + item.radius
+      } : null);
+      if (!bounds) continue;
+      const minCx = Math.floor(bounds.minX / this.chunkSize);
+      const maxCx = Math.floor(bounds.maxX / this.chunkSize);
+      const minCy = Math.floor(bounds.minY / this.chunkSize);
+      const maxCy = Math.floor(bounds.maxY / this.chunkSize);
+      for (let cy = minCy; cy <= maxCy; cy++) {
+        for (let cx = minCx; cx <= maxCx; cx++) {
+          const cell = this.key(cx, cy);
+          if (!index.has(cell)) index.set(cell, new Map());
+          index.get(cell).set(item.key, item);
+        }
+      }
+    }
+    this.collisionSpatialIndex = index;
   }
   async loadChunkData(chunk) {
     const controller = new AbortController();
@@ -921,18 +954,29 @@ export default class WorldChunkManager {
   }
 
   getCollisionCandidates(x, y, radius = 12) {
-    const minCx = Math.floor((x - radius) / this.chunkSize);
-    const minCy = Math.floor((y - radius) / this.chunkSize);
-    const maxCx = Math.floor((x + radius) / this.chunkSize);
-    const maxCy = Math.floor((y + radius) / this.chunkSize);
+    const minX = x - radius, minY = y - radius;
+    const maxX = x + radius, maxY = y + radius;
+    const minCx = Math.floor(minX / this.chunkSize);
+    const minCy = Math.floor(minY / this.chunkSize);
+    const maxCx = Math.floor(maxX / this.chunkSize);
+    const maxCy = Math.floor(maxY / this.chunkSize);
     const found = new Map();
 
+    // Cada colisão fica indexada em todas as células tocadas por seu bounds,
+    // não apenas na chunk que a desenhou.
     for (let cy = minCy; cy <= maxCy; cy++) {
       for (let cx = minCx; cx <= maxCx; cx++) {
-        const chunk = this.loaded.get(this.key(cx, cy));
-        if (chunk?.state !== "loaded" || !chunk.record) continue;
-        for (const item of chunk.record.collisions) {
-          if (!found.has(item.key)) found.set(item.key, item);
+        const cell = this.collisionSpatialIndex.get(this.key(cx, cy));
+        if (!cell) continue;
+        for (const item of cell.values()) {
+          if (found.has(item.key)) continue;
+          const bounds = item.bounds || (Number.isFinite(item.radius) ? {
+            minX: item.x - item.radius, minY: item.y - item.radius,
+            maxX: item.x + item.radius, maxY: item.y + item.radius
+          } : null);
+          if (bounds && (bounds.maxX < minX || bounds.minX > maxX ||
+              bounds.maxY < minY || bounds.minY > maxY)) continue;
+          found.set(item.key, item);
         }
       }
     }
@@ -1529,13 +1573,20 @@ export default class WorldChunkManager {
         // World Editor: cada trecho/pilar/portão é filtrado individualmente; vizinhos não mudam.
         const lotKey = `${item.feature?.id ?? "lote"}:${polygonIndex}`;
         const view = applyWallMods(plan, lotKey, this.worldMods);
-        if (plan.gateSegment && view.pillars.some(pillar => pillar.gate)) {
-          gates.push({ segment: plan.gateSegment, lotKey });
+        if (plan.gateSegment && view.pillars.some(pillar => pillar.gate && pillar.gateKind === "social")) {
+          gates.push({ segment: plan.gateSegment, lotKey, kind: "social" });
+        }
+        if (plan.garageGateSegment && view.pillars.some(pillar => pillar.gate && pillar.gateKind === "garage")) {
+          gates.push({ segment: plan.garageGateSegment, lotKey, kind: "garage" });
         }
         faces.push(...view.faces);
         tops.push(...view.tops);
         pillars.push(...view.pillars);
-        segments.push(...view.collisions);
+        segments.push(...view.collisions.map(segment =>
+          segment.piece === "gate" || segment.piece === "garage"
+            ? { ...segment, lotKey }
+            : segment
+        ));
         debug.push(plan.rings);
         for (const piece of view.hiddenPieces) {
           const seg = plan.collisions.find(c => c.piece === piece);
@@ -1622,38 +1673,91 @@ export default class WorldChunkManager {
       wallPillars.fillStyle(pal.capHi, 1).fillRect(x0 + 1, top - 6, 5, 1);
     }
 
-    // Portão social: só usa o sprite frontal quando a frente do lote é horizontal.
-    // Frentes inclinadas continuam com a abertura procedural, sem girar a arte inteira.
+    // Dois acessos independentes por lote: portão social e portão eletrônico da garagem.
+    // Quando o trecho é frontal, aproveitamos a arte do catálogo; em ângulos oblíquos,
+    // usamos uma folha procedural alinhada à geometria real do muro.
     const gateCatalog = this.scene.cache?.json?.get("exp-asset-catalog") || [];
-    if (this.scene.textures.exists("exp-muros") && gateCatalog.length && gates.length) {
-      const catalog = gateCatalog;
-      for (const gate of gates) {
-        const { a, b } = gate.segment;
-        const dx = b.x - a.x, dy = b.y - a.y;
-        const length = Math.hypot(dx, dy);
-        const angle = Math.atan2(Math.abs(dy), Math.abs(dx)) * 180 / Math.PI;
-        if (length < 24 || angle > 8) continue;
-        const variants = ["portao_social_grade_preta", "portao_social_grade_branca", "portao_social_madeira"];
-        const frame = variants[hash(gate.lotKey) % variants.length];
-        const meta = getAssetMeta(catalog, frame);
-        if (!meta?.largura_px) continue;
+    const renderedGateKeys = new Set();
+    for (const gate of gates) {
+      const { a, b } = gate.segment;
+      const dx = b.x - a.x, dy = b.y - a.y;
+      const length = Math.hypot(dx, dy);
+      const angle = Math.atan2(Math.abs(dy), Math.abs(dx)) * 180 / Math.PI;
+      // Acabamento único: metal grafite nos dois acessos, como conjunto residencial.
+      const socialAssets = [
+        { texture: "exp-muros", frame: "portao_social_grade_preta" }
+      ];
+      const garageAssets = [
+        { texture: "exp-muros", frame: "portao_garagem_correr_grade" }
+      ];
+      const assets = gate.kind === "garage" ? garageAssets : socialAssets;
+      const asset = assets[hash(gate.lotKey + ":" + gate.kind) % assets.length];
+      const meta = getAssetMeta(gateCatalog, asset.frame);
+      if (length >= 20 && angle <= 8 && meta?.largura_px && this.scene.textures.exists(asset.texture)) {
         const scaleX = length / meta.largura_px;
-        if (scaleX < 0.78 || scaleX > 1.42) continue;
-        const gx = (a.x + b.x) / 2, gy = (a.y + b.y) / 2;
-        const sprite = this.scene.add.image(gx, gy, "exp-muros", frame)
-          .setOrigin(...getAssetOrigin(meta, [0.5, 0.95]))
-          .setScale(scaleX, 1).setFlipX(dx < 0).setDepth(ySortDepth(gy));
-        this.addWorldObject(chunk, sprite);
-        // O portão desenhado está fechado: ele bloqueia como o muro (ligável no World Editor).
-        this.gateSolid.add(modIds.gate(gate.lotKey));
-        if (this.modCollides(modIds.gate(gate.lotKey), true)) {
-          const pad = 14;
-          record.collisions.push({
-            key: `gatecol:${gate.lotKey}`, segments: [{ a, b }], thickness: WALL_CFG.thickness + 2,
-            bounds: { minX: Math.min(a.x, b.x) - pad, maxX: Math.max(a.x, b.x) + pad,
-              minY: Math.min(a.y, b.y) - pad, maxY: Math.max(a.y, b.y) + pad }
-          });
+        const scaleY = WALL_CFG.height / Math.max(1, meta.altura_px || WALL_CFG.height);
+        if (scaleX >= 0.48 && scaleX <= 1.5) {
+          const gx = (a.x + b.x) / 2, gy = (a.y + b.y) / 2;
+          const depth = Math.max(36, ySortDepth(gy));
+          const sprite = this.scene.add.image(gx, gy, asset.texture, asset.frame)
+            .setOrigin(...getAssetOrigin(meta, [0.5, 0.95]))
+            .setScale(scaleX, scaleY).setFlipX(dx < 0).setDepth(depth);
+          this.addWorldObject(chunk, sprite);
+          renderedGateKeys.add(gate.lotKey + ":" + gate.kind);
+
+          if (gate.kind === "garage") {
+            // Caixa do motor eletrônico e trilho inferior, visíveis junto ao portão de correr.
+            const motor = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(depth + 0.1));
+            const motorAt = hash(gate.lotKey + ":motor") % 2 ? a : b;
+            motor.fillStyle(0x202529, 1).fillRect(motorAt.x - 3, motorAt.y - 8, 7, 6);
+            motor.fillStyle(0x62696c, 1).fillRect(motorAt.x - 1, motorAt.y - 7, 2, 2);
+            motor.lineStyle(1, 0x45494b, 0.9).lineBetween(a.x, a.y + 1, b.x, b.y + 1);
+          }
         }
+      }
+    }
+
+    // Fallback procedural para frentes inclinadas ou lotes sem o sprite compatível.
+    const lerpGate = (p, q, t) => ({ x: p.x + (q.x - p.x) * t, y: p.y + (q.y - p.y) * t });
+    for (const gate of gates) {
+      this.gateSolid.add(modIds.gate(gate.lotKey, gate.kind));
+      if (renderedGateKeys.has(gate.lotKey + ":" + gate.kind)) continue;
+      const { a, b } = gate.segment;
+      const gy = (a.y + b.y) / 2;
+      const topA = { x: a.x, y: a.y - WALL_CFG.height + 2 };
+      const topB = { x: b.x, y: b.y - WALL_CFG.height + 2 };
+      const style = {
+        fill: 0x303538,
+        frame: 0x171b1d,
+        bars: 0x62696c,
+        rail: 0x202527
+      };
+      const depth = Math.max(36, ySortDepth(gy));
+      const g = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(depth));
+      g.fillStyle(style.fill, 1).fillPoints([a, b, topB, topA], true);
+      g.lineStyle(2, style.frame, 1)
+        .lineBetween(a.x, a.y, topA.x, topA.y)
+        .lineBetween(b.x, b.y, topB.x, topB.y)
+        .lineBetween(topA.x, topA.y, topB.x, topB.y)
+        .lineBetween(a.x, a.y, b.x, b.y);
+
+      const count = gate.kind === "garage" ? 7 : 4;
+      // Todos os acessos usam a mesma grade metálica grafite; muda apenas a largura.
+      for (let i = 1; i <= count; i++) {
+        const t = i / (count + 1);
+        const bottom = lerpGate(a, b, t), top = lerpGate(topA, topB, t);
+        g.lineStyle(1.8, style.bars, 1).lineBetween(bottom.x, bottom.y, top.x, top.y);
+      }
+      for (const t of [0.28, 0.76]) {
+        const left = lerpGate(topA, a, t), right = lerpGate(topB, b, t);
+        g.lineStyle(2, style.rail, 1).lineBetween(left.x, left.y, right.x, right.y);
+      }
+
+      if (gate.kind === "garage") {
+        const motorAt = hash(gate.lotKey + ":motor") % 2 ? a : b;
+        g.fillStyle(0x202529, 1).fillRect(motorAt.x - 3, motorAt.y - 8, 7, 6);
+        g.fillStyle(0x62696c, 1).fillRect(motorAt.x - 1, motorAt.y - 7, 2, 2);
+        g.lineStyle(1, 0x45494b, 0.9).lineBetween(a.x, a.y + 1, b.x, b.y + 1);
       }
     }
 

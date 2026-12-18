@@ -13,6 +13,7 @@ import { chooseHouseSprite } from "../environmentAssets.js";
 import { chooseMapMatchedCompactaSprite } from "./compactaAngleSprites.js";
 import { chooseMapMatchedCompactaProfileSprite } from "./compactaProfileSprites.js";
 import { chooseArchitectureFamilySprite } from "./architectureFamilySprites.js";
+import { makeHouseFootprintCollision } from "./houseCollision.js";
 const OUTLINE = 0x2b1c15;
 
 function scaled(pts, k) {
@@ -135,6 +136,12 @@ export default class HouseRenderer {
         // O editor guarda a remoção na camada worldMods e esta verificação é O(1).
         chunk.houseKeys.push(lotKey);
         const houseId = spec.id || `house:${lotKey}`;
+        // A colisão usa a pegada no chão: telhado e paredes elevadas não ampliam o bloqueio.
+        // Ocultar mantém a colisão; remover/desativar a colisão no Editor respeita worldMods.
+        if (m.modCollides(houseId, true)) {
+          const collision = makeHouseFootprintCollision(houseId, spec.footprint?.corners);
+          if (collision) record.collisions.push(collision);
+        }
         if (!m.modRendered(houseId)) {
           record.editorHidden.push({ id: houseId, kind: "house", ring: set.silhouette, modelId: spec.modelId });
           continue;

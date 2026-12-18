@@ -310,6 +310,41 @@ try {
   for (let i = 0; i < 60; i++) { await sleep(500); if (await evalJs("!window.__araScene.devFreeCam.returning") === true) break; }
   const back = await evalJs(`(() => { const s = window.__araScene, c = s.cameras.main; return { off: Math.hypot(c.scrollX + c.width / 2 - s.player.x, c.scrollY + c.height / 2 - s.player.y), blocks: s.devFreeCam.blocksPlayer }; })()`);
   note(back.off < 40 && !back.blocks, `camera voltou ao personagem (desvio ${back.off.toFixed(1)} px) e o personagem foi liberado`);
+
+  // Verificação física direta: a pegada da casa e a folha do portão precisam bloquear.
+  const barriers = await evalJs(`(() => {
+    const s = window.__araScene, m = s.chunkManager;
+    const house = (s.houseCollision || []).find(item => item.rings?.[0]?.length >= 4);
+    const gateSegments = (s.wallCollision || [])
+      .flatMap(item => item.segments || []);
+    const socialGate = gateSegments.find(segment => segment.piece === "gate");
+    const garageGate = gateSegments.find(segment => segment.piece === "garage");
+    const houseBlocked = house
+      ? s.isBlocked(house.center.x, house.center.y)
+      : false;
+    const socialBlocked = socialGate
+      ? s.isBlocked((socialGate.a.x + socialGate.b.x) / 2, (socialGate.a.y + socialGate.b.y) / 2 - 5)
+      : false;
+    const garageBlocked = garageGate
+      ? s.isBlocked((garageGate.a.x + garageGate.b.x) / 2, (garageGate.a.y + garageGate.b.y) / 2 - 5)
+      : false;
+    return {
+      houses: s.houseCollision?.length || 0,
+      houseFound: !!house,
+      houseBlocked,
+      socialGateFound: !!socialGate,
+      socialBlocked,
+      garageGateFound: !!garageGate,
+      garageBlocked,
+      wallChunks: s.wallCollision?.length || 0
+    };
+  })()`);
+  note(barriers.houseFound && barriers.houseBlocked,
+    `pegada de casa bloqueia a passagem (${JSON.stringify(barriers)})`);
+  note(barriers.socialGateFound && barriers.socialBlocked,
+    `portão social bloqueia a passagem (${JSON.stringify(barriers)})`);
+  note(barriers.garageGateFound && barriers.garageBlocked,
+    `portão eletrônico da garagem bloqueia a passagem (${JSON.stringify(barriers)})`);
   console.log("PNG", await shot("06_de_volta"));
 } catch (e) {
   results.push("ERRO NO TESTE: " + e.message);

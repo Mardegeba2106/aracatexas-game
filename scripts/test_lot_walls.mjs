@@ -56,16 +56,37 @@ for (const f of fs.readdirSync(path.join(dataDir, "chunks"))) {
 }
 
 const H = WALL_CFG.height + WALL_CFG.pillarExtra, hp = WALL_CFG.pillarHalf;
-const reasons = {}, stats = { planned: 0, gate: 0, front: 0, insetPositive: 0, vio: 0, worst: Infinity, worstLot: null };
+const reasons = {}, stats = {
+  planned: 0, gate: 0, gatePairs: 0, gateProblems: 0,
+  front: 0, insetPositive: 0, vio: 0, worst: Infinity, worstLot: null
+};
 const insets = [];
-let softWorst = Infinity;
+let softWorst = Infinity, gateSoftWorst = Infinity, gateSoftVio = 0;
 let t0 = Date.now();
 
 for (const [key, { lot, ring }] of lots) {
   const plan = planLotWall(ring, { roadSegs: segs, seed: hash(lot.id), blockSeed: hash(lot.block_id || "") });
   if (!plan.ok) { reasons[plan.reason] = (reasons[plan.reason] || 0) + 1; continue; }
   stats.planned++;
-  if (plan.gate) stats.gate++;
+  if (plan.gate) {
+    stats.gate++;
+    if (plan.gateSegment && plan.garageGateSegment) {
+      stats.gatePairs++;
+      const socialLen = Math.hypot(plan.gateSegment.b.x - plan.gateSegment.a.x,
+        plan.gateSegment.b.y - plan.gateSegment.a.y);
+      const garageLen = Math.hypot(plan.garageGateSegment.b.x - plan.garageGateSegment.a.x,
+        plan.garageGateSegment.b.y - plan.garageGateSegment.a.y);
+      const gap = Math.min(
+        segDist(plan.gateSegment.a.x, plan.gateSegment.a.y,
+          plan.garageGateSegment.a.x, plan.garageGateSegment.a.y,
+          plan.garageGateSegment.b.x, plan.garageGateSegment.b.y),
+        segDist(plan.gateSegment.b.x, plan.gateSegment.b.y,
+          plan.garageGateSegment.a.x, plan.garageGateSegment.a.y,
+          plan.garageGateSegment.b.x, plan.garageGateSegment.b.y)
+      );
+      if (socialLen < 17 || socialLen > 28 || garageLen < 44 || garageLen > 74 || gap < 5) stats.gateProblems++;
+    } else stats.gateProblems++;
+  }
   if (plan.frontIdx >= 0) stats.front++;
   if (plan.insetMax > 0.4) { stats.insetPositive++; insets.push(plan.insetMax); }
 
@@ -87,15 +108,19 @@ for (const [key, { lot, ring }] of lots) {
   for (const p of plan.pillars) {
     for (const dx of [-hp, hp]) for (const dy of [-hp, hp]) { check(p.x + dx, p.y + dy); check(p.x + dx, p.y + dy - H); }
   }
-  // eixo de cada trecho de muro n?o pode ficar sobre via de servi?o
+  // Eixo dos muros não pode ficar sobre via de serviço; portões também não podem cruzá-la.
   for (const c of plan.collisions) {
+    const isGate = c.piece === "gate" || c.piece === "garage";
     const cnt = Math.max(2, Math.ceil(Math.hypot(c.b.x - c.a.x, c.b.y - c.a.y) / 2));
     for (let k = 0; k <= cnt; k++) {
       const x = c.a.x + (c.b.x - c.a.x) * k / cnt, y = c.a.y + (c.b.y - c.a.y) * k / cnt;
       for (const sg of softOnly) {
         if (x < sg.minX || x > sg.maxX || y < sg.minY || y > sg.maxY) continue;
         const v = segDist(x, y, sg.ax, sg.ay, sg.bx, sg.by) - sg.clear;
-        if (v < softWorst) softWorst = v;
+        if (isGate) {
+          if (v < gateSoftWorst) gateSoftWorst = v;
+          if (v < WALL_CFG.pillarHalf + 1) gateSoftVio++;
+        } else if (v < softWorst) softWorst = v;
       }
     }
   }
@@ -107,9 +132,11 @@ insets.sort((a, b) => a - b);
 const q = p => insets.length ? (insets[Math.floor(insets.length * p)] / PPM).toFixed(2) + " m" : "-";
 console.log(`lotes (sem furos) lidos: ${lots.size}  tempo: ${Date.now() - t0} ms`);
 console.log("planejados:", stats.planned, "| pulados:", JSON.stringify(reasons));
-console.log(`com frente numa rua: ${stats.front} | com portão: ${stats.gate}`);
+console.log(`com frente numa rua: ${stats.front} | lotes com dois portões: ${stats.gatePairs} (candidatos: ${stats.gate})`);
+console.log(`problemas de tamanho/separação dos portões: ${stats.gateProblems}`);
 console.log(`recuo aplicado em ${stats.insetPositive} lotes; mediana ${q(0.5)}, p90 ${q(0.9)}, máx ${q(0.999)}`);
-console.log(`VIOLAÇÕES (qualquer ponto do muro dentro de calçada/meio-fio/pista, no chão ou no topo): ${stats.vio}`);
-console.log(`pior folga do eixo sobre via de servi?o: ${softWorst.toFixed(2)} px (>= -4.5 aceit?vel: pilar de 3,5 + 1)`);
+console.log(`VIOLAÇÕES de muro em calçada/meio-fio/pista: ${stats.vio}`);
+console.log(`pior folga do eixo dos muros sobre via de serviço: ${softWorst.toFixed(2)} px`);
+console.log(`pior folga dos portões sobre via de serviço: ${gateSoftWorst.toFixed(2)} px | pontos em conflito: ${gateSoftVio}`);
 console.log(`pior folga encontrada: ${stats.worst.toFixed(2)} px (lote ${stats.worstLot})`);
-process.exit(stats.vio ? 1 : 0);
+process.exit(stats.vio || stats.gateProblems || gateSoftVio ? 1 : 0);

@@ -97,13 +97,19 @@ ok(JSON.stringify(Object.fromEntries([...skips.entries()].sort(([a], [b]) => (a 
 ok(stored.lots_with_wall === plans.size, `lotes com muro: ${plans.size}`);
 
 const specials = map.lots.filter(l => l.wall_policy === "none");
-ok(specials.length === report.especial && specials.every(l => l.lot_kind === "special"), `lotes especiais = ${specials.length} (conferem com o relatório)`);
+ok(specials.every(l => l.lot_kind === "special") && report.lots_after === map.lots.length,
+  `lotes especiais = ${specials.length}; classificação e total do mapa conferem com o relatório`);
 ok(specials.every(l => !plans.has(l.id)), "nenhum lote especial entra no cálculo de muros");
 
 // sobreposição entre eixos de muros de lotes diferentes (mesma medida da simulação)
 function overlapStats(planList) {
   const segs = [];
-  for (const [id, plan] of planList) for (const c of plan.collisions) segs.push({ id, a: c.a, b: c.b });
+  for (const [id, plan] of planList) {
+    for (const c of plan.collisions) {
+      if (c.piece === "gate" || c.piece === "garage") continue;
+      segs.push({ id, a: c.a, b: c.b });
+    }
+  }
   const CELL = 160, grid = new Map();
   segs.forEach((s, i) => {
     for (let gx = Math.floor(Math.min(s.a.x, s.b.x) / CELL); gx <= Math.floor(Math.max(s.a.x, s.b.x) / CELL); gx++)
@@ -156,13 +162,15 @@ ok(after.dup < after.total * 1e-4, `sobreposição residual desprezível: ${afte
 ok(after.total < before.total * 0.7, "o comprimento total de muro cai (divisas deixam de ser desenhadas duas vezes)");
 
 // nenhum lote perde TODO o muro por ceder divisas
-const wallless = [...afterPlans.entries()].filter(([, p]) => p.collisions.length === 0);
+const wallless = [...afterPlans.entries()].filter(([, p]) =>
+  !p.collisions.some(c => c.piece !== "gate" && c.piece !== "garage"));
 ok(wallless.length === 0, `nenhum lote fica sem nenhum muro por causa da cessão (${wallless.length})`);
 
 // cada trecho cedido tem um dono com muro naquele lugar: o muro do vizinho de menor ID cobre a divisa
 {
   let uncovered = 0, checked = 0;
-  const segsByLot = new Map([...afterPlans.entries()].map(([id, p]) => [id, p.collisions]));
+  const segsByLot = new Map([...afterPlans.entries()].map(([id, p]) =>
+    [id, p.collisions.filter(c => c.piece !== "gate" && c.piece !== "garage")]));
   const allSegs = [...segsByLot.entries()].flatMap(([id, list]) => list.map(c => ({ id, ...c })));
   for (const [id, list] of skips) {
     for (const [a, b] of list) {

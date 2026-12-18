@@ -15,9 +15,9 @@ export const PPM = 16;
 
 export const WALL_CFG = {
   thickness: 4,          // px: largura do topo do muro (≈ 0,25 m)
-  height: 24,            // px: altura aparente do muro na tela
+  height: 32,            // px: 2 m aparentes; o muro frontal pode ocultar parte da fachada
   pillarHalf: 3.5,       // px: meia-largura do pilar
-  pillarExtra: 3,        // px: o pilar é um pouco mais alto que o muro
+  pillarExtra: 6,        // px: pilares mais altos, com cerca de 2,4 m aparentes
   // Folga mínima entre a borda DESENHADA da calçada e o eixo do muro.
   // 3,5 * raiz(2) = 4,95 (diagonal do pilar) + 0,7 de arredondamento + 0,55 de ar.
   clearance: 6.2,
@@ -29,9 +29,13 @@ export const WALL_CFG = {
   minEdgePx: 24,         // arestas menores que ~1,5 m sao fundidas (invertem o recuo)
   maxAreaM2: 3500,
   maxVertices: 14,
-  gateMinEdge: 90,       // px: só abre portão em frente com pelo menos ~5,6 m
-  gateMin: 28,
-  gateMax: 48,
+  gateMinEdge: 90,       // px: frente mínima para portão de carro + acesso social
+  socialGateMin: 18,     // px: 1,1 m, passagem de pedestres
+  socialGateMax: 26,     // px: até 1,6 m
+  garageGateMin: 46,     // px: 2,9 m, passagem de veículos
+  garageGateMax: 72,     // px: até 4,5 m
+  gateGapMin: 7,
+  gateGapMax: 10,
   frontageReach: 14 * PPM
 };
 
@@ -223,10 +227,9 @@ export function makeWallPalette(base) {
   };
 }
 
-// Cores tiradas dos sprites de muro do V4 (reboco creme, ocre, rosa, verde-água...).
-const FRONT_COLORS = [0xd9c09c, 0xd9c09c, 0xe4dfd2, 0xe4dfd2, 0xb7b3a8, 0xc99b5e,
-  0xd3978a, 0x7fb4a8, 0x6a6d6c, 0xd6b24a];
-const SIDE_COLORS = [0xd9c09c, 0xe4dfd2, 0xb7b3a8];
+// Padrão residencial: reboco claro em tom areia, sem variação de cor por lote.
+const FRONT_COLORS = [0xd8d2c5];
+const SIDE_COLORS = [0xd8d2c5];
 
 // -------------------------------------------------------------- planejamento
 function skip(reason, extra) { return { ok: false, reason, ...extra }; }
@@ -416,18 +419,52 @@ export function planLotWall(ringSrc, ctx) {
   }
   if (frontFree > cfg.frontageReach) frontIdx = -1;
 
-  let gate = null;
+  let gate = null, garageGate = null;
   if (frontIdx >= 0) {
     const lc = dist(center[frontIdx], center[(frontIdx + 1) % n]);
     if (lc >= cfg.gateMinEdge) {
-      const gap = clamp(lc * 0.3, cfg.gateMin, cfg.gateMax);
-      const tc = 0.5 + (((ctx.seed >>> 3) % 7) - 3) * 0.05;
-      gate = {
-        edge: frontIdx,
-        t0: clamp(tc - gap / (2 * lc), 0.1, 0.88),
-        t1: clamp(tc + gap / (2 * lc), 0.12, 0.9)
-      };
+      // A frente recebe dois acessos independentes: social estreito e garagem larga.
+      // Ambos ficam centralizados como conjunto; a ordem muda por lote para evitar repetição.
+      const socialWidth = clamp(lc * 0.19, cfg.socialGateMin, cfg.socialGateMax);
+      const garageWidth = clamp(lc * 0.48, cfg.garageGateMin, cfg.garageGateMax);
+      const separation = clamp(lc * 0.07, cfg.gateGapMin, cfg.gateGapMax);
+      const total = socialWidth + garageWidth + separation;
+      const margin = clamp(lc * 0.04, 4, 8);
+      if (total + margin * 2 <= lc) {
+        const start = (lc - total) / 2;
+        const makeOpening = (offset, width) => ({
+          edge: frontIdx,
+          t0: offset / lc,
+          t1: (offset + width) / lc
+        });
+        const socialFirst = (ctx.seed & 1) === 0;
+        if (socialFirst) {
+          gate = makeOpening(start, socialWidth);
+          garageGate = makeOpening(start + socialWidth + separation, garageWidth);
+        } else {
+          garageGate = makeOpening(start, garageWidth);
+          gate = makeOpening(start + garageWidth + separation, socialWidth);
+        }
+      }
     }
+  }
+
+  // Não instala portões atravessando vielas/acessos de serviço que cruzam a testada.
+  // Nesses terrenos, é melhor deixar a frente fechada do que desenhar portões sobre uma via.
+  const openingClearOfSoftRoad = opening => {
+    if (!opening || !softField) return true;
+    const a = lerp(center[opening.edge], center[(opening.edge + 1) % n], opening.t0);
+    const b = lerp(center[opening.edge], center[(opening.edge + 1) % n], opening.t1);
+    const count = Math.max(2, Math.ceil(dist(a, b) / 2));
+    for (let k = 0; k <= count; k++) {
+      const p = lerp(a, b, k / count);
+      if (softField(p.x, p.y) < cfg.pillarHalf + 1) return false;
+    }
+    return true;
+  };
+  if (!openingClearOfSoftRoad(gate) || !openingClearOfSoftRoad(garageGate)) {
+    gate = null;
+    garageGate = null;
   }
 
   const frontPal = makeWallPalette(FRONT_COLORS[ctx.seed % FRONT_COLORS.length]);
@@ -437,12 +474,12 @@ export function planLotWall(ringSrc, ctx) {
 
   const faces = [], tops = [], pillars = [], collisions = [];
   const pillarSeen = new Set();
-  // `edge` e `gate` identificam o pilar para o World Editor (campos aditivos).
-  const addPillar = (p, pal, edge = null, isGate = false) => {
+  // `edge` e `gateKind` identificam pilares de muro, portão social ou garagem.
+  const addPillar = (p, pal, edge = null, isGate = false, gateKind = "social") => {
     const q = rnd(p), key = `${q.x}:${q.y}`;
     if (pillarSeen.has(key)) return;
     pillarSeen.add(key);
-    pillars.push({ x: q.x, y: q.y, pal, edge, gate: isGate });
+    pillars.push({ x: q.x, y: q.y, pal, edge, gate: isGate, gateKind: isGate ? gateKind : null });
   };
 
   // Divide [t0,t1] da aresta em trechos que n?o passam por cima de via de servi?o.
@@ -470,16 +507,22 @@ export function planLotWall(ringSrc, ctx) {
     const ca = center[i], cb = center[(i + 1) % n];
     const oa = outer[i], ob = outer[(i + 1) % n];
     const ia = inner[i], ib = inner[(i + 1) % n];
-    let pieces = gate && gate.edge === i
-      ? [[0, gate.t0], [gate.t1, 1]] : [[0, 1]];
+    const openings = [
+      ...(gate?.edge === i ? [{ ...gate, kind: "social" }] : []),
+      ...(garageGate?.edge === i ? [{ ...garageGate, kind: "garage" }] : [])
+    ].sort((a, b) => a.t0 - b.t0);
+    let pieces = [[0, 1]];
+    for (const opening of openings) {
+      pieces = subtractIntervals(pieces, [[opening.t0, opening.t1]]);
+    }
     // Divisa compartilhada: o vizinho dono desenha este trecho; aqui ele é cedido.
     if (ctx.skipSegs?.length) pieces = subtractIntervals(pieces, skipIntervals(ca, cb, ctx.skipSegs));
     const side = Math.abs(e.n.x);
     const shade = 1 - 0.14 * side;
     addPillar(ca, pal, i);
-    if (gate && gate.edge === i) {
-      addPillar(lerp(ca, cb, gate.t0), pal, i, true);
-      addPillar(lerp(ca, cb, gate.t1), pal, i, true);
+    for (const opening of openings) {
+      addPillar(lerp(ca, cb, opening.t0), pal, i, true, opening.kind);
+      addPillar(lerp(ca, cb, opening.t1), pal, i, true, opening.kind);
     }
 
     const carved = [];
@@ -513,6 +556,18 @@ export function planLotWall(ringSrc, ctx) {
     }
   }
 
+  // Os portões fechados também são segmentos de colisão do plano.
+  const gateSegment = gate ? {
+    a: rnd(lerp(center[gate.edge], center[(gate.edge + 1) % n], gate.t0)),
+    b: rnd(lerp(center[gate.edge], center[(gate.edge + 1) % n], gate.t1))
+  } : null;
+  const garageGateSegment = garageGate ? {
+    a: rnd(lerp(center[garageGate.edge], center[(garageGate.edge + 1) % n], garageGate.t0)),
+    b: rnd(lerp(center[garageGate.edge], center[(garageGate.edge + 1) % n], garageGate.t1))
+  } : null;
+  if (gateSegment) collisions.push({ ...gateSegment, piece: "gate" });
+  if (garageGateSegment) collisions.push({ ...garageGateSegment, piece: "garage" });
+
   // Associa cada pilar aos trechos que realmente chegam até ele.
   // Um pilar entre dois trechos pode pertencer aos dois; ele só some quando
   // todos os trechos adjacentes forem removidos/ocultados.
@@ -543,10 +598,9 @@ export function planLotWall(ringSrc, ctx) {
     insets: inset.slice(),
     frontIdx,
     gate,
-    gateSegment: gate ? {
-      a: rnd(lerp(center[gate.edge], center[(gate.edge + 1) % n], gate.t0)),
-      b: rnd(lerp(center[gate.edge], center[(gate.edge + 1) % n], gate.t1))
-    } : null,
+    gateSegment,
+    garageGate,
+    garageGateSegment,
     faces, tops, pillars, collisions
   };
 }

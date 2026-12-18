@@ -75,7 +75,9 @@ export function computeWallOwnership(lots, rings, roadSegs) {
   const grid = new Map();
   const segs = [];
   for (const id of ids) {
+    // Portões são acessos do próprio lote, não divisas compartilhadas entre vizinhos.
     for (const c of plans.get(id).collisions) {
+      if (c.piece === "gate" || c.piece === "garage") continue;
       const seg = { id, rank: rank.get(id), a: c.a, b: c.b };
       segs.push(seg);
       const x0 = Math.floor(Math.min(c.a.x, c.b.x) / CELL), x1 = Math.floor(Math.max(c.a.x, c.b.x) / CELL);

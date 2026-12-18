@@ -53,7 +53,7 @@ export const ids = {
   lot: (featureId, polygonIndex = 0) => `lot:${featureId ?? "lote"}:${polygonIndex}`,
   wall: lotKey => `wall:${lotKey}`,
   wallPiece: (lotKey, piece) => `wall:${lotKey}#${piece}`,
-  gate: lotKey => `gate:${lotKey}`,
+  gate: (lotKey, kind = "social") => kind === "social" ? `gate:${lotKey}` : `gate:${lotKey}:${kind}`,
   prop: key => `prop:${key}`,
   part: (id, part) => `${id}#${part}`
 };
@@ -313,20 +313,29 @@ export function applyWallMods(plan, lotKey, store) {
   }
   const wallId = ids.wall(lotKey);
   const gateId = ids.gate(lotKey);
+  const garageGateId = ids.gate(lotKey, "garage");
   const pieceRendered = piece => store.isRendered(ids.wallPiece(lotKey, piece));
   const pieceCollides = piece => store.collisionEnabled(ids.wallPiece(lotKey, piece), true);
 
-  const faces = plan.faces.filter(f => f.piece === undefined || pieceRendered(f.piece));
-  const tops = plan.tops.filter(t => t.piece === undefined || pieceRendered(t.piece));
-  const collisions = plan.collisions.filter(c => c.piece === undefined || pieceCollides(c.piece));
-
-  // Pilar: some se a aresta inteira (todos os trechos) está invisível; pilares do
-  // portão seguem o portão. Pilares sem aresta (dados antigos) seguem o muro inteiro.
   const wallRendered = store.isRendered(wallId);
+  const faces = wallRendered
+    ? plan.faces.filter(f => f.piece === undefined || pieceRendered(f.piece))
+    : [];
+  const tops = wallRendered
+    ? plan.tops.filter(t => t.piece === undefined || pieceRendered(t.piece))
+    : [];
+  const collisions = wallRendered ? plan.collisions.filter(c => {
+    if (c.piece === "gate") return store.collisionEnabled(gateId, true);
+    if (c.piece === "garage") return store.collisionEnabled(garageGateId, true);
+    return c.piece === undefined || pieceCollides(c.piece);
+  }) : [];
+
+  // Pilar: some se o muro/ponto de apoio for removido ou ocultado.
   const gateRendered = store.isRendered(gateId);
+  const garageGateRendered = store.isRendered(garageGateId);
   const pillars = plan.pillars.filter(p => {
     if (!wallRendered) return false;
-    if (p.gate) return gateRendered;
+    if (p.gate) return p.gateKind === "garage" ? garageGateRendered : gateRendered;
     // Os planos atuais associam cada pilar aos trechos adjacentes.
     if (Array.isArray(p.pieces)) return p.pieces.some(pieceRendered);
     // Compatibilidade com planos antigos sem associação individual.
@@ -336,10 +345,7 @@ export function applyWallMods(plan, lotKey, store) {
     return pieces.length ? pieces.some(pieceRendered) : false;
   });
 
-  // Portão: por padrão é uma abertura. Com colisão explícita ligada, "fecha" a passagem.
-  if (plan.gateSegment && store.effective(gateId).collision === true) {
-    collisions.push({ a: plan.gateSegment.a, b: plan.gateSegment.b, piece: "gate" });
-  }
+  // Portões fechados por padrão. O Editor pode liberar cada acesso separadamente.
   const hiddenPieces = plan.collisions.filter(c => c.piece !== undefined && !pieceRendered(c.piece)).map(c => c.piece);
   return { faces, tops, pillars, collisions, hiddenPieces, changed: true };
 }
