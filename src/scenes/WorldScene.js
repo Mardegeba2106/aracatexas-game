@@ -126,6 +126,7 @@ export default class WorldScene extends Phaser.Scene {
     // Sprites 3D da casa compacta: variantes geradas para ângulo, dimensões,
     // altura do telhado e disposição real das aberturas de cada lote compatível.
     const compactaMatchBase = "assets/environment/compacta-matched-v3/";
+    const compactaMatchAtlasBase = "assets/environment/optimized-atlases-v1/compacta-matched-v3/";
     this.load.json(
       "compacta-match-v3-catalog",
       assetUrl(compactaMatchBase + "catalog.json")
@@ -135,27 +136,28 @@ export default class WorldScene extends Phaser.Scene {
       const name = "compacta_match_v3_angle_q" + quadrant;
       this.load.atlas(
         key,
-        assetUrl(compactaMatchBase + name + ".png"),
-        assetUrl(compactaMatchBase + name + ".json")
+        assetUrl(compactaMatchAtlasBase + name + ".png"),
+        assetUrl(compactaMatchAtlasBase + name + ".json")
       );
     }
 
     // First map-matched compacta profile expansion. The existing V3 and new
     // architectural families remain unchanged; this atlas only covers exact pilot lot keys.
     const compactaProfileBase = "assets/environment/compacta-profiles-v1/";
+    const compactaOptimizedBase = "assets/environment/optimized-atlases-v1/compacta-profiles-v1/";
     this.load.json(
       "compacta-profile-v1-catalog",
       assetUrl(compactaProfileBase + "catalog.json")
     );
     this.load.atlas(
       "compacta-profile-v1-pilot-96x128",
-      assetUrl(compactaProfileBase + "compacta_pilot_v1.png"),
-      assetUrl(compactaProfileBase + "compacta_pilot_v1.json")
+      assetUrl(compactaOptimizedBase + "compacta_pilot_v1.png"),
+      assetUrl(compactaOptimizedBase + "compacta_pilot_v1.json")
     );
     this.load.atlas(
       "compacta-profile-v1-pilot-96x112",
-      assetUrl(compactaProfileBase + "compacta_96x112_pilot_v1.png"),
-      assetUrl(compactaProfileBase + "compacta_96x112_pilot_v1.json")
+      assetUrl(compactaOptimizedBase + "compacta_96x112_pilot_v1.png"),
+      assetUrl(compactaOptimizedBase + "compacta_96x112_pilot_v1.json")
     );
     this.load.atlas(
       "compacta-profile-v1-pilot-96x96-dp",
@@ -164,13 +166,13 @@ export default class WorldScene extends Phaser.Scene {
     );
     this.load.atlas(
       "compacta-profile-v1-pilot-96x112-dp2",
-      assetUrl(compactaProfileBase + "compacta_96x112_dp2_v1.png"),
-      assetUrl(compactaProfileBase + "compacta_96x112_dp2_v1.json")
+      assetUrl(compactaOptimizedBase + "compacta_96x112_dp2_v1.png"),
+      assetUrl(compactaOptimizedBase + "compacta_96x112_dp2_v1.json")
     );
     this.load.atlas(
       "compacta-profile-v1-pilot-96x96-pd",
-      assetUrl(compactaProfileBase + "compacta_96x96_pd_v1.png"),
-      assetUrl(compactaProfileBase + "compacta_96x96_pd_v1.json")
+      assetUrl(compactaOptimizedBase + "compacta_96x96_pd_v1.png"),
+      assetUrl(compactaOptimizedBase + "compacta_96x96_pd_v1.json")
     );
 
     // Map-matched batch library: all remaining compacta profiles are split
@@ -180,8 +182,8 @@ export default class WorldScene extends Phaser.Scene {
       const file = "compacta_batch_v1_" + suffix;
       this.load.atlas(
         "compacta-profile-v1-batch-" + suffix,
-        assetUrl(compactaProfileBase + file + ".png"),
-        assetUrl(compactaProfileBase + file + ".json")
+        assetUrl(compactaOptimizedBase + file + ".png"),
+        assetUrl(compactaOptimizedBase + file + ".json")
       );
     }
 
@@ -192,13 +194,14 @@ export default class WorldScene extends Phaser.Scene {
       "architecture-family-v1-catalog",
       assetUrl(architectureFamilyBase + "candidate_sprite_catalog.json")
     );
+    const optimizedFamilyIds = new Set(["casa_ampla_varanda", "terrea_intermediaria"]);
     for (const familyId of ARCHITECTURE_FAMILY_IDS) {
       const key = "architecture-family-v1-" + familyId;
       const file = "architecture_candidate_" + familyId;
       this.load.atlas(
         key,
-        assetUrl(architectureFamilyBase + file + ".png"),
-        assetUrl(architectureFamilyBase + file + ".json")
+        assetUrl((optimizedFamilyIds.has(familyId) ? "assets/environment/optimized-atlases-v1/architecture-families-v1/" : architectureFamilyBase) + file + ".png"),
+        assetUrl((optimizedFamilyIds.has(familyId) ? "assets/environment/optimized-atlases-v1/architecture-families-v1/" : architectureFamilyBase) + file + ".json")
       );
     }
 

@@ -1,0 +1,282 @@
+{
+  "schema": "aracatexas.optimized-atlas-validation",
+  "version": 1,
+  "atlases_checked": 28,
+  "frames_checked": 845,
+  "visible_pixels_exact": true,
+  "errors": [],
+  "before_rgba_mib": 317.68,
+  "after_rgba_mib": 184.0,
+  "rgba_reduction_pct": 42.1,
+  "before_png_mib": 16.86,
+  "after_png_mib": 15.12,
+  "png_reduction_pct": 10.3,
+  "recommended_only_when_texture_area_shrinks": [
+    {
+      "atlas": "architecture-families-v1/architecture_candidate_casa_ampla_varanda",
+      "frames": 3,
+      "old": [
+        1920,
+        316
+      ],
+      "new": [
+        256,
+        1024
+      ],
+      "memory_reduction_pct": 56.8,
+      "png_reduction_pct": 19.7
+    },
+    {
+      "atlas": "architecture-families-v1/architecture_candidate_terrea_intermediaria",
+      "frames": 14,
+      "old": [
+        1960,
+        574
+      ],
+      "new": [
+        512,
+        2048
+      ],
+      "memory_reduction_pct": 6.8,
+      "png_reduction_pct": 12.0
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_96x112_dp2_v1",
+      "frames": 6,
+      "old": [
+        1056,
+        616
+      ],
+      "new": [
+        512,
+        512
+      ],
+      "memory_reduction_pct": 59.7,
+      "png_reduction_pct": 12.2
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_96x112_pilot_v1",
+      "frames": 5,
+      "old": [
+        748,
+        620
+      ],
+      "new": [
+        512,
+        512
+      ],
+      "memory_reduction_pct": 43.5,
+      "png_reduction_pct": 7.8
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_96x96_pd_v1",
+      "frames": 7,
+      "old": [
+        944,
+        558
+      ],
+      "new": [
+        1024,
+        256
+      ],
+      "memory_reduction_pct": 50.2,
+      "png_reduction_pct": 0.8
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_batch_v1_00",
+      "frames": 48,
+      "old": [
+        2496,
+        2142
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 60.8,
+      "png_reduction_pct": 15.0
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_batch_v1_01",
+      "frames": 47,
+      "old": [
+        2496,
+        2142
+      ],
+      "new": [
+        512,
+        4096
+      ],
+      "memory_reduction_pct": 60.8,
+      "png_reduction_pct": 19.7
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_batch_v1_02",
+      "frames": 48,
+      "old": [
+        2496,
+        2142
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 60.8,
+      "png_reduction_pct": 14.8
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_batch_v1_03",
+      "frames": 45,
+      "old": [
+        2496,
+        2142
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 60.8,
+      "png_reduction_pct": 14.1
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_batch_v1_04",
+      "frames": 43,
+      "old": [
+        2496,
+        2142
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 60.8,
+      "png_reduction_pct": 15.0
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_batch_v1_05",
+      "frames": 48,
+      "old": [
+        2496,
+        2142
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 60.8,
+      "png_reduction_pct": 14.3
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_batch_v1_06",
+      "frames": 48,
+      "old": [
+        2496,
+        2142
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 60.8,
+      "png_reduction_pct": 14.3
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_batch_v1_07",
+      "frames": 48,
+      "old": [
+        2496,
+        2142
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 60.8,
+      "png_reduction_pct": 13.9
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_batch_v1_08",
+      "frames": 19,
+      "old": [
+        2496,
+        1071
+      ],
+      "new": [
+        1024,
+        1024
+      ],
+      "memory_reduction_pct": 60.8,
+      "png_reduction_pct": 12.8
+    },
+    {
+      "atlas": "compacta-profiles-v1/compacta_pilot_v1",
+      "frames": 8,
+      "old": [
+        1176,
+        616
+      ],
+      "new": [
+        512,
+        1024
+      ],
+      "memory_reduction_pct": 27.6,
+      "png_reduction_pct": 10.5
+    },
+    {
+      "atlas": "compacta-matched-v3/compacta_match_v3_angle_q0",
+      "frames": 49,
+      "old": [
+        2272,
+        2324
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 60.3,
+      "png_reduction_pct": 15.4
+    },
+    {
+      "atlas": "compacta-matched-v3/compacta_match_v3_angle_q1",
+      "frames": 32,
+      "old": [
+        2272,
+        1328
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 30.5,
+      "png_reduction_pct": 4.3
+    },
+    {
+      "atlas": "compacta-matched-v3/compacta_match_v3_angle_q2",
+      "frames": 53,
+      "old": [
+        2272,
+        2324
+      ],
+      "new": [
+        1024,
+        2048
+      ],
+      "memory_reduction_pct": 60.3,
+      "png_reduction_pct": 20.8
+    },
+    {
+      "atlas": "compacta-matched-v3/compacta_match_v3_angle_q3",
+      "frames": 25,
+      "old": [
+        2272,
+        1328
+      ],
+      "new": [
+        512,
+        2048
+      ],
+      "memory_reduction_pct": 65.2,
+      "png_reduction_pct": 20.7
+    }
+  ]
+}

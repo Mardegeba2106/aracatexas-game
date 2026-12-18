@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-18T18:14:33.650Z",
+  "environment": "Chrome headless 1280x720 SwiftShader; cache disabled; 5s warmup + 20s per version",
+  "baseline": {
+    "fpsSamples": [
+      60,
+      59.99,
+      60,
+      60
+    ],
+    "frameMsSamples": [
+      16.67,
+      16.67,
+      16.67,
+      16.67
+    ],
+    "fpsAverage": 60,
+    "frameMsAverage": 16.67,
+    "fpsMin": 59.99,
+    "atlasPngCount": 26,
+    "atlasEncodedBytes": 17339683,
+    "atlasTransferBytes": 17347483,
+    "atlasLoadSpanMs": 322.10000002384186,
+    "atlasDurationMs": 2533.4000002145767,
+    "textureCount": 26,
+    "texturePixels": 81868160,
+    "textureMiB": 312.30224609375,
+    "textures": [
+      {
+        "key": "compacta-match-v3-angle-q1",
+        "w": 2272,
+        "h": 1328
+      },
+      {
+        "key": "compacta-match-v3-angle-q0",
+        "w": 2272,
+        "h": 2324
+      },
+      {
+        "key": "compacta-match-v3-angle-q3",
+        "w": 2272,
+        "h": 1328
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x128",
+        "w": 1176,
+        "h": 616
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x112",
+        "w": 748,
+        "h": 620
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x96-dp",
+        "w": 916,
+        "h": 568
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x112-dp2",
+        "w": 1056,
+        "h": 616
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x96-pd",
+        "w": 944,
+        "h": 558
+      },
+      {
+        "key": "compacta-match-v3-angle-q2",
+        "w": 2272,
+        "h": 2324
+      },
+      {
+        "key": "compacta-profile-v1-batch-01",
+        "w": 2496,
+        "h": 2142
+      },
+      {
+        "key": "compacta-profile-v1-batch-00",
+        "w": 2496,
+        "h": 2142
+      },
+      {
+        "key": "compacta-profile-v1-batch-02",
+        "w": 2496,
+        "h": 2142
+      },
+      {
+        "key": "compacta-profile-v1-batch-03",
+        "w": 2496,
+        "h": 2142
+      },
+      {
+        "key": "compacta-profile-v1-batch-04",
+        "w": 2496,
+        "h": 2142
+      },
+      {
+        "key": "compacta-profile-v1-batch-05",
+        "w": 2496,
+        "h": 2142
+      },
+      {
+        "key": "compacta-profile-v1-batch-06",
+        "w": 2496,
+        "h": 2142
+      },
+      {
+        "key": "compacta-profile-v1-batch-07",
+        "w": 2496,
+        "h": 2142
+      },
+      {
+        "key": "compacta-profile-v1-batch-08",
+        "w": 2496,
+        "h": 1071
+      },
+      {
+        "key": "architecture-family-v1-tradicional_varanda",
+        "w": 2000,
+        "h": 876
+      },
+      {
+        "key": "architecture-family-v1-sobrado_popular",
+        "w": 1712,
+        "h": 304
+      },
+      {
+        "key": "architecture-family-v1-terrea_intermediaria",
+        "w": 1960,
+        "h": 574
+      },
+      {
+        "key": "architecture-family-v1-sobrado_contemporaneo",
+        "w": 1920,
+        "h": 1020
+      },
+      {
+        "key": "architecture-family-v1-terrea_contemporanea",
+        "w": 1920,
+        "h": 1480
+      },
+      {
+        "key": "architecture-family-v1-casa_ampla_varanda",
+        "w": 1920,
+        "h": 316
+      },
+      {
+        "key": "architecture-family-v1-popular_varanda",
+        "w": 1712,
+        "h": 2340
+      },
+      {
+        "key": "architecture-family-v1-geminada_lote_estreito",
+        "w": 1640,
+        "h": 2520
+      }
+    ],
+    "loadedChunks": 20,
+    "visibleChunks": 6,
+    "jsHeapMiB": 79.96443557739258,
+    "version": "original",
+    "sampleWindowMs": 20000
+  },
+  "optimized": {
+    "fpsSamples": [
+      59.99,
+      60,
+      59.99,
+      59.99
+    ],
+    "frameMsSamples": [
+      16.67,
+      16.67,
+      16.67,
+      16.67
+    ],
+    "fpsAverage": 59.99,
+    "frameMsAverage": 16.67,
+    "fpsMin": 59.99,
+    "atlasPngCount": 26,
+    "atlasEncodedBytes": 15411604,
+    "atlasTransferBytes": 15419404,
+    "atlasLoadSpanMs": 244.5999999642372,
+    "atlasDurationMs": 1359.8999997973442,
+    "textureCount": 26,
+    "texturePixels": 43518880,
+    "textureMiB": 166.0113525390625,
+    "textures": [
+      {
+        "key": "compacta-match-v3-angle-q1",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-match-v3-angle-q0",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-match-v3-angle-q3",
+        "w": 512,
+        "h": 2048
+      },
+      {
+        "key": "compacta-match-v3-angle-q2",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x128",
+        "w": 512,
+        "h": 1024
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x112",
+        "w": 512,
+        "h": 512
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x96-dp",
+        "w": 916,
+        "h": 568
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x112-dp2",
+        "w": 512,
+        "h": 512
+      },
+      {
+        "key": "compacta-profile-v1-pilot-96x96-pd",
+        "w": 1024,
+        "h": 256
+      },
+      {
+        "key": "compacta-profile-v1-batch-00",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-profile-v1-batch-01",
+        "w": 512,
+        "h": 4096
+      },
+      {
+        "key": "compacta-profile-v1-batch-02",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-profile-v1-batch-03",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-profile-v1-batch-04",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-profile-v1-batch-05",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-profile-v1-batch-06",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-profile-v1-batch-07",
+        "w": 1024,
+        "h": 2048
+      },
+      {
+        "key": "compacta-profile-v1-batch-08",
+        "w": 1024,
+        "h": 1024
+      },
+      {
+        "key": "architecture-family-v1-popular_varanda",
+        "w": 1712,
+        "h": 2340
+      },
+      {
+        "key": "architecture-family-v1-tradicional_varanda",
+        "w": 2000,
+        "h": 876
+      },
+      {
+        "key": "architecture-family-v1-sobrado_popular",
+        "w": 1712,
+        "h": 304
+      },
+      {
+        "key": "architecture-family-v1-terrea_intermediaria",
+        "w": 512,
+        "h": 2048
+      },
+      {
+        "key": "architecture-family-v1-sobrado_contemporaneo",
+        "w": 1920,
+        "h": 1020
+      },
+      {
+        "key": "architecture-family-v1-terrea_contemporanea",
+        "w": 1920,
+        "h": 1480
+      },
+      {
+        "key": "architecture-family-v1-casa_ampla_varanda",
+        "w": 256,
+        "h": 1024
+      },
+      {
+        "key": "architecture-family-v1-geminada_lote_estreito",
+        "w": 1640,
+        "h": 2520
+      }
+    ],
+    "loadedChunks": 20,
+    "visibleChunks": 6,
+    "jsHeapMiB": 84.57421588897705,
+    "version": "otimizada",
+    "sampleWindowMs": 20000
+  },
+  "delta": {
+    "textureMiB_saved": 146.29,
+    "textureMiB_reductionPct": 46.8,
+    "atlasEncodedBytes_saved": 1928079,
+    "atlasEncodedReductionPct": 11.1,
+    "fpsDelta": -0.01,
+    "frameMsDelta": 0
+  }
+}

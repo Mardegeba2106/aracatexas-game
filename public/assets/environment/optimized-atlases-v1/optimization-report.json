@@ -1,0 +1,573 @@
+{
+  "schema": "aracatexas.optimized-atlas-report",
+  "version": 1,
+  "padding": 2,
+  "targets": [
+    "architecture-families-v1",
+    "compacta-profiles-v1",
+    "compacta-matched-v3"
+  ],
+  "atlas_count": 28,
+  "atlases": [
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_casa_ampla_varanda",
+      "frames": 3,
+      "old_size": [
+        1920,
+        316
+      ],
+      "new_size": [
+        256,
+        1024
+      ],
+      "old_rgba_mib": 2.31,
+      "new_rgba_mib": 1.0,
+      "old_png_kib": 50.5,
+      "new_png_kib": 40.6,
+      "area_reduction_pct": 56.8,
+      "png_reduction_pct": 19.7,
+      "opaque_pct": 82.1
+    },
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_casa_em_l_patio",
+      "frames": 8,
+      "old_size": [
+        1040,
+        644
+      ],
+      "new_size": [
+        1024,
+        1024
+      ],
+      "old_rgba_mib": 2.55,
+      "new_rgba_mib": 4.0,
+      "old_png_kib": 184.6,
+      "new_png_kib": 188.6,
+      "area_reduction_pct": -56.6,
+      "png_reduction_pct": -2.2,
+      "opaque_pct": 46.5
+    },
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_geminada_lote_estreito",
+      "frames": 75,
+      "old_size": [
+        1640,
+        2520
+      ],
+      "new_size": [
+        2048,
+        2048
+      ],
+      "old_rgba_mib": 15.77,
+      "new_rgba_mib": 16.0,
+      "old_png_kib": 1399.7,
+      "new_png_kib": 1480.9,
+      "area_reduction_pct": -1.5,
+      "png_reduction_pct": -5.8,
+      "opaque_pct": 69.1
+    },
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_moderna_privativa",
+      "frames": 8,
+      "old_size": [
+        1108,
+        668
+      ],
+      "new_size": [
+        1024,
+        1024
+      ],
+      "old_rgba_mib": 2.82,
+      "new_rgba_mib": 4.0,
+      "old_png_kib": 144.3,
+      "new_png_kib": 147.8,
+      "area_reduction_pct": -41.7,
+      "png_reduction_pct": -2.5,
+      "opaque_pct": 48.9
+    },
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_popular_varanda",
+      "frames": 71,
+      "old_size": [
+        1712,
+        2340
+      ],
+      "new_size": [
+        1024,
+        4096
+      ],
+      "old_rgba_mib": 15.28,
+      "new_rgba_mib": 16.0,
+      "old_png_kib": 1437.8,
+      "new_png_kib": 1446.9,
+      "area_reduction_pct": -4.7,
+      "png_reduction_pct": -0.6,
+      "opaque_pct": 75.4
+    },
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_sobrado_contemporaneo",
+      "frames": 19,
+      "old_size": [
+        1920,
+        1020
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 7.47,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 425.5,
+      "new_png_kib": 408.2,
+      "area_reduction_pct": -7.1,
+      "png_reduction_pct": 4.1,
+      "opaque_pct": 58.2
+    },
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_sobrado_popular",
+      "frames": 8,
+      "old_size": [
+        1712,
+        304
+      ],
+      "new_size": [
+        1024,
+        1024
+      ],
+      "old_rgba_mib": 1.99,
+      "new_rgba_mib": 4.0,
+      "old_png_kib": 114.5,
+      "new_png_kib": 115.8,
+      "area_reduction_pct": -101.5,
+      "png_reduction_pct": -1.1,
+      "opaque_pct": 39.9
+    },
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_terrea_contemporanea",
+      "frames": 35,
+      "old_size": [
+        1920,
+        1480
+      ],
+      "new_size": [
+        2048,
+        2048
+      ],
+      "old_rgba_mib": 10.84,
+      "new_rgba_mib": 16.0,
+      "old_png_kib": 650.8,
+      "new_png_kib": 692.1,
+      "area_reduction_pct": -47.6,
+      "png_reduction_pct": -6.3,
+      "opaque_pct": 49.6
+    },
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_terrea_intermediaria",
+      "frames": 14,
+      "old_size": [
+        1960,
+        574
+      ],
+      "new_size": [
+        512,
+        2048
+      ],
+      "old_rgba_mib": 4.29,
+      "new_rgba_mib": 4.0,
+      "old_png_kib": 210.6,
+      "new_png_kib": 185.2,
+      "area_reduction_pct": 6.8,
+      "png_reduction_pct": 12.0,
+      "opaque_pct": 73.8
+    },
+    {
+      "folder": "architecture-families-v1",
+      "name": "architecture_candidate_tradicional_varanda",
+      "frames": 17,
+      "old_size": [
+        2000,
+        876
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 6.68,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 238.0,
+      "new_png_kib": 234.6,
+      "area_reduction_pct": -19.7,
+      "png_reduction_pct": 1.4,
+      "opaque_pct": 45.0
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_96x112_dp2_v1",
+      "frames": 6,
+      "old_size": [
+        1056,
+        616
+      ],
+      "new_size": [
+        512,
+        512
+      ],
+      "old_rgba_mib": 2.48,
+      "new_rgba_mib": 1.0,
+      "old_png_kib": 120.5,
+      "new_png_kib": 105.8,
+      "area_reduction_pct": 59.7,
+      "png_reduction_pct": 12.2,
+      "opaque_pct": 75.5
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_96x112_pilot_v1",
+      "frames": 5,
+      "old_size": [
+        748,
+        620
+      ],
+      "new_size": [
+        512,
+        512
+      ],
+      "old_rgba_mib": 1.77,
+      "new_rgba_mib": 1.0,
+      "old_png_kib": 98.9,
+      "new_png_kib": 91.2,
+      "area_reduction_pct": 43.5,
+      "png_reduction_pct": 7.8,
+      "opaque_pct": 62.6
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_96x96_dp_v1",
+      "frames": 8,
+      "old_size": [
+        916,
+        568
+      ],
+      "new_size": [
+        512,
+        1024
+      ],
+      "old_rgba_mib": 1.98,
+      "new_rgba_mib": 2.0,
+      "old_png_kib": 133.7,
+      "new_png_kib": 121.2,
+      "area_reduction_pct": -0.8,
+      "png_reduction_pct": 9.3,
+      "opaque_pct": 41.0
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_96x96_pd_v1",
+      "frames": 7,
+      "old_size": [
+        944,
+        558
+      ],
+      "new_size": [
+        1024,
+        256
+      ],
+      "old_rgba_mib": 2.01,
+      "new_rgba_mib": 1.0,
+      "old_png_kib": 113.8,
+      "new_png_kib": 112.9,
+      "area_reduction_pct": 50.2,
+      "png_reduction_pct": 0.8,
+      "opaque_pct": 70.1
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_batch_v1_00",
+      "frames": 48,
+      "old_size": [
+        2496,
+        2142
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 20.4,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 1056.2,
+      "new_png_kib": 897.9,
+      "area_reduction_pct": 60.8,
+      "png_reduction_pct": 15.0,
+      "opaque_pct": 83.8
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_batch_v1_01",
+      "frames": 47,
+      "old_size": [
+        2496,
+        2142
+      ],
+      "new_size": [
+        512,
+        4096
+      ],
+      "old_rgba_mib": 20.4,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 1080.6,
+      "new_png_kib": 867.2,
+      "area_reduction_pct": 60.8,
+      "png_reduction_pct": 19.7,
+      "opaque_pct": 75.9
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_batch_v1_02",
+      "frames": 48,
+      "old_size": [
+        2496,
+        2142
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 20.4,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 993.1,
+      "new_png_kib": 846.1,
+      "area_reduction_pct": 60.8,
+      "png_reduction_pct": 14.8,
+      "opaque_pct": 75.7
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_batch_v1_03",
+      "frames": 45,
+      "old_size": [
+        2496,
+        2142
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 20.4,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 932.1,
+      "new_png_kib": 800.6,
+      "area_reduction_pct": 60.8,
+      "png_reduction_pct": 14.1,
+      "opaque_pct": 70.8
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_batch_v1_04",
+      "frames": 43,
+      "old_size": [
+        2496,
+        2142
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 20.4,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 918.1,
+      "new_png_kib": 780.6,
+      "area_reduction_pct": 60.8,
+      "png_reduction_pct": 15.0,
+      "opaque_pct": 65.5
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_batch_v1_05",
+      "frames": 48,
+      "old_size": [
+        2496,
+        2142
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 20.4,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 1022.8,
+      "new_png_kib": 877.0,
+      "area_reduction_pct": 60.8,
+      "png_reduction_pct": 14.3,
+      "opaque_pct": 75.1
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_batch_v1_06",
+      "frames": 48,
+      "old_size": [
+        2496,
+        2142
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 20.4,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 1032.9,
+      "new_png_kib": 885.2,
+      "area_reduction_pct": 60.8,
+      "png_reduction_pct": 14.3,
+      "opaque_pct": 77.1
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_batch_v1_07",
+      "frames": 48,
+      "old_size": [
+        2496,
+        2142
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 20.4,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 1022.0,
+      "new_png_kib": 879.6,
+      "area_reduction_pct": 60.8,
+      "png_reduction_pct": 13.9,
+      "opaque_pct": 79.4
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_batch_v1_08",
+      "frames": 19,
+      "old_size": [
+        2496,
+        1071
+      ],
+      "new_size": [
+        1024,
+        1024
+      ],
+      "old_rgba_mib": 10.2,
+      "new_rgba_mib": 4.0,
+      "old_png_kib": 430.8,
+      "new_png_kib": 375.6,
+      "area_reduction_pct": 60.8,
+      "png_reduction_pct": 12.8,
+      "opaque_pct": 63.2
+    },
+    {
+      "folder": "compacta-profiles-v1",
+      "name": "compacta_pilot_v1",
+      "frames": 8,
+      "old_size": [
+        1176,
+        616
+      ],
+      "new_size": [
+        512,
+        1024
+      ],
+      "old_rgba_mib": 2.76,
+      "new_rgba_mib": 2.0,
+      "old_png_kib": 164.7,
+      "new_png_kib": 147.5,
+      "area_reduction_pct": 27.6,
+      "png_reduction_pct": 10.5,
+      "opaque_pct": 55.1
+    },
+    {
+      "folder": "compacta-matched-v3",
+      "name": "compacta_match_v3_angle_q0",
+      "frames": 49,
+      "old_size": [
+        2272,
+        2324
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 20.14,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 963.1,
+      "new_png_kib": 814.9,
+      "area_reduction_pct": 60.3,
+      "png_reduction_pct": 15.4,
+      "opaque_pct": 71.7
+    },
+    {
+      "folder": "compacta-matched-v3",
+      "name": "compacta_match_v3_angle_q1",
+      "frames": 32,
+      "old_size": [
+        2272,
+        1328
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 11.51,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 619.3,
+      "new_png_kib": 592.7,
+      "area_reduction_pct": 30.5,
+      "png_reduction_pct": 4.3,
+      "opaque_pct": 49.5
+    },
+    {
+      "folder": "compacta-matched-v3",
+      "name": "compacta_match_v3_angle_q2",
+      "frames": 53,
+      "old_size": [
+        2272,
+        2324
+      ],
+      "new_size": [
+        1024,
+        2048
+      ],
+      "old_rgba_mib": 20.14,
+      "new_rgba_mib": 8.0,
+      "old_png_kib": 1158.1,
+      "new_png_kib": 917.4,
+      "area_reduction_pct": 60.3,
+      "png_reduction_pct": 20.8,
+      "opaque_pct": 81.3
+    },
+    {
+      "folder": "compacta-matched-v3",
+      "name": "compacta_match_v3_angle_q3",
+      "frames": 25,
+      "old_size": [
+        2272,
+        1328
+      ],
+      "new_size": [
+        512,
+        2048
+      ],
+      "old_rgba_mib": 11.51,
+      "new_rgba_mib": 4.0,
+      "old_png_kib": 545.2,
+      "new_png_kib": 432.5,
+      "area_reduction_pct": 65.2,
+      "png_reduction_pct": 20.7,
+      "opaque_pct": 78.4
+    }
+  ]
+}
