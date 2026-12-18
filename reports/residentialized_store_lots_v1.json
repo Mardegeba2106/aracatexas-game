@@ -1,0 +1,589 @@
+{
+  "schema": "aracatexas.store-lot-residential-migration",
+  "version": 1,
+  "changed_lots": 63,
+  "valid_house_specs_before": 1424,
+  "model_counts": {
+    "geminada_lote_estreito": 19,
+    "popular_compacta": 25,
+    "popular_varanda": 8,
+    "tradicional_varanda": 3,
+    "casa_ampla_varanda": 1,
+    "sobrado_popular": 2,
+    "terrea_contemporanea": 5
+  },
+  "lot_ids": [
+    "lot_02309ff66963_b",
+    "lot_0306191bcf67_b",
+    "lot_0e88a70fe03e_b",
+    "lot_0e92f06a7553_a",
+    "lot_0e94806f726f_a",
+    "lot_1385639e459b_b",
+    "lot_15e5004a5bf5_a",
+    "lot_1c95862fc27c",
+    "lot_1e6ea30442ac_a",
+    "lot_260988b528b0_b",
+    "lot_2adc73a48295_a",
+    "lot_32cea3b7b855_b",
+    "lot_34f1525b3d55_a",
+    "lot_3c9392214463_a",
+    "lot_3dd152a01065_b",
+    "lot_3def6f09dd1b_b",
+    "lot_3e5c6a4a7d4b_a",
+    "lot_467535bd8c7f_b",
+    "lot_47ccfeca59c2_a",
+    "lot_49b6a2a2cda2_a",
+    "lot_4b3c521b8b01_a",
+    "lot_516516b9dae8_a",
+    "lot_58cb27e786ee_a",
+    "lot_592d1dc480d1_a",
+    "lot_608b498e6554_b",
+    "lot_6431559a4313_a",
+    "lot_683087e538a0_b",
+    "lot_6c219e30587c_b",
+    "lot_6d84ae84a9b6_b",
+    "lot_700a06cfefb7",
+    "lot_7b83bde31c33_b",
+    "lot_7f815b6c5f8a_b",
+    "lot_803a999fd4c9_a",
+    "lot_85380f578f6d_b",
+    "lot_8a737d7a994f_b",
+    "lot_8e6fdc22bc10_b",
+    "lot_9151c85e1f65_a",
+    "lot_92b2746cee33_a",
+    "lot_94bc3365d78e_a",
+    "lot_9c700fef799f_a",
+    "lot_9ce644d7ab2c_b",
+    "lot_ae0a8ed621a7_a",
+    "lot_af9eee37b436_b",
+    "lot_b09291c323b8_b",
+    "lot_b226e8103567_a",
+    "lot_b9457722f17a_a",
+    "lot_b9a4b92b48c9",
+    "lot_c0468a234d7c_a",
+    "lot_c39d3f78ef4a_a",
+    "lot_ce1917d74189_a",
+    "lot_d2cfd1890f85_b",
+    "lot_d36450c2ab36_a",
+    "lot_d4ced9b3f213_b",
+    "lot_d9926fa14b12",
+    "lot_dd4a00947fe4_b",
+    "lot_dfe87c0a20eb_a",
+    "lot_e35395321b09",
+    "lot_e6ecc6a0270c_a",
+    "lot_ea21324ef844_a",
+    "lot_ee03fdd5b1f0_a",
+    "lot_f8101ef8d4b9_b",
+    "lot_fb553b27330e_a",
+    "lot_ffc054d51f10_a"
+  ],
+  "lot_details": [
+    {
+      "id": "lot_0306191bcf67_b",
+      "lotKey": "lot_0306191bcf67_b:0",
+      "blockId": "blk_feffc9451cd0",
+      "areaM2": 564.6,
+      "modelId": "geminada_lote_estreito",
+      "seed": 3653910642
+    },
+    {
+      "id": "lot_ae0a8ed621a7_a",
+      "lotKey": "lot_ae0a8ed621a7_a:0",
+      "blockId": "blk_dd744052da37",
+      "areaM2": 461.4,
+      "modelId": "popular_compacta",
+      "seed": 1142593290
+    },
+    {
+      "id": "lot_e6ecc6a0270c_a",
+      "lotKey": "lot_e6ecc6a0270c_a:0",
+      "blockId": "blk_edae195ed4ae",
+      "areaM2": 257.4,
+      "modelId": "popular_compacta",
+      "seed": 2206875450
+    },
+    {
+      "id": "lot_516516b9dae8_a",
+      "lotKey": "lot_516516b9dae8_a:0",
+      "blockId": "blk_13823fd1b232",
+      "areaM2": 637,
+      "modelId": "popular_varanda",
+      "seed": 2139897132
+    },
+    {
+      "id": "lot_9151c85e1f65_a",
+      "lotKey": "lot_9151c85e1f65_a:0",
+      "blockId": "blk_13823fd1b232",
+      "areaM2": 397.2,
+      "modelId": "popular_compacta",
+      "seed": 2079553128
+    },
+    {
+      "id": "lot_c39d3f78ef4a_a",
+      "lotKey": "lot_c39d3f78ef4a_a:0",
+      "blockId": "blk_13823fd1b232",
+      "areaM2": 417.4,
+      "modelId": "popular_compacta",
+      "seed": 1440670650
+    },
+    {
+      "id": "lot_700a06cfefb7",
+      "lotKey": "lot_700a06cfefb7:0",
+      "blockId": "blk_21bb3637577e",
+      "areaM2": 1188.8,
+      "modelId": "geminada_lote_estreito",
+      "seed": 2360734044
+    },
+    {
+      "id": "lot_1e6ea30442ac_a",
+      "lotKey": "lot_1e6ea30442ac_a:0",
+      "blockId": "blk_dc1bc499c72f",
+      "areaM2": 304.9,
+      "modelId": "geminada_lote_estreito",
+      "seed": 371364846
+    },
+    {
+      "id": "lot_e35395321b09",
+      "lotKey": "lot_e35395321b09:0",
+      "blockId": "blk_c71830335559",
+      "areaM2": 408.8,
+      "modelId": "popular_compacta",
+      "seed": 2300118036
+    },
+    {
+      "id": "lot_1c95862fc27c",
+      "lotKey": "lot_1c95862fc27c:0",
+      "blockId": "blk_c71830335559",
+      "areaM2": 317.1,
+      "modelId": "popular_compacta",
+      "seed": 3810817680
+    },
+    {
+      "id": "lot_0e94806f726f_a",
+      "lotKey": "lot_0e94806f726f_a:0",
+      "blockId": "blk_239c6dbe5cad",
+      "areaM2": 572.7,
+      "modelId": "popular_varanda",
+      "seed": 65774688
+    },
+    {
+      "id": "lot_3dd152a01065_b",
+      "lotKey": "lot_3dd152a01065_b:0",
+      "blockId": "blk_239c6dbe5cad",
+      "areaM2": 433.5,
+      "modelId": "geminada_lote_estreito",
+      "seed": 867120996
+    },
+    {
+      "id": "lot_15e5004a5bf5_a",
+      "lotKey": "lot_15e5004a5bf5_a:0",
+      "blockId": "blk_9363e3647de4",
+      "areaM2": 1047.9,
+      "modelId": "tradicional_varanda",
+      "seed": 710074530
+    },
+    {
+      "id": "lot_6431559a4313_a",
+      "lotKey": "lot_6431559a4313_a:0",
+      "blockId": "blk_9363e3647de4",
+      "areaM2": 1357.2,
+      "modelId": "popular_varanda",
+      "seed": 3457556736
+    },
+    {
+      "id": "lot_608b498e6554_b",
+      "lotKey": "lot_608b498e6554_b:0",
+      "blockId": "blk_9363e3647de4",
+      "areaM2": 1243.4,
+      "modelId": "casa_ampla_varanda",
+      "seed": 1451861454
+    },
+    {
+      "id": "lot_683087e538a0_b",
+      "lotKey": "lot_683087e538a0_b:0",
+      "blockId": "blk_615586b3734f",
+      "areaM2": 311.7,
+      "modelId": "sobrado_popular",
+      "seed": 1572209730
+    },
+    {
+      "id": "lot_b9457722f17a_a",
+      "lotKey": "lot_b9457722f17a_a:0",
+      "blockId": "blk_615586b3734f",
+      "areaM2": 418.3,
+      "modelId": "geminada_lote_estreito",
+      "seed": 700919454
+    },
+    {
+      "id": "lot_94bc3365d78e_a",
+      "lotKey": "lot_94bc3365d78e_a:0",
+      "blockId": "blk_615586b3734f",
+      "areaM2": 460,
+      "modelId": "terrea_contemporanea",
+      "seed": 431046024
+    },
+    {
+      "id": "lot_85380f578f6d_b",
+      "lotKey": "lot_85380f578f6d_b:0",
+      "blockId": "blk_615586b3734f",
+      "areaM2": 284.2,
+      "modelId": "geminada_lote_estreito",
+      "seed": 3337263540
+    },
+    {
+      "id": "lot_f8101ef8d4b9_b",
+      "lotKey": "lot_f8101ef8d4b9_b:0",
+      "blockId": "blk_0758b093e86f",
+      "areaM2": 632.5,
+      "modelId": "geminada_lote_estreito",
+      "seed": 1417231236
+    },
+    {
+      "id": "lot_32cea3b7b855_b",
+      "lotKey": "lot_32cea3b7b855_b:0",
+      "blockId": "blk_0758b093e86f",
+      "areaM2": 586.6,
+      "modelId": "tradicional_varanda",
+      "seed": 2207016
+    },
+    {
+      "id": "lot_803a999fd4c9_a",
+      "lotKey": "lot_803a999fd4c9_a:0",
+      "blockId": "blk_0758b093e86f",
+      "areaM2": 528.4,
+      "modelId": "popular_compacta",
+      "seed": 4067263530
+    },
+    {
+      "id": "lot_8a737d7a994f_b",
+      "lotKey": "lot_8a737d7a994f_b:0",
+      "blockId": "blk_d54663f3a64c",
+      "areaM2": 403.3,
+      "modelId": "popular_compacta",
+      "seed": 1169519184
+    },
+    {
+      "id": "lot_b09291c323b8_b",
+      "lotKey": "lot_b09291c323b8_b:0",
+      "blockId": "blk_d54663f3a64c",
+      "areaM2": 548.9,
+      "modelId": "tradicional_varanda",
+      "seed": 2321986230
+    },
+    {
+      "id": "lot_0e88a70fe03e_b",
+      "lotKey": "lot_0e88a70fe03e_b:0",
+      "blockId": "blk_d54663f3a64c",
+      "areaM2": 463.7,
+      "modelId": "popular_compacta",
+      "seed": 1206198510
+    },
+    {
+      "id": "lot_dfe87c0a20eb_a",
+      "lotKey": "lot_dfe87c0a20eb_a:0",
+      "blockId": "blk_d54663f3a64c",
+      "areaM2": 411,
+      "modelId": "geminada_lote_estreito",
+      "seed": 804416160
+    },
+    {
+      "id": "lot_b226e8103567_a",
+      "lotKey": "lot_b226e8103567_a:0",
+      "blockId": "blk_8a9fbfab0b97",
+      "areaM2": 635.5,
+      "modelId": "terrea_contemporanea",
+      "seed": 1629823524
+    },
+    {
+      "id": "lot_d2cfd1890f85_b",
+      "lotKey": "lot_d2cfd1890f85_b:0",
+      "blockId": "blk_8a9fbfab0b97",
+      "areaM2": 401.6,
+      "modelId": "popular_compacta",
+      "seed": 3200162820
+    },
+    {
+      "id": "lot_3c9392214463_a",
+      "lotKey": "lot_3c9392214463_a:0",
+      "blockId": "blk_8a9fbfab0b97",
+      "areaM2": 599.6,
+      "modelId": "geminada_lote_estreito",
+      "seed": 1444596216
+    },
+    {
+      "id": "lot_ee03fdd5b1f0_a",
+      "lotKey": "lot_ee03fdd5b1f0_a:0",
+      "blockId": "blk_368fef948bff",
+      "areaM2": 495.3,
+      "modelId": "popular_varanda",
+      "seed": 2107660170
+    },
+    {
+      "id": "lot_dd4a00947fe4_b",
+      "lotKey": "lot_dd4a00947fe4_b:0",
+      "blockId": "blk_e4669422be51",
+      "areaM2": 560.2,
+      "modelId": "popular_varanda",
+      "seed": 1763928504
+    },
+    {
+      "id": "lot_ea21324ef844_a",
+      "lotKey": "lot_ea21324ef844_a:0",
+      "blockId": "blk_e4669422be51",
+      "areaM2": 665.5,
+      "modelId": "popular_compacta",
+      "seed": 204271500
+    },
+    {
+      "id": "lot_fb553b27330e_a",
+      "lotKey": "lot_fb553b27330e_a:0",
+      "blockId": "blk_a6db255f34cc",
+      "areaM2": 448,
+      "modelId": "popular_varanda",
+      "seed": 4265146146
+    },
+    {
+      "id": "lot_0e92f06a7553_a",
+      "lotKey": "lot_0e92f06a7553_a:0",
+      "blockId": "blk_a6db255f34cc",
+      "areaM2": 389.9,
+      "modelId": "popular_compacta",
+      "seed": 3161663880
+    },
+    {
+      "id": "lot_d36450c2ab36_a",
+      "lotKey": "lot_d36450c2ab36_a:0",
+      "blockId": "blk_98e66339df54",
+      "areaM2": 316,
+      "modelId": "geminada_lote_estreito",
+      "seed": 4172409666
+    },
+    {
+      "id": "lot_58cb27e786ee_a",
+      "lotKey": "lot_58cb27e786ee_a:0",
+      "blockId": "blk_e55776945133",
+      "areaM2": 411.1,
+      "modelId": "geminada_lote_estreito",
+      "seed": 1769342916
+    },
+    {
+      "id": "lot_3e5c6a4a7d4b_a",
+      "lotKey": "lot_3e5c6a4a7d4b_a:0",
+      "blockId": "blk_4fbe9692b8b7",
+      "areaM2": 383.6,
+      "modelId": "popular_compacta",
+      "seed": 1054197828
+    },
+    {
+      "id": "lot_49b6a2a2cda2_a",
+      "lotKey": "lot_49b6a2a2cda2_a:0",
+      "blockId": "blk_4fbe9692b8b7",
+      "areaM2": 443.8,
+      "modelId": "terrea_contemporanea",
+      "seed": 2351261988
+    },
+    {
+      "id": "lot_92b2746cee33_a",
+      "lotKey": "lot_92b2746cee33_a:0",
+      "blockId": "blk_be8c46a40dcc",
+      "areaM2": 680.7,
+      "modelId": "popular_varanda",
+      "seed": 3780118044
+    },
+    {
+      "id": "lot_ce1917d74189_a",
+      "lotKey": "lot_ce1917d74189_a:0",
+      "blockId": "blk_03ae54299e29",
+      "areaM2": 228,
+      "modelId": "popular_compacta",
+      "seed": 2368496952
+    },
+    {
+      "id": "lot_2adc73a48295_a",
+      "lotKey": "lot_2adc73a48295_a:0",
+      "blockId": "blk_d63dde160dd6",
+      "areaM2": 315.2,
+      "modelId": "popular_compacta",
+      "seed": 4123297620
+    },
+    {
+      "id": "lot_592d1dc480d1_a",
+      "lotKey": "lot_592d1dc480d1_a:0",
+      "blockId": "blk_d63dde160dd6",
+      "areaM2": 374.1,
+      "modelId": "popular_compacta",
+      "seed": 3334963962
+    },
+    {
+      "id": "lot_260988b528b0_b",
+      "lotKey": "lot_260988b528b0_b:0",
+      "blockId": "blk_d63dde160dd6",
+      "areaM2": 419.6,
+      "modelId": "geminada_lote_estreito",
+      "seed": 1087158900
+    },
+    {
+      "id": "lot_9c700fef799f_a",
+      "lotKey": "lot_9c700fef799f_a:0",
+      "blockId": "blk_b3034e0c786a",
+      "areaM2": 461.6,
+      "modelId": "terrea_contemporanea",
+      "seed": 322528278
+    },
+    {
+      "id": "lot_3def6f09dd1b_b",
+      "lotKey": "lot_3def6f09dd1b_b:0",
+      "blockId": "blk_b3034e0c786a",
+      "areaM2": 391.9,
+      "modelId": "geminada_lote_estreito",
+      "seed": 2000918730
+    },
+    {
+      "id": "lot_9ce644d7ab2c_b",
+      "lotKey": "lot_9ce644d7ab2c_b:0",
+      "blockId": "blk_a46a81c48368",
+      "areaM2": 493.6,
+      "modelId": "sobrado_popular",
+      "seed": 2125396296
+    },
+    {
+      "id": "lot_b9a4b92b48c9",
+      "lotKey": "lot_b9a4b92b48c9:0",
+      "blockId": "blk_cdbe4eea6505",
+      "areaM2": 331,
+      "modelId": "popular_compacta",
+      "seed": 862813398
+    },
+    {
+      "id": "lot_4b3c521b8b01_a",
+      "lotKey": "lot_4b3c521b8b01_a:0",
+      "blockId": "blk_b4de824b6600",
+      "areaM2": 356.8,
+      "modelId": "geminada_lote_estreito",
+      "seed": 1372940610
+    },
+    {
+      "id": "lot_6c219e30587c_b",
+      "lotKey": "lot_6c219e30587c_b:0",
+      "blockId": "blk_b4de824b6600",
+      "areaM2": 316.7,
+      "modelId": "popular_compacta",
+      "seed": 2325662106
+    },
+    {
+      "id": "lot_6d84ae84a9b6_b",
+      "lotKey": "lot_6d84ae84a9b6_b:0",
+      "blockId": "blk_b4de824b6600",
+      "areaM2": 500.9,
+      "modelId": "popular_compacta",
+      "seed": 4224040764
+    },
+    {
+      "id": "lot_467535bd8c7f_b",
+      "lotKey": "lot_467535bd8c7f_b:0",
+      "blockId": "blk_409af80ffe70",
+      "areaM2": 406.4,
+      "modelId": "popular_compacta",
+      "seed": 1267452714
+    },
+    {
+      "id": "lot_d4ced9b3f213_b",
+      "lotKey": "lot_d4ced9b3f213_b:0",
+      "blockId": "blk_409af80ffe70",
+      "areaM2": 406.9,
+      "modelId": "popular_compacta",
+      "seed": 1971831654
+    },
+    {
+      "id": "lot_7b83bde31c33_b",
+      "lotKey": "lot_7b83bde31c33_b:0",
+      "blockId": "blk_409af80ffe70",
+      "areaM2": 515.5,
+      "modelId": "geminada_lote_estreito",
+      "seed": 2486314698
+    },
+    {
+      "id": "lot_d9926fa14b12",
+      "lotKey": "lot_d9926fa14b12:0",
+      "blockId": "blk_3b6eb7c9e7ae",
+      "areaM2": 589.4,
+      "modelId": "popular_compacta",
+      "seed": 935808936
+    },
+    {
+      "id": "lot_47ccfeca59c2_a",
+      "lotKey": "lot_47ccfeca59c2_a:0",
+      "blockId": "blk_2b65c15a3d2a",
+      "areaM2": 620.4,
+      "modelId": "popular_compacta",
+      "seed": 1754942238
+    },
+    {
+      "id": "lot_af9eee37b436_b",
+      "lotKey": "lot_af9eee37b436_b:0",
+      "blockId": "blk_2b65c15a3d2a",
+      "areaM2": 620.8,
+      "modelId": "terrea_contemporanea",
+      "seed": 1726080732
+    },
+    {
+      "id": "lot_c0468a234d7c_a",
+      "lotKey": "lot_c0468a234d7c_a:0",
+      "blockId": "blk_2b65c15a3d2a",
+      "areaM2": 552.7,
+      "modelId": "geminada_lote_estreito",
+      "seed": 1934944548
+    },
+    {
+      "id": "lot_02309ff66963_b",
+      "lotKey": "lot_02309ff66963_b:0",
+      "blockId": "blk_aebddf54bb78",
+      "areaM2": 288.7,
+      "modelId": "geminada_lote_estreito",
+      "seed": 2527992498
+    },
+    {
+      "id": "lot_ffc054d51f10_a",
+      "lotKey": "lot_ffc054d51f10_a:0",
+      "blockId": "blk_aebddf54bb78",
+      "areaM2": 266.5,
+      "modelId": "popular_compacta",
+      "seed": 2903242212
+    },
+    {
+      "id": "lot_8e6fdc22bc10_b",
+      "lotKey": "lot_8e6fdc22bc10_b:0",
+      "blockId": "blk_06a512406b63",
+      "areaM2": 659.7,
+      "modelId": "popular_varanda",
+      "seed": 3605373126
+    },
+    {
+      "id": "lot_1385639e459b_b",
+      "lotKey": "lot_1385639e459b_b:0",
+      "blockId": "blk_06a512406b63",
+      "areaM2": 503.3,
+      "modelId": "geminada_lote_estreito",
+      "seed": 4238952960
+    },
+    {
+      "id": "lot_34f1525b3d55_a",
+      "lotKey": "lot_34f1525b3d55_a:0",
+      "blockId": "blk_0368786523c7",
+      "areaM2": 1432.5,
+      "modelId": "geminada_lote_estreito",
+      "seed": 2821958004
+    },
+    {
+      "id": "lot_7f815b6c5f8a_b",
+      "lotKey": "lot_7f815b6c5f8a_b:0",
+      "blockId": "blk_a354fbf6d9a5",
+      "areaM2": 625.5,
+      "modelId": "popular_compacta",
+      "seed": 2981286240
+    }
+  ],
+  "before_map_sha256": "f78e6a4d3c2d4776e66136006612a08c31bc05a10cdbe1dbea1c55f229e67e5a",
+  "after_map_sha256": "9de32627566fa078ddf55eed92ca3776bec6a045f21e9cb1a14b02f72282012f",
+  "note": "Only the 63 lots selected by the old mixed-zone storefront rule were changed. Block zones and all other mixed-use lots were preserved."
+}

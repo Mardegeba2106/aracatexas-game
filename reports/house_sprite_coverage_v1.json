@@ -4,57 +4,63 @@
   "verified_at": "2026-12-18",
   "house_specs_in_map": 1424,
   "residential": {
-    "total": 1361,
-    "updated_with_new_prerendered_sprites": 1361,
-    "coverage_percent": 100
+    "total": 1424,
+    "updated_with_new_prerendered_sprites": 1424,
+    "coverage_percent": 100.0
   },
   "mixed_use_commercial": {
-    "total": 63,
-    "legacy_commercial_sprites": 2,
-    "procedural_fallbacks": 61,
-    "note": "These lots intentionally follow the separate commercial-renderer branch and are not counted as residential houses."
+    "total_storefront_lots_remaining": 0,
+    "legacy_commercial_sprites": 0,
+    "procedural_commercial_fallbacks": 0,
+    "note": "All 63 former storefront lots were reclassified as residential. The remaining 801 mixed-use zone lots do not trigger the storefront rendering rule."
   },
   "sprite_sources": {
     "architecture_families_v1": {
       "families": 8,
       "map_matched_lots": 761,
-      "residential_runtime_lots": 729,
+      "residential_runtime_lots": 761,
       "unique_angle_frames": 242
     },
     "compacta_profiles_v1": {
       "profiles": 199,
       "map_matched_lots": 466,
-      "residential_runtime_lots": 441,
+      "residential_runtime_lots": 466,
       "rendered_frames": 428,
       "atlases": 14
     },
     "compacta_v3_refreshed": {
       "editable_blender_models": 22,
       "map_matched_lots": 197,
-      "residential_runtime_lots": 191,
+      "residential_runtime_lots": 197,
       "rendered_frames": 159,
       "atlases": 4
     }
   },
   "aggregate": {
-    "residential_new_sprite_lots": 1361,
+    "residential_new_sprite_lots": 1424,
     "total_house_renderer_specs": 1424,
-    "all_specs_new_generation_coverage_percent": 95.57584269662921
+    "all_specs_new_generation_coverage_percent": 100.0
   },
   "validation": {
     "compacta_profile_selector": "PASS",
     "compacta_v3_selector": "PASS",
     "architecture_family_selector": "PASS",
+    "store_lot_residentialization": "PASS",
     "house_spec_tests": "PASS",
     "house_face_tests": "PASS",
     "house_quad_tests": "PASS",
     "environment_asset_tests": "PASS",
-    "production_build": "PASS"
+    "production_build": "PASS",
+    "map_chunk_regeneration": "PASS",
+    "world_search_tests": "PASS",
+    "python_map_data_tests": "PASS"
   },
   "delivery": {
     "local_project_updated": true,
     "pushed_to_github": false,
-    "old_source_assets_deleted": false
+    "original_map_backup_saved": true,
+    "old_source_assets_deleted": false,
+    "github_pushed": false
   },
   "gable_roof_wall_fix": {
     "status": "PASS",
@@ -89,5 +95,12 @@
       "ridge_axis_v": "PASS"
     },
     "github_pushed": false
+  },
+  "residentialized_store_lots": {
+    "changed_lots": 63,
+    "chunk_copies_updated": 214,
+    "chunks_with_changed_lots": 167,
+    "map_chunk_count": 1604,
+    "test": "PASS"
   }
-}\n
+}

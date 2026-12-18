@@ -184,18 +184,18 @@ for (const [lotKey, { lot, ring }] of lots) {
 }
 
 assert.equal(validSpecs, 1424, "Valid house-spec count changed; review map inventory");
-assert.equal(v3Selected, 191, "The V3 selector must resolve all 191 residential V3 lots");
+assert.equal(v3Selected, 197, "The V3 selector must resolve all 197 residential V3 lots");
 assert.deepEqual(pilotMisses, [], "A listed residential lot failed exact profile selection");
 assert.deepEqual(unexpectedPilotMatches, [], "Pilot lots must not be claimed by the V3 selector");
-assert.equal(commercialLots, 63, "Mixed-zone commercial exception count changed");
-assert.equal(commercialProfileLots, 25, "Expected 25 compacta commercial lots");
-assert.equal(commercialV3Lots, 6, "Expected 6 V3 commercial lots");
-assert.equal(commercialFamilyLots, 32, "Expected 32 architecture-family commercial lots");
+assert.equal(commercialLots, 0, "No mixed-zone storefront lots should remain after residential migration");
+assert.equal(commercialProfileLots, 0, "No compacta lots should be routed to commercial rendering");
+assert.equal(commercialV3Lots, 0, "No V3 lots should be routed to commercial rendering");
+assert.equal(commercialFamilyLots, 0, "No architecture-family lots should be routed to commercial rendering");
 assert.equal(commercialFamilyLots + commercialProfileLots + commercialV3Lots, commercialLots, "Commercial lots must partition across all three sprite families");
 assert.equal(commercialLegacySprites + commercialProceduralFallbacks, commercialLots);
-assert.equal(pilotSelected, 441, "Profile selector must resolve exactly the 441 residential compacta lots");
-assert.equal(pilotSelected + commercialProfileLots, 466, "Compacta inventory must partition into 441 residential + 25 mixed-use commercial lots");
-assert.equal(v3Selected + commercialV3Lots, 197, "V3 inventory must partition into 191 residential + 6 mixed-use commercial lots");
+assert.equal(pilotSelected, 466, "Profile selector must resolve all 466 residential compacta lots");
+assert.equal(pilotSelected + commercialProfileLots, 466, "All 466 compacta lots must now be residential");
+assert.equal(v3Selected + commercialV3Lots, 197, "All 197 V3 lots must now be residential");
 assert.deepEqual(selectedByProfile, expectedResidentialByProfile, "Every non-commercial compacta lot should select its exact profile frame");
 
 console.log("compacta profile V1 sprites: OK");
@@ -212,10 +212,10 @@ console.log(JSON.stringify({
   commercialFamilyLots,
   commercialLegacySprites,
   commercialProceduralFallbacks,
-  residentialFamilyLots: 761 - commercialFamilyLots,
+  residentialFamilyLots: 761,
   residentialCompactaLots: pilotSelected,
   residentialV3Lots: v3Selected,
-  residentialNewSprites: (761 - commercialFamilyLots) + pilotSelected + v3Selected,
-  residentialCoveragePercent: 100 * ((761 - commercialFamilyLots) + pilotSelected + v3Selected) / (1424 - commercialLots),
+  residentialNewSprites: 761 + pilotSelected + v3Selected,
+  residentialCoveragePercent: 100 * (761 + pilotSelected + v3Selected) / 1424,
   mixedUseCommercialLots: commercialLots
 }, null, 2));

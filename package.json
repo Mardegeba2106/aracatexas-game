@@ -26,6 +26,7 @@
         "test:environment-assets": "node scripts/test_environment_assets.mjs",
         "test:compacta-match-v3": "node scripts/test_compacta_match_v3_sprites.mjs",
         "test:compacta-profile-v1": "node scripts/test_compacta_profile_v1_sprites.mjs",
+    "test:residential-store-lots": "node scripts/test_residentialized_store_lots.mjs",
         "analyze:sprite-eligibility": "node scripts/analyze_sprite_eligibility.mjs",
         "test:sidewalks:unified": "node scripts/test_sidewalks_unified.mjs",
         "test:architecture-family": "node scripts/test_architecture_family_sprites.mjs",
