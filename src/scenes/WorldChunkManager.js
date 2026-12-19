@@ -319,6 +319,33 @@ export default class WorldChunkManager {
       lines: (road.lines || []).map(line => line.map(point => toWorld(point, PPM)))
         .filter(line => line.length > 1)
     })).filter(road => road.lines.length);
+
+    // Rotatórias vêm dos dados como polígono com poucos pontos, em vários trechos.
+    // Ajusta um círculo por rotatória (centro e raio médios dos pontos) para o anel ser
+    // redesenhado como arco suave (ver snapRoundaboutLine).
+    this.roundaboutCircles = [];
+    this.roundaboutIds = new Set();
+    const ringGroups = new Map();
+    for (const road of mapData.roadIndex || []) {
+      if (road.junction !== "roundabout") continue;
+      this.roundaboutIds.add(road.id);
+      const key = road.name || String(road.id);
+      const points = ringGroups.get(key) || [];
+      for (const line of road.lines || []) {
+        for (const point of line) points.push(toWorld(point, PPM));
+      }
+      ringGroups.set(key, points);
+    }
+    for (const points of ringGroups.values()) {
+      if (points.length < 6) continue;
+      const cx = points.reduce((sum, p) => sum + p.x, 0) / points.length;
+      const cy = points.reduce((sum, p) => sum + p.y, 0) / points.length;
+      const radii = points.map(p => Math.hypot(p.x - cx, p.y - cy));
+      const radius = radii.reduce((sum, r) => sum + r, 0) / radii.length;
+      // Só aceita se os pontos formarem mesmo um círculo (até 15% de variação).
+      if (!(radius > 0) || Math.max(...radii.map(r => Math.abs(r - radius))) > radius * 0.15) continue;
+      this.roundaboutCircles.push({ x: cx, y: cy, radius });
+    }
     this.lotFrontageCache = new Map();
     this.lotWallEligibility = new Map();
     this.lotWallGeometryCache = new Map();
@@ -484,6 +511,45 @@ export default class WorldChunkManager {
     });
   }
 
+  // Encosta os pontos de um trecho de rotatória no círculo ajustado e preenche o arco
+  // entre pontos vizinhos com pontos extras (corda de ~14 px), tirando as facetas retas.
+  snapRoundaboutLine(line) {
+    const circles = this.roundaboutCircles;
+    if (!circles?.length || line.length < 2) return line;
+    const circleFor = p => {
+      let best = null, bestError = Infinity;
+      for (const circle of circles) {
+        const error = Math.abs(Math.hypot(p.x - circle.x, p.y - circle.y) - circle.radius);
+        if (error < bestError) { best = circle; bestError = error; }
+      }
+      return best && bestError <= best.radius * 0.2 ? best : null;
+    };
+    const out = [];
+    let prev = null; // { circle, angle }
+    for (const point of line) {
+      const circle = circleFor(point);
+      if (!circle) { out.push(point); prev = null; continue; }
+      const angle = Math.atan2(point.y - circle.y, point.x - circle.x);
+      if (prev && prev.circle === circle) {
+        let delta = angle - prev.angle;
+        while (delta > Math.PI) delta -= Math.PI * 2;
+        while (delta < -Math.PI) delta += Math.PI * 2;
+        if (Math.abs(delta) < 2.0) {
+          const steps = Math.ceil(Math.abs(delta) * circle.radius / 14);
+          for (let s = 1; s < steps; s++) {
+            const a = prev.angle + delta * (s / steps);
+            out.push({ x: circle.x + Math.cos(a) * circle.radius,
+                       y: circle.y + Math.sin(a) * circle.radius });
+          }
+        }
+      }
+      out.push({ x: circle.x + Math.cos(angle) * circle.radius,
+                 y: circle.y + Math.sin(angle) * circle.radius });
+      prev = { circle, angle };
+    }
+    return out;
+  }
+
   normalizeRecord(raw, rect = null, chunkKey = "") {
     const record = {
       blocks: [], lots: [], roads: [], buildings: [],
@@ -524,7 +590,9 @@ export default class WorldChunkManager {
     }
 
     for (const road of raw.roads || []) {
+      const isRoundaboutRing = road.junction === "roundabout" || this.roundaboutIds?.has(road.id);
       const lines = (road.lines || []).map(line => line.map(point => toWorld(point, PPM)))
+        .map(line => isRoundaboutRing ? this.snapRoundaboutLine(line) : line)
         .filter(line => line.length > 1);
       if (!lines.length) continue;
       const item = {
@@ -1771,8 +1839,35 @@ export default class WorldChunkManager {
     }
   }
 
+  // Junta redonda nos vértices INTERNOS da via (curvas) e nas pontas que encontram a
+  // ponta de OUTRA via (esquinas feitas de dois trechos; ver roundEndKeys em drawRoads).
+  // Pontas livres e encontros em T continuam retos. Anéis fechados (rotatórias)
+  // recebem junta também na emenda.
+  fillLineJoints(graphics, line, radius, rect = null) {
+    if (!line || line.length < 2) return;
+    const first = line[0], last = line[line.length - 1];
+    const closed = line.length > 2 && first.x === last.x && first.y === last.y;
+    const indices = [];
+    for (let i = 1; i <= line.length - 2; i++) indices.push(i);
+    if (closed) {
+      indices.push(0);
+    } else {
+      const keyOf = p => Math.round(p.x) + "," + Math.round(p.y);
+      const shared = this.roundEndKeys;
+      if (shared?.has(keyOf(first))) indices.push(0);
+      if (shared?.has(keyOf(last))) indices.push(line.length - 1);
+    }
+    for (const i of indices) {
+      const p = line[i];
+      if (rect && (p.x < rect.minX || p.x > rect.maxX ||
+          p.y < rect.minY || p.y > rect.maxY)) continue;
+      graphics.fillCircle(p.x, p.y, radius);
+    }
+  }
+
   drawRoadStroke(graphics, line, rect, width, color, alpha) {
     graphics.lineStyle(width, color, alpha);
+    graphics.fillStyle(color, alpha);
     for (let i = 0; i < line.length - 1; i++) {
       const segment = clipSegment(line[i], line[i + 1], rect);
       if (!segment) continue;
@@ -1781,6 +1876,7 @@ export default class WorldChunkManager {
       graphics.lineTo(segment[1].x, segment[1].y);
       graphics.strokePath();
     }
+    this.fillLineJoints(graphics, line, width / 2, rect);
   }
 
   getSidewalkWidthMeters(road) {
@@ -1815,45 +1911,78 @@ export default class WorldChunkManager {
   drawSidewalkStrips(chunk, rect, roadside) {
     const textureKey = "v4-surface-sidewalk";
     const expandedSurface = this.scene.textures.exists("exp-superficies");
-    if (expandedSurface || this.scene.textures.exists(textureKey)) {
-      for (const entry of roadside) {
-        const expandedRect = {
-          minX: rect.minX - 8,
-          minY: rect.minY - 8,
-          maxX: rect.maxX + 8,
-          maxY: rect.maxY + 8
-        };
-        for (const line of entry.item.lines) {
-          for (let i = 0; i < line.length - 1; i++) {
-            const segment = clipSegment(line[i], line[i + 1], expandedRect);
-            if (!segment) continue;
-            const [a, b] = segment;
-            const dx = b.x - a.x;
-            const dy = b.y - a.y;
-            const length = Math.hypot(dx, dy);
-            if (length < 1) continue;
-            const sidewalkTexture = expandedSurface
-              ? this.scene.add.tileSprite(
-                  (a.x + b.x) / 2, (a.y + b.y) / 2,
-                  length + 16, entry.totalWidth,
-                  "exp-superficies", "calcada_concreto"
-                )
-              : this.scene.add.tileSprite(
-                  (a.x + b.x) / 2, (a.y + b.y) / 2,
-                  length + 16, entry.totalWidth, textureKey
-                );
-            sidewalkTexture.setOrigin(0.5)
-              .setRotation(Math.atan2(dy, dx)).setDepth(-2);
-            sidewalkTexture.setTileScale(expandedSurface ? 1 : 0.5, expandedSurface ? 1 : 0.5);
-            this.addWorldObject(chunk, sidewalkTexture);
-          }
+    if (!expandedSurface && !this.scene.textures.exists(textureKey)) return;
+
+    // A faixa de calçada se estende totalWidth/2 para os lados do eixo da rua; a
+    // textura precisa cobrir essa largura além do chunk, senão sobra só o meio-fio cinza.
+    const margin = 8 + Math.max(0, ...roadside.map(entry => entry.totalWidth / 2));
+    const expandedRect = {
+      minX: rect.minX - margin,
+      minY: rect.minY - margin,
+      maxX: rect.maxX + margin,
+      maxY: rect.maxY + margin
+    };
+
+    // Máscara contínua: cada trecho da rua é traçado com a largura total da calçada.
+    // Junta redonda só nas curvas e esquinas (ver fillLineJoints); pontas ficam retas.
+    const maskGraphics = this.scene.add.graphics();
+    maskGraphics.fillStyle(0xffffff, 1);
+    for (const entry of roadside) {
+      maskGraphics.lineStyle(entry.totalWidth, 0xffffff, 1);
+      for (const line of entry.item.lines) {
+        for (let i = 0; i < line.length - 1; i++) {
+          const segment = clipSegment(line[i], line[i + 1], expandedRect);
+          if (!segment) continue;
+          const [a, b] = segment;
+          maskGraphics.beginPath();
+          maskGraphics.moveTo(a.x, a.y);
+          maskGraphics.lineTo(b.x, b.y);
+          maskGraphics.strokePath();
         }
+        this.fillLineJoints(maskGraphics, line, entry.totalWidth / 2, expandedRect);
       }
     }
+    maskGraphics.setVisible(false);
+    const sidewalkMask = maskGraphics.createGeometryMask();
+    this.addWorldObject(chunk, maskGraphics);
+
+    // Textura alinhada ao mundo (mesma tilePosition em todos os chunks) para não
+    // haver emenda visível entre chunks.
+    const sidewalk = expandedSurface
+      ? this.scene.add.tileSprite(
+          expandedRect.minX, expandedRect.minY,
+          this.chunkSize + margin * 2 + 1, this.chunkSize + margin * 2 + 1,
+          "exp-superficies", "calcada_concreto"
+        )
+      : this.scene.add.tileSprite(
+          expandedRect.minX, expandedRect.minY,
+          this.chunkSize + margin * 2 + 1, this.chunkSize + margin * 2 + 1,
+          textureKey
+        );
+    sidewalk.setOrigin(0).setDepth(-2).setMask(sidewalkMask);
+    sidewalk.setTileScale(expandedSurface ? 1 : 0.5, expandedSurface ? 1 : 0.5);
+    sidewalk.setTilePosition(expandedRect.minX, expandedRect.minY);
+    this.addWorldObject(chunk, sidewalk);
   }
 
   drawRoads(chunk, record, rect) {
     if (!record.roads.length) return;
+
+    // Pontas de via que coincidem com a ponta de outra via (esquinas/curvas feitas de
+    // dois trechos) ganham junta redonda; ver fillLineJoints.
+    const endCount = new Map();
+    for (const item of record.roads) {
+      for (const line of item.lines) {
+        if (line.length < 2) continue;
+        for (const p of [line[0], line[line.length - 1]]) {
+          const key = Math.round(p.x) + "," + Math.round(p.y);
+          endCount.set(key, (endCount.get(key) || 0) + 1);
+        }
+      }
+    }
+    this.roundEndKeys = new Set(
+      [...endCount].filter(([, count]) => count >= 2).map(([key]) => key)
+    );
 
     const roadside = [];
     for (const item of record.roads) {
@@ -1897,12 +2026,15 @@ export default class WorldChunkManager {
       for (const item of record.roads) {
         const width = (item.feature.width_m || 7) * PPM;
         roadMaskGraphics.lineStyle(width, 0xffffff, 1);
+        roadMaskGraphics.fillStyle(0xffffff, 1);
         for (const line of item.lines) {
           if (line.length < 2) continue;
           roadMaskGraphics.beginPath();
           roadMaskGraphics.moveTo(line[0].x, line[0].y);
           for (let i = 1; i < line.length; i++) roadMaskGraphics.lineTo(line[i].x, line[i].y);
           roadMaskGraphics.strokePath();
+          // Junta redonda só nos vértices internos e esquinas (nunca nas pontas livres).
+          this.fillLineJoints(roadMaskGraphics, line, width / 2);
         }
       }
       roadMaskGraphics.setVisible(false);
@@ -1917,6 +2049,11 @@ export default class WorldChunkManager {
       this.addWorldObject(chunk, asphalt);
     }
 
+    // Bordas claras numa camada ABAIXO do asfalto (acima da calçada): só aparecem no
+    // contorno externo das vias, nunca como linha/arco dentro do asfalto nos encontros.
+    const rimGraphics = this.addWorldObject(
+      chunk, this.scene.add.graphics().setDepth(-1.5)
+    );
     const g = this.addWorldObject(
       chunk, this.scene.add.graphics().setDepth(useAsphaltTexture ? 1 : 0)
     );
@@ -1932,7 +2069,7 @@ export default class WorldChunkManager {
       };
 
       for (const line of item.lines) {
-        this.drawRoadStroke(g, line, roadRect, width + 9, 0x8c977e, 0.92);
+        this.drawRoadStroke(rimGraphics, line, roadRect, width + 9, 0x8c977e, 0.92);
         this.drawRoadStroke(g, line, roadRect, width + 3, 0x39423e, 1);
         if (!useAsphaltTexture) this.drawRoadStroke(g, line, roadRect, width, 0x515753, 1);
 
