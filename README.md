@@ -2,6 +2,8 @@
 
 Protótipo top-down em Phaser 3, JavaScript e Vite. O mapa é preparado a partir dos dados originais do Knoxify e do cache do OpenStreetMap; este projeto não altera a pasta Knoxify.
 
+> **Direção e planejamento:** consulte o [Documento Mestre do Araçatexas](docs/MASTER_DOCUMENT.md), criado em 19/12/2026 após uma análise do repositório. Ele reúne a visão do jogo, o estado identificado, os riscos, as fases propostas e o processo de desenvolvimento. É uma referência de produto e gestão; a documentação técnica específica continua nos arquivos próprios.
+
 ## Estado da entrega
 
 - Código do jogo, controles, minimapa, sprites e tiles pixel-art estão incluídos.
