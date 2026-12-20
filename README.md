@@ -158,3 +158,7 @@ e o cache em:
 `/ARAÇATEXAS ARQUIVOS/Knoxify/knoxify-master/output/_cache/overpass/`
 
 Nenhum arquivo original do Knoxify é sobrescrito pelo conversor.
+
+## Documentação técnica de desempenho
+
+O histórico de otimizações de chunks e renderização, benchmarks, testes e limitações está no [Registro técnico de otimização da renderização](docs/RENDERING_OPTIMIZATION_LOG.md).

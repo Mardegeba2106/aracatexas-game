@@ -445,3 +445,7 @@ Este documento deve ser atualizado quando houver:
 Não é necessário atualizar este documento a cada pequeno commit. Para alterações cotidianas, usar a documentação técnica e o resumo de estado. O Documento Mestre deve permanecer como referência de direção, não como diário de cada linha de código.
 
 **Regra final:** manter sempre clara a diferença entre visão, planejado, em desenvolvimento, implementado e validado.
+
+## 12. Referência técnica complementar
+
+O histórico detalhado de otimizações de renderização, descarte visual, limites de chunks, benchmarks e testes executados está em [Registro técnico de otimização da renderização](RENDERING_OPTIMIZATION_LOG.md). Este registro técnico deve ser atualizado em marcos de desempenho; o Documento Mestre permanece como referência de direção e gestão.

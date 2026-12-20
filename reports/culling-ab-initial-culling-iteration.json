@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-20T15:23:12.306Z",
+  "env": "Chrome headless SwiftShader 1280x720; current working tree; F6; 3.5s warmup + 8s samples; alternating A/B twice",
+  "results": [
+    {
+      "zoom": 0.42,
+      "cull": true,
+      "round": 1,
+      "n": 16,
+      "fps": 46.3,
+      "frameMs": 21.6,
+      "actualFps": 45.46,
+      "loaded": 54,
+      "visible": 28,
+      "culled": 22,
+      "objects": 831
+    },
+    {
+      "zoom": 0.42,
+      "cull": false,
+      "round": 1,
+      "n": 16,
+      "fps": 28.85,
+      "frameMs": 34.67,
+      "actualFps": 29.58,
+      "loaded": 54,
+      "visible": 28,
+      "culled": 0,
+      "objects": 831
+    },
+    {
+      "zoom": 0.42,
+      "cull": false,
+      "round": 2,
+      "n": 16,
+      "fps": 30.04,
+      "frameMs": 33.29,
+      "actualFps": 30.05,
+      "loaded": 54,
+      "visible": 28,
+      "culled": 0,
+      "objects": 831
+    },
+    {
+      "zoom": 0.42,
+      "cull": true,
+      "round": 2,
+      "n": 16,
+      "fps": 42.86,
+      "frameMs": 23.33,
+      "actualFps": 42.95,
+      "loaded": 54,
+      "visible": 28,
+      "culled": 22,
+      "objects": 831
+    },
+    {
+      "zoom": 0.25,
+      "cull": true,
+      "round": 1,
+      "n": 16,
+      "fps": 20.69,
+      "frameMs": 48.34,
+      "actualFps": 24.39,
+      "loaded": 104,
+      "visible": 66,
+      "culled": 31,
+      "objects": 1529
+    },
+    {
+      "zoom": 0.25,
+      "cull": false,
+      "round": 1,
+      "n": 16,
+      "fps": 16.31,
+      "frameMs": 61.3,
+      "actualFps": 16.03,
+      "loaded": 104,
+      "visible": 66,
+      "culled": 0,
+      "objects": 1529
+    },
+    {
+      "zoom": 0.25,
+      "cull": false,
+      "round": 2,
+      "n": 16,
+      "fps": 16,
+      "frameMs": 62.52,
+      "actualFps": 16.39,
+      "loaded": 104,
+      "visible": 66,
+      "culled": 0,
+      "objects": 1529
+    },
+    {
+      "zoom": 0.25,
+      "cull": true,
+      "round": 2,
+      "n": 16,
+      "fps": 19.33,
+      "frameMs": 51.75,
+      "actualFps": 20.04,
+      "loaded": 104,
+      "visible": 66,
+      "culled": 31,
+      "objects": 1529
+    }
+  ],
+  "summary": [
+    {
+      "zoom": 0.42,
+      "culling": "on",
+      "rounds": 2,
+      "fpsMedianAverage": 44.58,
+      "frameMsAverage": 22.46,
+      "culledChunks": 22,
+      "objects": 831
+    },
+    {
+      "zoom": 0.42,
+      "culling": "off",
+      "rounds": 2,
+      "fpsMedianAverage": 29.45,
+      "frameMsAverage": 33.98,
+      "culledChunks": 0,
+      "objects": 831
+    },
+    {
+      "zoom": 0.25,
+      "culling": "on",
+      "rounds": 2,
+      "fpsMedianAverage": 20.01,
+      "frameMsAverage": 50.05,
+      "culledChunks": 31,
+      "objects": 1529
+    },
+    {
+      "zoom": 0.25,
+      "culling": "off",
+      "rounds": 2,
+      "fpsMedianAverage": 16.16,
+      "frameMsAverage": 61.91,
+      "culledChunks": 0,
+      "objects": 1529
+    }
+  ]
+}

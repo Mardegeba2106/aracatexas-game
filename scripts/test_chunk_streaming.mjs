@@ -76,6 +76,7 @@ const visibility = () => {
   const chunk = { key: "lod-test", lodLayers: {} };
   lod.register(chunk, "labels", object("labels"));
   lod.register(chunk, "roofDetails", object("roof"));
+  lod.register(chunk, "walls", object("walls"));
   lod.register(chunk, "foliage", object("foliage"));
   lod.register(chunk, "properties", object("properties"));
   const terrain = {
@@ -90,13 +91,13 @@ const visibility = () => {
 
 const { values, chunk, terrain } = visibility();
 lod.update(0.4, [chunk]);
-assert.deepEqual(values, { labels: false, roof: false, foliage: false, properties: true });
+assert.deepEqual(values, { labels: false, roof: false, walls: false, foliage: false, properties: true });
 assert.equal(terrain.tileScaleX, 0.95, "intermediate LOD reduces terrain detail frequency");
 lod.update(0.25, [chunk]);
-assert.deepEqual(values, { labels: false, roof: false, foliage: false, properties: false });
+assert.deepEqual(values, { labels: false, roof: false, walls: false, foliage: false, properties: false });
 assert.equal(terrain.tileScaleX, 1.3, "distant LOD enlarges terrain pattern to soften microdetail");
 lod.update(1, [chunk]);
-assert.deepEqual(values, { labels: true, roof: true, foliage: true, properties: true });
+assert.deepEqual(values, { labels: true, roof: true, walls: true, foliage: true, properties: true });
 assert.equal(terrain.tileScaleX, 0.5, "close LOD restores original terrain texture scale");
 
 console.log("Todos os testes de streaming e LOD passaram.");

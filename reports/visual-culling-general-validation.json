@@ -1,0 +1,1566 @@
+{
+  "date": "2026-12-20T16:13:15.262Z",
+  "environment": "Chrome headless, SwiftShader, camera zoom 1.12 / 0.42 / 0.25, four-direction camera movement",
+  "methodology": "Checks that visible transformed GameObject bounds are covered by each chunk visualBounds and that no culled chunk/object intersects the current viewport. Graphics paths are covered by feature bounds in refreshChunkVisualBounds.",
+  "outcome": {
+    "sampleCount": 96,
+    "maxCulledBoundsOnScreen": 0,
+    "maxCulledObjectsOnScreen": 0,
+    "maxObjectsOutsideBounds": 0,
+    "maxCulledWallChunks": 7,
+    "final": {
+      "label": "0.25:north:7",
+      "zoom": 0.25,
+      "lod": 3,
+      "loaded": 92,
+      "culled": 7,
+      "wallChunks": 29,
+      "culledWallChunks": 4,
+      "culledBoundsOnScreen": 0,
+      "culledObjectsOnScreen": 0,
+      "objectsOutsideBounds": 0,
+      "camera": [
+        -2317,
+        -953
+      ]
+    },
+    "samples": [
+      {
+        "label": "1.12:east:0",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 7,
+        "culled": 0,
+        "wallChunks": 1,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          175
+        ]
+      },
+      {
+        "label": "1.12:east:1",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 9,
+        "culled": 0,
+        "wallChunks": 1,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -338,
+          175
+        ]
+      },
+      {
+        "label": "1.12:east:2",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 12,
+        "culled": 0,
+        "wallChunks": 2,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -311,
+          175
+        ]
+      },
+      {
+        "label": "1.12:east:3",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 14,
+        "culled": 0,
+        "wallChunks": 2,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -296,
+          175
+        ]
+      },
+      {
+        "label": "1.12:east:4",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 17,
+        "culled": 1,
+        "wallChunks": 4,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -266,
+          175
+        ]
+      },
+      {
+        "label": "1.12:east:5",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 21,
+        "culled": 2,
+        "wallChunks": 6,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -266,
+          175
+        ]
+      },
+      {
+        "label": "1.12:east:6",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 22,
+        "culled": 3,
+        "wallChunks": 6,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -220,
+          175
+        ]
+      },
+      {
+        "label": "1.12:east:7",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "culled": 4,
+        "wallChunks": 7,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -213,
+          175
+        ]
+      },
+      {
+        "label": "1.12:south:0",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "culled": 4,
+        "wallChunks": 7,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          175
+        ]
+      },
+      {
+        "label": "1.12:south:1",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 25,
+        "culled": 4,
+        "wallChunks": 8,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          193
+        ]
+      },
+      {
+        "label": "1.12:south:2",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 25,
+        "culled": 4,
+        "wallChunks": 8,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          220
+        ]
+      },
+      {
+        "label": "1.12:south:3",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "culled": 6,
+        "wallChunks": 8,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          229
+        ]
+      },
+      {
+        "label": "1.12:south:4",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 29,
+        "culled": 7,
+        "wallChunks": 8,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          247
+        ]
+      },
+      {
+        "label": "1.12:south:5",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 29,
+        "culled": 8,
+        "wallChunks": 8,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          276
+        ]
+      },
+      {
+        "label": "1.12:south:6",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 29,
+        "culled": 11,
+        "wallChunks": 8,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          312
+        ]
+      },
+      {
+        "label": "1.12:south:7",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 29,
+        "culled": 11,
+        "wallChunks": 8,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          318
+        ]
+      },
+      {
+        "label": "1.12:west:0",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 29,
+        "culled": 8,
+        "wallChunks": 8,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          175
+        ]
+      },
+      {
+        "label": "1.12:west:1",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 29,
+        "culled": 8,
+        "wallChunks": 8,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -381,
+          175
+        ]
+      },
+      {
+        "label": "1.12:west:2",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 31,
+        "culled": 10,
+        "wallChunks": 9,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -404,
+          175
+        ]
+      },
+      {
+        "label": "1.12:west:3",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 33,
+        "culled": 12,
+        "wallChunks": 9,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -421,
+          175
+        ]
+      },
+      {
+        "label": "1.12:west:4",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 33,
+        "culled": 12,
+        "wallChunks": 9,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -441,
+          175
+        ]
+      },
+      {
+        "label": "1.12:west:5",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 33,
+        "culled": 12,
+        "wallChunks": 9,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -462,
+          175
+        ]
+      },
+      {
+        "label": "1.12:west:6",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 33,
+        "culled": 12,
+        "wallChunks": 9,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -482,
+          175
+        ]
+      },
+      {
+        "label": "1.12:west:7",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 33,
+        "culled": 16,
+        "wallChunks": 9,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -502,
+          175
+        ]
+      },
+      {
+        "label": "1.12:north:0",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 33,
+        "culled": 12,
+        "wallChunks": 9,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          175
+        ]
+      },
+      {
+        "label": "1.12:north:1",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 33,
+        "culled": 12,
+        "wallChunks": 9,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          152
+        ]
+      },
+      {
+        "label": "1.12:north:2",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 35,
+        "culled": 13,
+        "wallChunks": 10,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          131
+        ]
+      },
+      {
+        "label": "1.12:north:3",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 36,
+        "culled": 17,
+        "wallChunks": 11,
+        "culledWallChunks": 5,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          116
+        ]
+      },
+      {
+        "label": "1.12:north:4",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 37,
+        "culled": 19,
+        "wallChunks": 12,
+        "culledWallChunks": 7,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          91
+        ]
+      },
+      {
+        "label": "1.12:north:5",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 37,
+        "culled": 18,
+        "wallChunks": 12,
+        "culledWallChunks": 6,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          69
+        ]
+      },
+      {
+        "label": "1.12:north:6",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 36,
+        "culled": 18,
+        "wallChunks": 11,
+        "culledWallChunks": 6,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          49
+        ]
+      },
+      {
+        "label": "1.12:north:7",
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 36,
+        "culled": 18,
+        "wallChunks": 11,
+        "culledWallChunks": 6,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -356,
+          29
+        ]
+      },
+      {
+        "label": "0.42:east:0",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 33,
+        "culled": 2,
+        "wallChunks": 12,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:east:1",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 34,
+        "culled": 3,
+        "wallChunks": 12,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1268,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:east:2",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 36,
+        "culled": 3,
+        "wallChunks": 12,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1239,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:east:3",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 38,
+        "culled": 3,
+        "wallChunks": 13,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1201,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:east:4",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 39,
+        "culled": 3,
+        "wallChunks": 13,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1183,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:east:5",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 41,
+        "culled": 5,
+        "wallChunks": 14,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1139,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:east:6",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 43,
+        "culled": 6,
+        "wallChunks": 15,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1126,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:east:7",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 44,
+        "culled": 7,
+        "wallChunks": 15,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1076,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:south:0",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 46,
+        "culled": 5,
+        "wallChunks": 16,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:south:1",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 47,
+        "culled": 6,
+        "wallChunks": 16,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -217
+        ]
+      },
+      {
+        "label": "0.42:south:2",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 48,
+        "culled": 4,
+        "wallChunks": 16,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -185
+        ]
+      },
+      {
+        "label": "0.42:south:3",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 50,
+        "culled": 5,
+        "wallChunks": 16,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -154
+        ]
+      },
+      {
+        "label": "0.42:south:4",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 51,
+        "culled": 5,
+        "wallChunks": 16,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -123
+        ]
+      },
+      {
+        "label": "0.42:south:5",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 52,
+        "culled": 6,
+        "wallChunks": 16,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -92
+        ]
+      },
+      {
+        "label": "0.42:south:6",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 50,
+        "culled": 10,
+        "wallChunks": 17,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -59
+        ]
+      },
+      {
+        "label": "0.42:south:7",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 52,
+        "culled": 10,
+        "wallChunks": 18,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -51
+        ]
+      },
+      {
+        "label": "0.42:west:0",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 53,
+        "culled": 13,
+        "wallChunks": 18,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:west:1",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 54,
+        "culled": 13,
+        "wallChunks": 18,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1328,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:west:2",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 56,
+        "culled": 14,
+        "wallChunks": 19,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1353,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:west:3",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 58,
+        "culled": 15,
+        "wallChunks": 19,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1391,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:west:4",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 59,
+        "culled": 15,
+        "wallChunks": 19,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1422,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:west:5",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 56,
+        "culled": 14,
+        "wallChunks": 18,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1454,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:west:6",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 56,
+        "culled": 14,
+        "wallChunks": 18,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1466,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:west:7",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 56,
+        "culled": 14,
+        "wallChunks": 18,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1516,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:north:0",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 57,
+        "culled": 13,
+        "wallChunks": 19,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -248
+        ]
+      },
+      {
+        "label": "0.42:north:1",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 58,
+        "culled": 14,
+        "wallChunks": 19,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -281
+        ]
+      },
+      {
+        "label": "0.42:north:2",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 54,
+        "culled": 10,
+        "wallChunks": 18,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -312
+        ]
+      },
+      {
+        "label": "0.42:north:3",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 55,
+        "culled": 11,
+        "wallChunks": 19,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -344
+        ]
+      },
+      {
+        "label": "0.42:north:4",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 56,
+        "culled": 12,
+        "wallChunks": 19,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -362
+        ]
+      },
+      {
+        "label": "0.42:north:5",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 57,
+        "culled": 14,
+        "wallChunks": 19,
+        "culledWallChunks": 5,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -407
+        ]
+      },
+      {
+        "label": "0.42:north:6",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 57,
+        "culled": 14,
+        "wallChunks": 19,
+        "culledWallChunks": 5,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -419
+        ]
+      },
+      {
+        "label": "0.42:north:7",
+        "zoom": 0.42,
+        "lod": 2,
+        "loaded": 57,
+        "culled": 14,
+        "wallChunks": 19,
+        "culledWallChunks": 5,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -1295,
+          -447
+        ]
+      },
+      {
+        "label": "0.25:east:0",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 56,
+        "culled": 1,
+        "wallChunks": 18,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:east:1",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 58,
+        "culled": 1,
+        "wallChunks": 19,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2287,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:east:2",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 59,
+        "culled": 1,
+        "wallChunks": 19,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2254,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:east:3",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 60,
+        "culled": 1,
+        "wallChunks": 19,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2223,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:east:4",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 63,
+        "culled": 1,
+        "wallChunks": 19,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2192,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:east:5",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 64,
+        "culled": 1,
+        "wallChunks": 19,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2161,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:east:6",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 66,
+        "culled": 1,
+        "wallChunks": 21,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2129,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:east:7",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 67,
+        "culled": 1,
+        "wallChunks": 21,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2098,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:south:0",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 69,
+        "culled": 1,
+        "wallChunks": 22,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:south:1",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 70,
+        "culled": 1,
+        "wallChunks": 23,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -673
+        ]
+      },
+      {
+        "label": "0.25:south:2",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 72,
+        "culled": 1,
+        "wallChunks": 23,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -645
+        ]
+      },
+      {
+        "label": "0.25:south:3",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 72,
+        "culled": 2,
+        "wallChunks": 23,
+        "culledWallChunks": 0,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -603
+        ]
+      },
+      {
+        "label": "0.25:south:4",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 75,
+        "culled": 8,
+        "wallChunks": 24,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -583
+        ]
+      },
+      {
+        "label": "0.25:south:5",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 71,
+        "culled": 4,
+        "wallChunks": 24,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -534
+        ]
+      },
+      {
+        "label": "0.25:south:6",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 73,
+        "culled": 4,
+        "wallChunks": 25,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -519
+        ]
+      },
+      {
+        "label": "0.25:south:7",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 75,
+        "culled": 4,
+        "wallChunks": 25,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -489
+        ]
+      },
+      {
+        "label": "0.25:west:0",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 76,
+        "culled": 3,
+        "wallChunks": 25,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:west:1",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 77,
+        "culled": 3,
+        "wallChunks": 25,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2353,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:west:2",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 79,
+        "culled": 4,
+        "wallChunks": 26,
+        "culledWallChunks": 1,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2388,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:west:3",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 80,
+        "culled": 5,
+        "wallChunks": 27,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2413,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:west:4",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 82,
+        "culled": 5,
+        "wallChunks": 27,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2444,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:west:5",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 83,
+        "culled": 6,
+        "wallChunks": 27,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2476,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:west:6",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 84,
+        "culled": 7,
+        "wallChunks": 27,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2528,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:west:7",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 86,
+        "culled": 7,
+        "wallChunks": 27,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2562,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:north:0",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 86,
+        "culled": 7,
+        "wallChunks": 27,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -708
+        ]
+      },
+      {
+        "label": "0.25:north:1",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 86,
+        "culled": 4,
+        "wallChunks": 27,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -744
+        ]
+      },
+      {
+        "label": "0.25:north:2",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 86,
+        "culled": 4,
+        "wallChunks": 27,
+        "culledWallChunks": 2,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -779
+        ]
+      },
+      {
+        "label": "0.25:north:3",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 88,
+        "culled": 5,
+        "wallChunks": 28,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -814
+        ]
+      },
+      {
+        "label": "0.25:north:4",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 89,
+        "culled": 5,
+        "wallChunks": 28,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -848
+        ]
+      },
+      {
+        "label": "0.25:north:5",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 91,
+        "culled": 5,
+        "wallChunks": 29,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -884
+        ]
+      },
+      {
+        "label": "0.25:north:6",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 92,
+        "culled": 6,
+        "wallChunks": 29,
+        "culledWallChunks": 3,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -919
+        ]
+      },
+      {
+        "label": "0.25:north:7",
+        "zoom": 0.25,
+        "lod": 3,
+        "loaded": 92,
+        "culled": 7,
+        "wallChunks": 29,
+        "culledWallChunks": 4,
+        "culledBoundsOnScreen": 0,
+        "culledObjectsOnScreen": 0,
+        "objectsOutsideBounds": 0,
+        "camera": [
+          -2317,
+          -953
+        ]
+      }
+    ]
+  }
+}

@@ -41,6 +41,9 @@ export function resolveLodLevel(zoom, previousLevel = null) {
 const layerVisible = (layer, level) => {
   if (layer === "labels") return level === 0;
   if (layer === "roofDetails") return level === 0;
+  // Muros, portões e pilares deixam de acrescentar leitura útil em zoom distante.
+  // A geometria permanece no chunk; apenas a renderização desses detalhes é suspensa.
+  if (layer === "walls") return level <= 1;
   if (layer === "properties") return level <= 2;
   // Casas procedurais: mesmos 4 nÃ­veis; corpo e silhueta distante nunca aparecem juntos.
   if (layer === "houseDetail") return level === 0;

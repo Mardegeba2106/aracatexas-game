@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-20T15:48:02.402Z",
+  "environment": "Chrome headless normal camera zoom; software rendering; small camera movement; visual-bounds consistency",
+  "outcome": {
+    "initial": {
+      "zoom": 1.12,
+      "lod": 0,
+      "loaded": 20,
+      "visible": 6,
+      "wallChunks": 0,
+      "culledWallChunks": 0,
+      "culledWallVisible": 0,
+      "player": [
+        208,
+        429
+      ],
+      "camera": [
+        -424,
+        144
+      ]
+    },
+    "final": {
+      "zoom": 1.12,
+      "lod": 0,
+      "loaded": 28,
+      "visible": 6,
+      "wallChunks": 6,
+      "culledWallChunks": 3,
+      "culledWallVisible": 0,
+      "player": [
+        568,
+        429
+      ],
+      "camera": [
+        -64,
+        144
+      ]
+    },
+    "maxCulledWallVisible": 0,
+    "distinctCulledWallChunks": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "snapshots": [
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 20,
+        "visible": 6,
+        "wallChunks": 0,
+        "culledWallChunks": 0,
+        "culledWallVisible": 0,
+        "player": [
+          208,
+          429
+        ],
+        "camera": [
+          -424,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 1,
+        "culledWallChunks": 0,
+        "culledWallVisible": 0,
+        "player": [
+          220,
+          429
+        ],
+        "camera": [
+          -412,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 2,
+        "culledWallChunks": 0,
+        "culledWallVisible": 0,
+        "player": [
+          232,
+          429
+        ],
+        "camera": [
+          -400,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 2,
+        "culledWallChunks": 0,
+        "culledWallVisible": 0,
+        "player": [
+          244,
+          429
+        ],
+        "camera": [
+          -388,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 3,
+        "culledWallChunks": 1,
+        "culledWallVisible": 0,
+        "player": [
+          256,
+          429
+        ],
+        "camera": [
+          -376,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 4,
+        "culledWallChunks": 1,
+        "culledWallVisible": 0,
+        "player": [
+          268,
+          429
+        ],
+        "camera": [
+          -364,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 5,
+        "culledWallChunks": 2,
+        "culledWallVisible": 0,
+        "player": [
+          280,
+          429
+        ],
+        "camera": [
+          -352,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 5,
+        "culledWallChunks": 2,
+        "culledWallVisible": 0,
+        "player": [
+          292,
+          429
+        ],
+        "camera": [
+          -340,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 2,
+        "culledWallVisible": 0,
+        "player": [
+          304,
+          429
+        ],
+        "camera": [
+          -328,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          316,
+          429
+        ],
+        "camera": [
+          -316,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          328,
+          429
+        ],
+        "camera": [
+          -304,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          340,
+          429
+        ],
+        "camera": [
+          -292,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          352,
+          429
+        ],
+        "camera": [
+          -280,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          364,
+          429
+        ],
+        "camera": [
+          -268,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          376,
+          429
+        ],
+        "camera": [
+          -256,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          388,
+          429
+        ],
+        "camera": [
+          -244,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          400,
+          429
+        ],
+        "camera": [
+          -232,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          412,
+          429
+        ],
+        "camera": [
+          -220,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          424,
+          429
+        ],
+        "camera": [
+          -208,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          436,
+          429
+        ],
+        "camera": [
+          -196,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          448,
+          429
+        ],
+        "camera": [
+          -184,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 24,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          460,
+          429
+        ],
+        "camera": [
+          -172,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "visible": 8,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          472,
+          429
+        ],
+        "camera": [
+          -160,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "visible": 8,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          484,
+          429
+        ],
+        "camera": [
+          -148,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "visible": 8,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          496,
+          429
+        ],
+        "camera": [
+          -136,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "visible": 8,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          508,
+          429
+        ],
+        "camera": [
+          -124,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "visible": 8,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          520,
+          429
+        ],
+        "camera": [
+          -112,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "visible": 8,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          532,
+          429
+        ],
+        "camera": [
+          -100,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "visible": 8,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          544,
+          429
+        ],
+        "camera": [
+          -88,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "visible": 8,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          556,
+          429
+        ],
+        "camera": [
+          -76,
+          144
+        ]
+      },
+      {
+        "zoom": 1.12,
+        "lod": 0,
+        "loaded": 28,
+        "visible": 6,
+        "wallChunks": 6,
+        "culledWallChunks": 3,
+        "culledWallVisible": 0,
+        "player": [
+          568,
+          429
+        ],
+        "camera": [
+          -64,
+          144
+        ]
+      }
+    ]
+  }
+}

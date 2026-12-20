@@ -12,6 +12,31 @@ import { DEPTH, ySortDepth } from "./depthLayers.js";
 
 const PPM = 16;
 const CHUNK_SIZE = 512;
+const ROAD_JOINT_MIN_COS = Math.cos(0.14);
+
+// Calcula uma única vez por linha quais vértices realmente precisam de uma
+// junção circular. As mesmas linhas são reutilizadas na máscara da calçada,
+// no meio-fio e no asfalto; recalcular ângulos em cada camada era trabalho repetido.
+function computeRoadJointIndices(line) {
+  const indices = [];
+  if (!line || line.length < 3) return indices;
+  const first = line[0], last = line[line.length - 1];
+  const closed = first.x === last.x && first.y === last.y;
+  const isSharpTurn = (prev, point, next) => {
+    const ax = point.x - prev.x, ay = point.y - prev.y;
+    const bx = next.x - point.x, by = next.y - point.y;
+    const a2 = ax * ax + ay * ay;
+    const b2 = bx * bx + by * by;
+    if (a2 < 1e-12 || b2 < 1e-12) return false;
+    const dot = ax * bx + ay * by;
+    return dot <= ROAD_JOINT_MIN_COS * Math.sqrt(a2 * b2);
+  };
+  for (let i = 1; i <= line.length - 2; i++) {
+    if (isSharpTurn(line[i - 1], line[i], line[i + 1])) indices.push(i);
+  }
+  if (closed && isSharpTurn(line[line.length - 2], first, line[1])) indices.push(0);
+  return indices;
+}
 
 const palette = {
   lot: [0x6c8850, 0x718d53, 0x7a9258, 0x667f4c],
@@ -382,10 +407,19 @@ export default class WorldChunkManager {
     const [ground, ...rest] = chunk.objects || [];
     for (const object of rest) object?.destroy?.();
     chunk.objects = ground ? [ground] : [];
+    if (ground?.__cullHidden) {
+      ground.__cullHidden = false;
+      if (typeof ground.setVisible === "function") ground.setVisible(true);
+      else ground.visible = true;
+    }
     const terrain = chunk.lodLayers?.terrain;
     chunk.lodLayers = terrain ? { terrain } : {};
     chunk.record = null;
     chunk.buildingsRendered = false;
+    chunk.visualBounds = { ...chunk.rect };
+    chunk.wallVisualBounds = null;
+    // Os objetos recriados começam visíveis; force o próximo ciclo de culling a reavaliá-los.
+    chunk.culled = false;
   }
 
   // Reinicia a montagem com o JSON original e a versão ATUAL das modificações.
@@ -419,6 +453,7 @@ export default class WorldChunkManager {
     this.drawBuildings(chunk, record, rect);
     this.drawTrees(chunk, record);
     this.drawStreetProps(chunk, record, rect);
+    this.refreshChunkVisualBounds(chunk);
     this.lodManager.applyChunk(chunk);
     return true;
   }
@@ -483,6 +518,136 @@ export default class WorldChunkManager {
     return object;
   }
 
+  // Calcula uma extensão visual conservadora para TODO o conteúdo do chunk.
+  // GameObjects com getBounds() fornecem os limites já transformados (rotação/escala);
+  // desenhos feitos em Graphics são cobertos pela geometria-fonte e pelas áreas clipadas.
+  // Este cálculo roda só ao terminar a montagem/reconstrução, nunca por frame.
+  refreshChunkVisualBounds(chunk) {
+    const bounds = { ...chunk.rect };
+    const include = (candidate, padding = 0) => {
+      if (!candidate) return;
+      const minX = Number(candidate.minX);
+      const minY = Number(candidate.minY);
+      const maxX = Number(candidate.maxX);
+      const maxY = Number(candidate.maxY);
+      if (![minX, minY, maxX, maxY].every(Number.isFinite) ||
+          maxX < minX || maxY < minY) return;
+      mergeBounds(bounds, {
+        minX: minX - padding,
+        minY: minY - padding,
+        maxX: maxX + padding,
+        maxY: maxY + padding
+      });
+    };
+
+    const record = chunk.record || {};
+    // Blocks/lotes/buildings que já vêm recortados podem desenhar o anel recebido sem
+    // novo clip. Considere sua geometria real; os demais desenhos ficam dentro do chunk.
+    for (const type of ["blocks", "lots", "buildings"]) {
+      for (const item of record[type] || []) {
+        if (item.feature?.chunk_clipped !== true) continue;
+        include(item.bounds, 12);
+      }
+    }
+
+    // Casas, quintais, piscinas, muros e propriedades são desenhados inteiros pela chunk
+    // dona da âncora. O plano do lote é a fonte comum de limites para essas camadas.
+    for (const item of record.lots || []) {
+      const sources = [];
+      if (item.feature?.chunk_clipped === true) {
+        for (const [polygonIndex, polygon] of item.sourcePolygons || []) {
+          sources.push({ polygonIndex, polygon });
+        }
+        for (const polygonIndex of item.fullPolygonIndices || []) {
+          if (sources.some(source => source.polygonIndex === polygonIndex)) continue;
+          const localIndex = item.polygonIndices.indexOf(polygonIndex);
+          if (localIndex >= 0) sources.push({
+            polygonIndex,
+            polygon: item.polygons[localIndex]
+          });
+        }
+      } else {
+        (item.polygons || []).forEach((polygon, polygonIndex) =>
+          sources.push({ polygonIndex, polygon }));
+      }
+
+      for (const { polygonIndex, polygon } of sources) {
+        const cacheKey = String(item.feature?.id ?? "lote") + ":" + String(polygonIndex);
+        const plan = this.lotWallPlans?.get(cacheKey) ||
+          this.getLotWallPlan(item, polygonIndex, polygon);
+        if (!plan?.bbox || !plan.anchor) continue;
+        if (Math.floor(plan.anchor.x / this.chunkSize) !== chunk.cx ||
+            Math.floor(plan.anchor.y / this.chunkSize) !== chunk.cy) continue;
+        include({
+          minX: plan.bbox.minX - WALL_CFG.pillarHalf - 12,
+          minY: plan.bbox.minY - WALL_CFG.height - WALL_CFG.pillarExtra - 20,
+          maxX: plan.bbox.maxX + WALL_CFG.pillarHalf + 12,
+          maxY: plan.bbox.maxY + WALL_CFG.pillarHalf + 12
+        });
+      }
+    }
+    include(chunk.wallVisualBounds, 0);
+
+    // Prédios desenhados como uma composição única pertencem ao chunk do centro.
+    // Isso também protege o fallback de telhado e as silhuetas que usam Graphics.
+    for (const item of record.buildings || []) {
+      for (let i = 0; i < (item.polygons || []).length; i++) {
+        const sourceIndex = item.polygonIndices?.[i] ?? i;
+        const polygon = item.sourcePolygons?.get(sourceIndex) || item.polygons[i];
+        const outer = polygon?.[0];
+        if (!outer || outer.length < 3) continue;
+        const center = polygonCentroid(outer);
+        if (center.x < chunk.rect.minX || center.x >= chunk.rect.maxX ||
+            center.y < chunk.rect.minY || center.y >= chunk.rect.maxY) continue;
+        include(polygonBounds(outer), 24);
+      }
+    }
+
+    // As vias são recortadas no retângulo do chunk, mas o asfalto/meio-fio/calçada
+    // passam um pouco da borda. Incluímos a maior largura configurada neste chunk.
+    let roadPadding = 16;
+    for (const road of record.roads || []) {
+      const width = Number(road.feature?.width_m || 7) * PPM;
+      const sidewalk = Math.max(0, Number(this.getSidewalkWidthMeters(road) || 0)) * PPM;
+      roadPadding = Math.max(roadPadding, width / 2 + sidewalk + 20);
+    }
+    include({
+      minX: chunk.rect.minX - roadPadding,
+      minY: chunk.rect.minY - roadPadding,
+      maxX: chunk.rect.maxX + roadPadding,
+      maxY: chunk.rect.maxY + roadPadding
+    });
+
+    // Sprites, textos, TileSprites e ropes: getBounds considera origem, escala e rotação.
+    // Graphics não fornece limites confiáveis do caminho, então é coberto acima pela fonte.
+    for (const object of chunk.objects || []) {
+      if (!object || object.type === "Graphics" ||
+          typeof object.getBounds !== "function") continue;
+      try {
+        const b = object.getBounds();
+        if (!b || ![b.x, b.y, b.width, b.height].every(Number.isFinite) ||
+            b.width <= 0 || b.height <= 0) continue;
+        include({
+          minX: b.x,
+          minY: b.y,
+          maxX: b.x + b.width,
+          maxY: b.y + b.height
+        }, 12);
+      } catch {
+        // Um objeto sem bounds consultáveis nunca pode reduzir os limites do chunk.
+      }
+    }
+
+    // Margem final para espessura de traço, sombras, pequenas saliências e arredondamento.
+    chunk.visualBounds = {
+      minX: bounds.minX - 24,
+      minY: bounds.minY - 24,
+      maxX: bounds.maxX + 24,
+      maxY: bounds.maxY + 24
+    };
+    return chunk.visualBounds;
+  }
+
   // Catálogo da biblioteca de sprites (null se a expansão visual não foi carregada).
   expansionCatalog() {
     const catalog = this.scene.cache?.json?.get("exp-asset-catalog");
@@ -512,7 +677,7 @@ export default class WorldChunkManager {
   }
 
   // Encosta os pontos de um trecho de rotatória no círculo ajustado e preenche o arco
-  // entre pontos vizinhos com pontos extras (corda de ~14 px), tirando as facetas retas.
+  // entre pontos vizinhos com pontos extras (corda de ~14 px), preservando a suavidade do anel.
   snapRoundaboutLine(line) {
     const circles = this.roundaboutCircles;
     if (!circles?.length || line.length < 2) return line;
@@ -547,6 +712,8 @@ export default class WorldChunkManager {
                  y: circle.y + Math.sin(angle) * circle.radius });
       prev = { circle, angle };
     }
+    // Marca o trecho como parte de um anel (ver fillLineJoints): toda ponta dele é junta.
+    out.roundaboutRing = true;
     return out;
   }
 
@@ -594,6 +761,7 @@ export default class WorldChunkManager {
       const lines = (road.lines || []).map(line => line.map(point => toWorld(point, PPM)))
         .map(line => isRoundaboutRing ? this.snapRoundaboutLine(line) : line)
         .filter(line => line.length > 1);
+      for (const line of lines) line.jointIndices = computeRoadJointIndices(line);
       if (!lines.length) continue;
       const item = {
         feature: road,
@@ -795,6 +963,7 @@ export default class WorldChunkManager {
         chunk.buildStage++;
         steps++;
         if (chunk.buildStage >= stages.length) {
+          this.refreshChunkVisualBounds(chunk);
           chunk.state = "loaded";
           delete chunk.buildRaw;
           delete chunk.buildRect;
@@ -820,6 +989,9 @@ export default class WorldChunkManager {
     const rect = this.makeRect(cx, cy);
     const chunk = {
       cx, cy, key, rect,
+      visualBounds: { ...rect },
+      wallVisualBounds: null,
+      culled: false,
       objects: [],
       record: null,
       collisions: [],
@@ -929,7 +1101,8 @@ export default class WorldChunkManager {
     // A busca, ordenação e política de retenção rodam quando a janela muda,
     // o zoom cruza uma faixa ou a câmera percorre distância relevante.
     if (!shouldReschedule) {
-      this.lodManager.update(camera.zoom, this.loaded.values());
+      const lodChanged = this.lodManager.update(camera.zoom, this.loaded.values());
+      this.applyViewCulling(viewBounds, lodChanged);
       this.processReadyChunks();
       this.pumpLoadQueue();
       return;
@@ -1016,9 +1189,61 @@ export default class WorldChunkManager {
     }
     if (evicted) this.syncCollisionArrays();
 
-    this.lodManager.update(camera.zoom, this.loaded.values());
+    const lodChangedNow = this.lodManager.update(camera.zoom, this.loaded.values());
+    this.applyViewCulling(viewBounds, lodChangedNow);
     this.processReadyChunks();
     this.pumpLoadQueue();
+  }
+
+  // Esconde do desenho os chunks inteiros que estão fora da câmera (com folga de meio
+  // chunk). Os Graphics do Phaser não passam por descarte automático e são recalculados
+  // a cada quadro, mesmo fora da tela; chunks de pré-carregamento e de reserva ficavam
+  // custando CPU/GPU sem aparecer. Não mexe em colisão nem em dados, só em `visible`.
+  applyViewCulling(viewBounds, enforce = false) {
+    if (globalThis.__araNoCull) {
+      // Desligar o teste também precisa restaurar chunks que já estavam ocultos.
+      for (const chunk of this.loaded.values()) {
+        if (chunk.culled) this.setChunkCulled(chunk, false);
+      }
+      return;
+    }
+    const pad = this.chunkSize * 0.5;
+    for (const chunk of this.loaded.values()) {
+      if (chunk.state !== "loaded" || !chunk.rect) continue;
+      const r = chunk.visualBounds || chunk.rect;
+      const inView = r.maxX >= viewBounds.minX - pad && r.minX <= viewBounds.maxX + pad &&
+        r.maxY >= viewBounds.minY - pad && r.minY <= viewBounds.maxY + pad;
+      if (inView) {
+        if (chunk.culled) this.setChunkCulled(chunk, false);
+      } else if (!chunk.culled || enforce) {
+        // `enforce`: o LOD acabou de mudar a visibilidade e pode ter religado objetos.
+        this.setChunkCulled(chunk, true);
+      }
+    }
+  }
+
+  setChunkCulled(chunk, culled) {
+    const objects = chunk.objects || [];
+    if (culled) {
+      for (const object of objects) {
+        if (!object || !object.scene || !object.visible) continue;
+        object.__cullHidden = true;
+        if (typeof object.setVisible === "function") object.setVisible(false);
+        else object.visible = false;
+      }
+      chunk.culled = true;
+      return;
+    }
+    for (const object of objects) {
+      if (!object || !object.__cullHidden) continue;
+      object.__cullHidden = false;
+      if (!object.scene) continue;
+      if (typeof object.setVisible === "function") object.setVisible(true);
+      else object.visible = true;
+    }
+    chunk.culled = false;
+    // Reaplica o LOD: ele é quem decide a visibilidade das camadas registradas.
+    this.lodManager.applyChunk(chunk);
   }
 
   getCollisionCandidates(x, y, radius = 12) {
@@ -1613,6 +1838,20 @@ export default class WorldChunkManager {
     if (!this.scene.v4Preview || !record.lots.length || !this.wallRoadSegments.length) return;
 
     const faces = [], tops = [], pillars = [], segments = [], debug = [], gates = [];
+    // O chunk dono pode desenhar o muro inteiro de um lote que atravessa limites
+    // de chunks. Guarde a extensão visual real para o culling não ocultar o muro
+    // enquanto uma parte dele ainda está dentro da câmera.
+    let wallBounds = null;
+    const includeWallBounds = bounds => {
+      if (!bounds) return;
+      if (!wallBounds) wallBounds = { ...bounds };
+      else {
+        wallBounds.minX = Math.min(wallBounds.minX, bounds.minX);
+        wallBounds.minY = Math.min(wallBounds.minY, bounds.minY);
+        wallBounds.maxX = Math.max(wallBounds.maxX, bounds.maxX);
+        wallBounds.maxY = Math.max(wallBounds.maxY, bounds.maxY);
+      }
+    };
     for (const item of record.lots) {
       const wallSources = [];
       if (item.feature?.chunk_clipped === true) {
@@ -1638,6 +1877,14 @@ export default class WorldChunkManager {
         // Assim o topo, que sobe na tela, nunca é cortado na divisa de chunks.
         if (Math.floor(plan.anchor.x / this.chunkSize) !== chunk.cx ||
             Math.floor(plan.anchor.y / this.chunkSize) !== chunk.cy) continue;
+        // plan.bbox cobre o lote no chão. Os muros sobem na tela e os pilares são
+        // mais altos; inclua essa extensão antes de decidir se o chunk sai da vista.
+        includeWallBounds({
+          minX: plan.bbox.minX - WALL_CFG.pillarHalf - 8,
+          minY: plan.bbox.minY - WALL_CFG.height - WALL_CFG.pillarExtra - 12,
+          maxX: plan.bbox.maxX + WALL_CFG.pillarHalf + 8,
+          maxY: plan.bbox.maxY + WALL_CFG.pillarHalf + 8
+        });
         // World Editor: cada trecho/pilar/portão é filtrado individualmente; vizinhos não mudam.
         const lotKey = `${item.feature?.id ?? "lote"}:${polygonIndex}`;
         const view = applyWallMods(plan, lotKey, this.worldMods);
@@ -1662,6 +1909,9 @@ export default class WorldChunkManager {
         }
       }
     }
+    // O culling usa a união do retângulo normal do chunk com os lotes/muros
+    // completos que este chunk desenha, e não apenas a célula de 512 px.
+    if (wallBounds) chunk.wallVisualBounds = wallBounds;
     if (!faces.length && !tops.length && !pillars.length && !segments.length && !gates.length) return;
 
     if (segments.length) {
@@ -1680,9 +1930,11 @@ export default class WorldChunkManager {
       });
     }
 
-    const wallFaces = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(33));
-    const wallTops = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(34));
-    const wallPillars = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(35));
+    // Em zoom distante os detalhes verticais viram ruído e geram milhares de comandos.
+    // Mantemos a geometria e colisões; o LOD só alterna a visibilidade dos objetos gráficos.
+    const wallFaces = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(33), "walls");
+    const wallTops = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(34), "walls");
+    const wallPillars = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(35), "walls");
     const H = WALL_CFG.height;
     const lerpPoint = (a, b, t) => ({ x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t });
     const fillPoly = (graphics, color, points) => {
@@ -1770,12 +2022,12 @@ export default class WorldChunkManager {
           const sprite = this.scene.add.image(gx, gy, asset.texture, asset.frame)
             .setOrigin(...getAssetOrigin(meta, [0.5, 0.95]))
             .setScale(scaleX, scaleY).setFlipX(dx < 0).setDepth(depth);
-          this.addWorldObject(chunk, sprite);
+          this.addWorldObject(chunk, sprite, "walls");
           renderedGateKeys.add(gate.lotKey + ":" + gate.kind);
 
           if (gate.kind === "garage") {
             // Caixa do motor eletrônico e trilho inferior, visíveis junto ao portão de correr.
-            const motor = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(depth + 0.1));
+            const motor = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(depth + 0.1), "walls");
             const motorAt = hash(gate.lotKey + ":motor") % 2 ? a : b;
             motor.fillStyle(0x202529, 1).fillRect(motorAt.x - 3, motorAt.y - 8, 7, 6);
             motor.fillStyle(0x62696c, 1).fillRect(motorAt.x - 1, motorAt.y - 7, 2, 2);
@@ -1801,7 +2053,7 @@ export default class WorldChunkManager {
         rail: 0x202527
       };
       const depth = Math.max(36, ySortDepth(gy));
-      const g = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(depth));
+      const g = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(depth), "walls");
       g.fillStyle(style.fill, 1).fillPoints([a, b, topB, topA], true);
       g.lineStyle(2, style.frame, 1)
         .lineBetween(a.x, a.y, topA.x, topA.y)
@@ -1839,43 +2091,63 @@ export default class WorldChunkManager {
     }
   }
 
-  // Junta redonda nos vértices INTERNOS da via (curvas) e nas pontas que encontram a
-  // ponta de OUTRA via (esquinas feitas de dois trechos; ver roundEndKeys em drawRoads).
-  // Pontas livres e encontros em T continuam retos. Anéis fechados (rotatórias)
-  // recebem junta também na emenda.
+  // Junções internas são pré-calculadas ao normalizar a linha e reutilizadas
+  // por todas as camadas. Só as pontas dependem do chunk que está sendo desenhado.
   fillLineJoints(graphics, line, radius, rect = null) {
     if (!line || line.length < 2) return;
     const first = line[0], last = line[line.length - 1];
     const closed = line.length > 2 && first.x === last.x && first.y === last.y;
-    const indices = [];
-    for (let i = 1; i <= line.length - 2; i++) indices.push(i);
-    if (closed) {
-      indices.push(0);
-    } else {
-      const keyOf = p => Math.round(p.x) + "," + Math.round(p.y);
-      const shared = this.roundEndKeys;
-      if (shared?.has(keyOf(first))) indices.push(0);
-      if (shared?.has(keyOf(last))) indices.push(line.length - 1);
-    }
-    for (const i of indices) {
-      const p = line[i];
-      if (rect && (p.x < rect.minX || p.x > rect.maxX ||
-          p.y < rect.minY || p.y > rect.maxY)) continue;
-      graphics.fillCircle(p.x, p.y, radius);
-    }
+    const indices = Array.isArray(line.jointIndices)
+      ? line.jointIndices
+      : computeRoadJointIndices(line);
+    const fillAt = index => {
+      const point = line[index];
+      if (!point) return;
+      if (rect && (point.x < rect.minX || point.x > rect.maxX ||
+          point.y < rect.minY || point.y > rect.maxY)) return;
+      graphics.fillCircle(point.x, point.y, radius);
+    };
+
+    for (const index of indices) fillAt(index);
+    if (closed) return;
+
+    const keyOf = point => Math.round(point.x) + "," + Math.round(point.y);
+    const shared = this.roundEndKeys;
+    // Pontas cortadas na grade do chunk precisam de uma junção para não deixar frestas.
+    const size = this.chunkSize;
+    const onChunkGrid = point =>
+      Math.abs(point.x - Math.round(point.x / size) * size) < 0.75 ||
+      Math.abs(point.y - Math.round(point.y / size) * size) < 0.75;
+    // As pontas do anel da rotatória são compartilhadas por trechos distintos.
+    const ring = line.roundaboutRing === true;
+    if (ring || shared?.has(keyOf(first)) || onChunkGrid(first)) fillAt(0);
+    if (ring || shared?.has(keyOf(last)) || onChunkGrid(last)) fillAt(line.length - 1);
   }
 
   drawRoadStroke(graphics, line, rect, width, color, alpha) {
     graphics.lineStyle(width, color, alpha);
     graphics.fillStyle(color, alpha);
+    graphics.beginPath();
+    let previousEnd = null;
     for (let i = 0; i < line.length - 1; i++) {
       const segment = clipSegment(line[i], line[i + 1], rect);
-      if (!segment) continue;
-      graphics.beginPath();
-      graphics.moveTo(segment[0].x, segment[0].y);
-      graphics.lineTo(segment[1].x, segment[1].y);
-      graphics.strokePath();
+      if (!segment) {
+        previousEnd = null;
+        continue;
+      }
+      const [a, b] = segment;
+      // Preserve the connection between adjacent clipped segments. A new subpath
+      // is needed only when the line actually leaves the chunk rectangle.
+      if (previousEnd && Math.abs(previousEnd.x - a.x) < 0.01 &&
+          Math.abs(previousEnd.y - a.y) < 0.01) {
+        graphics.lineTo(b.x, b.y);
+      } else {
+        graphics.moveTo(a.x, a.y);
+        graphics.lineTo(b.x, b.y);
+      }
+      previousEnd = b;
     }
+    graphics.strokePath();
     this.fillLineJoints(graphics, line, width / 2, rect);
   }
 
@@ -1927,41 +2199,64 @@ export default class WorldChunkManager {
     // Junta redonda só nas curvas e esquinas (ver fillLineJoints); pontas ficam retas.
     const maskGraphics = this.scene.add.graphics();
     maskGraphics.fillStyle(0xffffff, 1);
+    // Caixa que a calçada realmente ocupa: a textura mascarada só precisa cobrir isso
+    // (antes cobria o chunk inteiro + margem, mesmo com a rua só num canto).
+    let bboxMinX = Infinity, bboxMinY = Infinity, bboxMaxX = -Infinity, bboxMaxY = -Infinity;
     for (const entry of roadside) {
       maskGraphics.lineStyle(entry.totalWidth, 0xffffff, 1);
+      const half = entry.totalWidth / 2;
       for (const line of entry.item.lines) {
+        // Draw each road line as one continuous path instead of stroking every
+        // segment separately, which creates artificial caps and tiny mask gaps.
+        maskGraphics.beginPath();
+        let previousEnd = null;
         for (let i = 0; i < line.length - 1; i++) {
           const segment = clipSegment(line[i], line[i + 1], expandedRect);
-          if (!segment) continue;
+          if (!segment) {
+            previousEnd = null;
+            continue;
+          }
           const [a, b] = segment;
-          maskGraphics.beginPath();
-          maskGraphics.moveTo(a.x, a.y);
-          maskGraphics.lineTo(b.x, b.y);
-          maskGraphics.strokePath();
+          bboxMinX = Math.min(bboxMinX, a.x - half, b.x - half);
+          bboxMaxX = Math.max(bboxMaxX, a.x + half, b.x + half);
+          bboxMinY = Math.min(bboxMinY, a.y - half, b.y - half);
+          bboxMaxY = Math.max(bboxMaxY, a.y + half, b.y + half);
+          if (previousEnd && Math.abs(previousEnd.x - a.x) < 0.01 &&
+              Math.abs(previousEnd.y - a.y) < 0.01) {
+            maskGraphics.lineTo(b.x, b.y);
+          } else {
+            maskGraphics.moveTo(a.x, a.y);
+            maskGraphics.lineTo(b.x, b.y);
+          }
+          previousEnd = b;
         }
+        maskGraphics.strokePath();
         this.fillLineJoints(maskGraphics, line, entry.totalWidth / 2, expandedRect);
       }
     }
     maskGraphics.setVisible(false);
+    // Sem nenhum trecho dentro do chunk: não há o que mascarar nem texturizar.
+    if (!Number.isFinite(bboxMinX)) {
+      maskGraphics.destroy();
+      return;
+    }
     const sidewalkMask = maskGraphics.createGeometryMask();
     this.addWorldObject(chunk, maskGraphics);
 
     // Textura alinhada ao mundo (mesma tilePosition em todos os chunks) para não
-    // haver emenda visível entre chunks.
+    // haver emenda visível entre chunks. Limitada à caixa da calçada, no máximo o
+    // retângulo expandido do chunk.
+    const sx = Math.max(expandedRect.minX, Math.floor(bboxMinX) - 2);
+    const sy = Math.max(expandedRect.minY, Math.floor(bboxMinY) - 2);
+    const sw = Math.min(expandedRect.maxX, Math.ceil(bboxMaxX) + 2) - sx;
+    const sh = Math.min(expandedRect.maxY, Math.ceil(bboxMaxY) + 2) - sy;
+    if (sw <= 0 || sh <= 0) return;
     const sidewalk = expandedSurface
-      ? this.scene.add.tileSprite(
-          expandedRect.minX, expandedRect.minY,
-          this.chunkSize + margin * 2 + 1, this.chunkSize + margin * 2 + 1,
-          "exp-superficies", "calcada_concreto"
-        )
-      : this.scene.add.tileSprite(
-          expandedRect.minX, expandedRect.minY,
-          this.chunkSize + margin * 2 + 1, this.chunkSize + margin * 2 + 1,
-          textureKey
-        );
+      ? this.scene.add.tileSprite(sx, sy, sw, sh, "exp-superficies", "calcada_concreto")
+      : this.scene.add.tileSprite(sx, sy, sw, sh, textureKey);
     sidewalk.setOrigin(0).setDepth(-2).setMask(sidewalkMask);
     sidewalk.setTileScale(expandedSurface ? 1 : 0.5, expandedSurface ? 1 : 0.5);
-    sidewalk.setTilePosition(expandedRect.minX, expandedRect.minY);
+    sidewalk.setTilePosition(sx, sy);
     this.addWorldObject(chunk, sidewalk);
   }
 
@@ -2021,33 +2316,10 @@ export default class WorldChunkManager {
 
     // O asfalto Ã© desenhado acima da textura da calÃ§ada, inclusive nos cruzamentos.
     const useAsphaltTexture = this.scene.textures.exists("exp-superficies");
-    if (useAsphaltTexture) {
-      const roadMaskGraphics = this.scene.add.graphics().setDepth(-1);
-      for (const item of record.roads) {
-        const width = (item.feature.width_m || 7) * PPM;
-        roadMaskGraphics.lineStyle(width, 0xffffff, 1);
-        roadMaskGraphics.fillStyle(0xffffff, 1);
-        for (const line of item.lines) {
-          if (line.length < 2) continue;
-          roadMaskGraphics.beginPath();
-          roadMaskGraphics.moveTo(line[0].x, line[0].y);
-          for (let i = 1; i < line.length; i++) roadMaskGraphics.lineTo(line[i].x, line[i].y);
-          roadMaskGraphics.strokePath();
-          // Junta redonda só nos vértices internos e esquinas (nunca nas pontas livres).
-          this.fillLineJoints(roadMaskGraphics, line, width / 2);
-        }
-      }
-      roadMaskGraphics.setVisible(false);
-      const roadMask = roadMaskGraphics.createGeometryMask();
-      this.addWorldObject(chunk, roadMaskGraphics);
-      const asphalt = this.scene.add.tileSprite(
-        rect.minX, rect.minY, this.chunkSize + 1, this.chunkSize + 1,
-        "exp-superficies", "asfalto_liso"
-      ).setOrigin(0).setDepth(0).setMask(roadMask);
-      asphalt.setTileScale(1, 1);
-      asphalt.setTilePosition(rect.minX, rect.minY);
-      this.addWorldObject(chunk, asphalt);
-    }
+    // O TileSprite de asfalto com máscara geométrica que ficava aqui foi removido: ele
+    // era desenhado no depth 0 e logo acima (depth 1) o Graphics pinta o asfalto com cor
+    // sólida opaca, então a textura nunca aparecia, mas custava uma máscara + um
+    // TileSprite por chunk de rua (medido: máscaras são o maior custo de renderização).
 
     // Bordas claras numa camada ABAIXO do asfalto (acima da calçada): só aparecem no
     // contorno externo das vias, nunca como linha/arco dentro do asfalto nos encontros.
