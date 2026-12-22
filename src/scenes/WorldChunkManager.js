@@ -321,6 +321,16 @@ export default class WorldChunkManager {
     this.buildQueue = [];
     this.buildBudgetMs = 6;
     this.maxBuildStepsPerFrame = 3;
+    // Cache de superfícies vetoriais fixas: derivado dos chunks, limitado por memória.
+    const deviceMemoryGb = Number(globalThis.navigator?.deviceMemory) || 0;
+    // Sem API de memória (por exemplo, alguns Safari), assume orçamento conservador.
+    this.staticRenderCacheBudgetBytes = deviceMemoryGb > 4
+      ? 40 * 1024 * 1024 : 20 * 1024 * 1024;
+    this.staticRenderCacheBytes = 0;
+    this.staticRenderCacheEpoch = 0;
+    this.staticRenderCacheDirty = true;
+    this.staticRenderCacheMaxTextureSize = 2048;
+    this.staticRenderCacheMaxLayerBytes = 12 * 1024 * 1024;
     this.lodManager = new WorldLODManager();
     // Modelo principal: casas procedurais e propriedades completas em todos os lotes elegiveis.
     // Nao depende de flags na URL: o jogador sempre ve a versao atual do mundo.
@@ -404,6 +414,13 @@ export default class WorldChunkManager {
   // Remove apenas os objetos visuais deste chunk, preservando o terreno.
   // Também é usado para reiniciar com segurança uma montagem interrompida.
   clearChunkRenderObjects(chunk) {
+    const freedCacheBytes = chunk.staticRenderCacheBytes || 0;
+    this.staticRenderCacheBytes = Math.max(0, this.staticRenderCacheBytes - freedCacheBytes);
+    if (freedCacheBytes) this.staticRenderCacheEpoch++;
+    this.staticRenderCacheDirty = true;
+    chunk.staticRenderCaches = [];
+    chunk.staticRenderCacheBytes = 0;
+    chunk.staticRenderCacheSkippedGroups = new Map();
     const [ground, ...rest] = chunk.objects || [];
     for (const object of rest) object?.destroy?.();
     chunk.objects = ground ? [ground] : [];
@@ -965,6 +982,8 @@ export default class WorldChunkManager {
         if (chunk.buildStage >= stages.length) {
           this.refreshChunkVisualBounds(chunk);
           chunk.state = "loaded";
+          // A montagem terminou depois de possivelmente limpar o cache dirty durante o build.
+          this.staticRenderCacheDirty = true;
           delete chunk.buildRaw;
           delete chunk.buildRect;
           delete chunk.buildStage;
@@ -1016,6 +1035,14 @@ export default class WorldChunkManager {
   }
 
   destroyChunk(chunk) {
+    this.staticRenderCacheDirty = true;
+    const freedCacheBytes = chunk.staticRenderCacheBytes || 0;
+    this.staticRenderCacheBytes = Math.max(0, this.staticRenderCacheBytes - freedCacheBytes);
+    if (freedCacheBytes) this.staticRenderCacheEpoch++;
+    this.staticRenderCacheDirty = true;
+    chunk.staticRenderCaches = [];
+    chunk.staticRenderCacheBytes = 0;
+    chunk.staticRenderCacheSkippedGroups = new Map();
     this.buildQueue = this.buildQueue.filter(item => item !== chunk);
     this.streaming.remove(chunk.key);
     chunk.controller?.abort();
@@ -1105,6 +1132,7 @@ export default class WorldChunkManager {
       this.applyViewCulling(viewBounds, lodChanged);
       this.processReadyChunks();
       this.pumpLoadQueue();
+      this.updateStaticRenderCaches();
       return;
     }
 
@@ -1137,7 +1165,9 @@ export default class WorldChunkManager {
 
         // Prioridade em três níveis, sem misturar distância com importância:
         // 0 = já está na tela; 1 = pré-carregamento à frente; 2 = restante.
-        chunk.role = isVisible ? "visible" : isAhead ? "ahead" : "prefetch";
+        const nextRole = isVisible ? "visible" : isAhead ? "ahead" : "prefetch";
+        if (chunk.role !== nextRole) this.staticRenderCacheDirty = true;
+        chunk.role = nextRole;
         chunk.priorityTier = isVisible ? 0 : isAhead ? 1 : 2;
         const directionalBias = isAhead
           ? Math.max(0, forward) * 0.35 * this.cameraDirection.strength
@@ -1182,6 +1212,7 @@ export default class WorldChunkManager {
         this.destroyChunk(chunk);
         evicted = true;
       } else {
+        if (chunk.role !== "reserve") this.staticRenderCacheDirty = true;
         chunk.role = "reserve";
         chunk.priorityTier = 3;
         chunk.priority = this.getChunkDistance(chunk, centerX, centerY);
@@ -1193,6 +1224,7 @@ export default class WorldChunkManager {
     this.applyViewCulling(viewBounds, lodChangedNow);
     this.processReadyChunks();
     this.pumpLoadQueue();
+    this.updateStaticRenderCaches();
   }
 
   // Esconde do desenho os chunks inteiros que estão fora da câmera (com folga de meio
@@ -1223,6 +1255,7 @@ export default class WorldChunkManager {
   }
 
   setChunkCulled(chunk, culled) {
+    if (chunk.culled !== culled) this.staticRenderCacheDirty = true;
     const objects = chunk.objects || [];
     if (culled) {
       for (const object of objects) {
@@ -1244,6 +1277,189 @@ export default class WorldChunkManager {
     chunk.culled = false;
     // Reaplica o LOD: ele é quem decide a visibilidade das camadas registradas.
     this.lodManager.applyChunk(chunk);
+  }
+
+  // Limites das geometrias de rua, derivados dos dados do próprio chunk.
+  // Não presume coordenadas, número de quadras ou tamanho fixo do mapa gerado.
+  getStaticRoadLayerBounds(chunk, depth) {
+    const bounds = { minX: Infinity, minY: Infinity, maxX: -Infinity, maxY: -Infinity };
+    let found = false;
+    const include = (point, padding) => {
+      bounds.minX = Math.min(bounds.minX, point.x - padding);
+      bounds.minY = Math.min(bounds.minY, point.y - padding);
+      bounds.maxX = Math.max(bounds.maxX, point.x + padding);
+      bounds.maxY = Math.max(bounds.maxY, point.y + padding);
+      found = true;
+    };
+
+    for (const item of chunk.record?.roads || []) {
+      const width = (Number(item.feature?.width_m) || 7) * PPM;
+      const sidewalk = Math.max(0, this.getSidewalkWidthMeters(item)) * PPM;
+      const totalWidth = width + sidewalk * 2;
+      if (depth === -3 && sidewalk <= 0) continue;
+
+      const strokeWidth = depth === -3 ? totalWidth + 5
+        : depth === -1.5 ? width + 9 : width + 3;
+      const roadRect = {
+        minX: chunk.rect.minX - totalWidth / 2 - 12,
+        minY: chunk.rect.minY - totalWidth / 2 - 12,
+        maxX: chunk.rect.maxX + totalWidth / 2 + 12,
+        maxY: chunk.rect.maxY + totalWidth / 2 + 12
+      };
+      const padding = strokeWidth / 2 + 4;
+
+      for (const line of item.lines || []) {
+        for (let i = 0; i < line.length - 1; i++) {
+          const segment = clipSegment(line[i], line[i + 1], roadRect);
+          if (!segment) continue;
+          include(segment[0], padding);
+          include(segment[1], padding);
+        }
+      }
+    }
+
+    if (!found) return null;
+    return {
+      minX: Math.floor(bounds.minX) - 2,
+      minY: Math.floor(bounds.minY) - 2,
+      maxX: Math.ceil(bounds.maxX) + 2,
+      maxY: Math.ceil(bounds.maxY) + 2
+    };
+  }
+
+  createStaticRoadLayerCache(chunk, group, sources) {
+    const depth = sources[0]?.depth;
+    if (!Number.isFinite(depth) || sources.some(source => source.depth !== depth)) return false;
+    const bounds = this.getStaticRoadLayerBounds(chunk, depth);
+    if (!bounds || !sources.length) return false;
+
+    const x = bounds.minX;
+    const y = bounds.minY;
+    const width = bounds.maxX - bounds.minX;
+    const height = bounds.maxY - bounds.minY;
+    const bytes = width * height * 4;
+    if (width <= 0 || height <= 0 ||
+        width > this.staticRenderCacheMaxTextureSize ||
+        height > this.staticRenderCacheMaxTextureSize ||
+        bytes > this.staticRenderCacheMaxLayerBytes ||
+        this.staticRenderCacheBytes + bytes > this.staticRenderCacheBudgetBytes) {
+      return false;
+    }
+
+    let texture = null;
+    try {
+      texture = this.scene.add.renderTexture(x, y, width, height)
+        .setOrigin(0).setDepth(depth);
+      texture.camera.setScroll(x, y);
+      texture.camera.setZoom(1);
+      texture.draw(sources);
+      this.addWorldObject(chunk, texture);
+
+      for (const source of sources) {
+        source.__staticCacheHidden = true;
+        source.setVisible(false);
+      }
+
+      chunk.staticRenderCaches ||= [];
+      chunk.staticRenderCaches.push({ group, depth, texture, sources, bytes });
+      chunk.staticRenderCacheBytes = (chunk.staticRenderCacheBytes || 0) + bytes;
+      this.staticRenderCacheBytes += bytes;
+      return true;
+    } catch (error) {
+      texture?.destroy?.();
+      console.warn("[Araçatexas] Cache estático de rua ignorado:", chunk.key, depth, error);
+      return false;
+    }
+  }
+
+  releaseStaticRenderCaches(chunk) {
+    const caches = chunk.staticRenderCaches || [];
+    if (!caches.length) return;
+
+    for (const cache of caches) {
+      cache.texture?.destroy?.();
+      for (const source of cache.sources) {
+        delete source.__staticCacheHidden;
+        if (!source.scene) continue;
+        if (chunk.culled) {
+          source.__cullHidden = true;
+          source.setVisible(false);
+        } else {
+          delete source.__cullHidden;
+          source.setVisible(true);
+        }
+      }
+    }
+    const bytes = chunk.staticRenderCacheBytes || 0;
+    this.staticRenderCacheBytes = Math.max(0, this.staticRenderCacheBytes - bytes);
+    if (bytes) this.staticRenderCacheEpoch++;
+    this.staticRenderCacheDirty = true;
+    chunk.staticRenderCacheSkippedGroups?.clear?.();
+    chunk.staticRenderCacheBytes = 0;
+    chunk.staticRenderCaches = [];
+    const cached = new Set(caches.map(cache => cache.texture));
+    chunk.objects = (chunk.objects || []).filter(object => !cached.has(object));
+  }
+
+  // Pré-renderiza só as camadas vetoriais de rua dos chunks visíveis.
+  // Uma camada por frame limita o pico de trabalho ao entrar numa região.
+  // Chunks de reserva liberam as texturas; o JSON e as geometrias-fonte permanecem intactos.
+  updateStaticRenderCaches() {
+    if (!this.staticRenderCacheDirty) return;
+
+    for (const chunk of this.loaded.values()) {
+      if (chunk.staticRenderCaches?.length &&
+          (chunk.state !== "loaded" || chunk.role !== "visible" || chunk.culled)) {
+        this.releaseStaticRenderCaches(chunk);
+      }
+    }
+
+    const camera = this.scene.cameras.main;
+    const centerX = camera.worldView.x + camera.worldView.width / 2;
+    const centerY = camera.worldView.y + camera.worldView.height / 2;
+    const visibleChunks = [...this.loaded.values()]
+      .filter(chunk => chunk.state === "loaded" && chunk.role === "visible" && !chunk.culled);
+
+    // Preenche primeiro a mesma camada em todos os chunks, para que dispositivos
+    // com orçamento menor não fiquem com alguns chunks completos e outros sem cache.
+    visibleChunks.sort((a, b) =>
+      this.getChunkDistance(a, centerX, centerY) -
+      this.getChunkDistance(b, centerX, centerY)
+    );
+    const preferredGroups = ["road-rim", "road-asphalt", "road-curb"];
+
+    for (const group of preferredGroups) {
+      for (const chunk of visibleChunks) {
+        const cached = (chunk.staticRenderCaches || []).some(cache => cache.group === group);
+        if (cached) continue;
+
+        const skippedAt = chunk.staticRenderCacheSkippedGroups?.get(group);
+        if (skippedAt === this.staticRenderCacheEpoch) continue;
+
+        const sources = (chunk.objects || []).filter(object =>
+          object?.scene && object.type === "Graphics" &&
+          object.__staticRenderCacheGroup === group &&
+          !object.__staticCacheHidden && object.visible !== false
+        );
+        if (!sources.length) {
+          chunk.staticRenderCacheSkippedGroups ||= new Map();
+          chunk.staticRenderCacheSkippedGroups.set(group, this.staticRenderCacheEpoch);
+          continue;
+        }
+
+        if (this.createStaticRoadLayerCache(chunk, group, sources)) {
+          chunk.staticRenderCacheSkippedGroups?.delete?.(group);
+          return;
+        }
+
+        // Evita recalcular bounds e tentar alocar a mesma textura em todo quadro.
+        // Uma liberação de cache muda o epoch e autoriza uma nova tentativa.
+        chunk.staticRenderCacheSkippedGroups ||= new Map();
+        chunk.staticRenderCacheSkippedGroups.set(group, this.staticRenderCacheEpoch);
+      }
+    }
+    // Nenhum grupo visível ficou pendente. A manutenção pode dormir até uma invalidação.
+    this.staticRenderCacheDirty = false;
   }
 
   getCollisionCandidates(x, y, radius = 12) {
@@ -2096,10 +2312,10 @@ export default class WorldChunkManager {
   fillLineJoints(graphics, line, radius, rect = null) {
     if (!line || line.length < 2) return;
     const first = line[0], last = line[line.length - 1];
-    const closed = line.length > 2 && first.x === last.x && first.y === last.y;
-    const indices = Array.isArray(line.jointIndices)
-      ? line.jointIndices
-      : computeRoadJointIndices(line);
+    const keyOf = point => Math.round(point.x) + "," + Math.round(point.y);
+    const shared = this.roundEndKeys;
+    const closed = first.x === last.x && first.y === last.y;
+    const ring = line.roundaboutRing === true;
     const fillAt = index => {
       const point = line[index];
       if (!point) return;
@@ -2107,47 +2323,55 @@ export default class WorldChunkManager {
           point.y < rect.minY || point.y > rect.maxY)) return;
       graphics.fillCircle(point.x, point.y, radius);
     };
-
-    for (const index of indices) fillAt(index);
-    if (closed) return;
-
-    const keyOf = point => Math.round(point.x) + "," + Math.round(point.y);
-    const shared = this.roundEndKeys;
-    // Pontas cortadas na grade do chunk precisam de uma junção para não deixar frestas.
-    const size = this.chunkSize;
-    const onChunkGrid = point =>
-      Math.abs(point.x - Math.round(point.x / size) * size) < 0.75 ||
-      Math.abs(point.y - Math.round(point.y / size) * size) < 0.75;
-    // As pontas do anel da rotatória são compartilhadas por trechos distintos.
-    const ring = line.roundaboutRing === true;
-    if (ring || shared?.has(keyOf(first)) || onChunkGrid(first)) fillAt(0);
-    if (ring || shared?.has(keyOf(last)) || onChunkGrid(last)) fillAt(line.length - 1);
+    // Curvas internas usam o join nativo; círculos apenas em emendas de vias e anéis.
+    if (ring || shared?.has(keyOf(first))) fillAt(0);
+    if (!closed && (ring || shared?.has(keyOf(last)))) fillAt(line.length - 1);
   }
-
   drawRoadStroke(graphics, line, rect, width, color, alpha) {
     graphics.lineStyle(width, color, alpha);
     graphics.fillStyle(color, alpha);
-    graphics.beginPath();
-    let previousEnd = null;
+    let pathOpen = false, previous = null;
     for (let i = 0; i < line.length - 1; i++) {
       const segment = clipSegment(line[i], line[i + 1], rect);
       if (!segment) {
-        previousEnd = null;
-        continue;
+        if (pathOpen) graphics.strokePath();
+        pathOpen = false; previous = null; continue;
       }
       const [a, b] = segment;
-      // Preserve the connection between adjacent clipped segments. A new subpath
-      // is needed only when the line actually leaves the chunk rectangle.
-      if (previousEnd && Math.abs(previousEnd.x - a.x) < 0.01 &&
-          Math.abs(previousEnd.y - a.y) < 0.01) {
-        graphics.lineTo(b.x, b.y);
+      const contiguous = pathOpen && previous && Math.hypot(previous.x - a.x, previous.y - a.y) <= 0.5;
+      if (!contiguous) {
+        if (pathOpen) graphics.strokePath();
+        graphics.beginPath(); graphics.moveTo(a.x, a.y); graphics.lineTo(b.x, b.y);
+        pathOpen = true;
       } else {
-        graphics.moveTo(a.x, a.y);
-        graphics.lineTo(b.x, b.y);
+        const vertex = line[i];
+        const before = line[i - 1], after = line[i + 1];
+        const fullyInside = vertex.x >= rect.minX && vertex.x <= rect.maxX &&
+          vertex.y >= rect.minY && vertex.y <= rect.maxY &&
+          Math.hypot(a.x - vertex.x, a.y - vertex.y) <= 0.5 &&
+          Math.hypot(previous.x - vertex.x, previous.y - vertex.y) <= 0.5;
+        let turn = 0;
+        if (fullyInside && before && after) {
+          const ux = vertex.x - before.x, uy = vertex.y - before.y;
+          const vx = after.x - vertex.x, vy = after.y - vertex.y;
+          const ul = Math.hypot(ux, uy), vl = Math.hypot(vx, vy);
+          if (ul > 1e-6 && vl > 1e-6) {
+            const dot = Math.max(-1, Math.min(1, (ux * vx + uy * vy) / (ul * vl)));
+            turn = Math.acos(dot) * 180 / Math.PI;
+          }
+        }
+        if (turn >= 25) {
+          // Avoid long native miters at sharp intersections; close with one local round join.
+          graphics.strokePath();
+          // Diagnostic variant: leave the sharp corner unfilled.
+          graphics.beginPath(); graphics.moveTo(a.x, a.y); graphics.lineTo(b.x, b.y);
+        } else {
+          graphics.lineTo(b.x, b.y);
+        }
       }
-      previousEnd = b;
+      previous = b;
     }
-    graphics.strokePath();
+    if (pathOpen) graphics.strokePath();
     this.fillLineJoints(graphics, line, width / 2, rect);
   }
 
@@ -2184,9 +2408,6 @@ export default class WorldChunkManager {
     const textureKey = "v4-surface-sidewalk";
     const expandedSurface = this.scene.textures.exists("exp-superficies");
     if (!expandedSurface && !this.scene.textures.exists(textureKey)) return;
-
-    // A faixa de calçada se estende totalWidth/2 para os lados do eixo da rua; a
-    // textura precisa cobrir essa largura além do chunk, senão sobra só o meio-fio cinza.
     const margin = 8 + Math.max(0, ...roadside.map(entry => entry.totalWidth / 2));
     const expandedRect = {
       minX: rect.minX - margin,
@@ -2194,69 +2415,48 @@ export default class WorldChunkManager {
       maxX: rect.maxX + margin,
       maxY: rect.maxY + margin
     };
-
-    // Máscara contínua: cada trecho da rua é traçado com a largura total da calçada.
-    // Junta redonda só nas curvas e esquinas (ver fillLineJoints); pontas ficam retas.
     const maskGraphics = this.scene.add.graphics();
     maskGraphics.fillStyle(0xffffff, 1);
-    // Caixa que a calçada realmente ocupa: a textura mascarada só precisa cobrir isso
-    // (antes cobria o chunk inteiro + margem, mesmo com a rua só num canto).
-    let bboxMinX = Infinity, bboxMinY = Infinity, bboxMaxX = -Infinity, bboxMaxY = -Infinity;
     for (const entry of roadside) {
       maskGraphics.lineStyle(entry.totalWidth, 0xffffff, 1);
-      const half = entry.totalWidth / 2;
       for (const line of entry.item.lines) {
-        // Draw each road line as one continuous path instead of stroking every
-        // segment separately, which creates artificial caps and tiny mask gaps.
         maskGraphics.beginPath();
-        let previousEnd = null;
+        let previous = null;
+        let hasPath = false;
         for (let i = 0; i < line.length - 1; i++) {
           const segment = clipSegment(line[i], line[i + 1], expandedRect);
-          if (!segment) {
-            previousEnd = null;
-            continue;
-          }
+          if (!segment) { previous = null; continue; }
           const [a, b] = segment;
-          bboxMinX = Math.min(bboxMinX, a.x - half, b.x - half);
-          bboxMaxX = Math.max(bboxMaxX, a.x + half, b.x + half);
-          bboxMinY = Math.min(bboxMinY, a.y - half, b.y - half);
-          bboxMaxY = Math.max(bboxMaxY, a.y + half, b.y + half);
-          if (previousEnd && Math.abs(previousEnd.x - a.x) < 0.01 &&
-              Math.abs(previousEnd.y - a.y) < 0.01) {
+          if (previous && Math.hypot(previous.x - a.x, previous.y - a.y) <= 0.5) {
             maskGraphics.lineTo(b.x, b.y);
           } else {
             maskGraphics.moveTo(a.x, a.y);
             maskGraphics.lineTo(b.x, b.y);
           }
-          previousEnd = b;
+          previous = b;
+          hasPath = true;
         }
-        maskGraphics.strokePath();
+        if (hasPath) maskGraphics.strokePath();
         this.fillLineJoints(maskGraphics, line, entry.totalWidth / 2, expandedRect);
       }
     }
     maskGraphics.setVisible(false);
-    // Sem nenhum trecho dentro do chunk: não há o que mascarar nem texturizar.
-    if (!Number.isFinite(bboxMinX)) {
-      maskGraphics.destroy();
-      return;
-    }
     const sidewalkMask = maskGraphics.createGeometryMask();
     this.addWorldObject(chunk, maskGraphics);
-
-    // Textura alinhada ao mundo (mesma tilePosition em todos os chunks) para não
-    // haver emenda visível entre chunks. Limitada à caixa da calçada, no máximo o
-    // retângulo expandido do chunk.
-    const sx = Math.max(expandedRect.minX, Math.floor(bboxMinX) - 2);
-    const sy = Math.max(expandedRect.minY, Math.floor(bboxMinY) - 2);
-    const sw = Math.min(expandedRect.maxX, Math.ceil(bboxMaxX) + 2) - sx;
-    const sh = Math.min(expandedRect.maxY, Math.ceil(bboxMaxY) + 2) - sy;
-    if (sw <= 0 || sh <= 0) return;
     const sidewalk = expandedSurface
-      ? this.scene.add.tileSprite(sx, sy, sw, sh, "exp-superficies", "calcada_concreto")
-      : this.scene.add.tileSprite(sx, sy, sw, sh, textureKey);
+      ? this.scene.add.tileSprite(
+          expandedRect.minX, expandedRect.minY,
+          this.chunkSize + margin * 2 + 1, this.chunkSize + margin * 2 + 1,
+          "exp-superficies", "calcada_concreto"
+        )
+      : this.scene.add.tileSprite(
+          expandedRect.minX, expandedRect.minY,
+          this.chunkSize + margin * 2 + 1, this.chunkSize + margin * 2 + 1,
+          textureKey
+        );
     sidewalk.setOrigin(0).setDepth(-2).setMask(sidewalkMask);
     sidewalk.setTileScale(expandedSurface ? 1 : 0.5, expandedSurface ? 1 : 0.5);
-    sidewalk.setTilePosition(sx, sy);
+    sidewalk.setTilePosition(expandedRect.minX, expandedRect.minY);
     this.addWorldObject(chunk, sidewalk);
   }
 
@@ -2297,6 +2497,7 @@ export default class WorldChunkManager {
     // A borda externa fica atrÃ¡s da textura; antes ela era desenhada por cima
     // da calÃ§ada e escondia completamente o material tileÃ¡vel.
     const curb = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(-3));
+    curb.__staticRenderCacheGroup = "road-curb";
     for (const item of record.roads) {
       const sidewalkMeters = this.getSidewalkWidthMeters(item);
       if (sidewalkMeters <= 0) continue;
@@ -2326,9 +2527,11 @@ export default class WorldChunkManager {
     const rimGraphics = this.addWorldObject(
       chunk, this.scene.add.graphics().setDepth(-1.5)
     );
+    rimGraphics.__staticRenderCacheGroup = "road-rim";
     const g = this.addWorldObject(
       chunk, this.scene.add.graphics().setDepth(useAsphaltTexture ? 1 : 0)
     );
+    g.__staticRenderCacheGroup = "road-asphalt";
     for (const item of record.roads) {
       const width = (item.feature.width_m || 7) * PPM;
       const sidewalkMeters = this.getSidewalkWidthMeters(item);
