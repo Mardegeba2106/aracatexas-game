@@ -1,0 +1,4302 @@
+{
+  "generatedAt": "2026-12-22T03:26:50.581Z",
+  "environment": {
+    "browser": "Chrome headless",
+    "resolution": "1364x653 CSS",
+    "deviceScaleFactor": 1,
+    "rendererExpected": "AMD Radeon hardware GPU, runtime verified; no forced SwiftShader",
+    "sampleMs": 6000,
+    "maxWaitMs": 45000,
+    "center": {
+      "x": -3218,
+      "y": -684
+    },
+    "zooms": [
+      1.12,
+      0.42,
+      0.25,
+      0.2
+    ],
+    "order": [
+      "pre-curves-d01f444",
+      "curves-intro-645dab2",
+      "main-1a2219e",
+      "pilot-working-tree",
+      "pilot-working-tree",
+      "main-1a2219e",
+      "curves-intro-645dab2",
+      "pre-curves-d01f444"
+    ]
+  },
+  "runtimeInfo": {
+    "title": "Araçatexas · Protótipo jogável",
+    "viewport": {
+      "w": 1346,
+      "h": 501
+    },
+    "renderer": {
+      "type": 2,
+      "constructor": "WebGLRenderer",
+      "gpu": {
+        "vendor": "Google Inc. (AMD)",
+        "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    },
+    "deviceMemory": 16,
+    "heap": {
+      "used": 333888210,
+      "total": 383430454,
+      "limit": 4395630592
+    },
+    "mapMeta": {
+      "blocks": 150,
+      "lots": 2178,
+      "buildings": 0,
+      "roads": 210,
+      "trees": 0,
+      "osm_elements": 1112
+    }
+  },
+  "results": [
+    {
+      "order": 1,
+      "version": "pre-curves-d01f444",
+      "zoom": 1.12,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2118,
+      "visibleStableMs": 3,
+      "allStableMs": 3,
+      "waitSnapshot": {
+        "loaded": 36,
+        "visible": 6,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 36
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 1.12,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -3819,
+            "y": -908,
+            "w": 1202,
+            "h": 447
+          }
+        },
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "prefetch": 14,
+          "reserve": 16,
+          "culled": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "data": {
+          "blocks": 61,
+          "lots": 171,
+          "roads": 73,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 30,
+          "houses": 22,
+          "houseKeys": 22,
+          "properties": 25
+        },
+        "objects": {
+          "scene": 666,
+          "chunk": 633,
+          "visible": 590,
+          "graphics": 230,
+          "images": 139,
+          "typeCounts": {
+            "TileSprite": 219,
+            "Graphics": 230,
+            "Image": 139,
+            "Text": 2
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 399542937,
+          "total": 446071993
+        },
+        "housesStats": {
+          "drawn": 25,
+          "chunks": 40,
+          "maxChunkMs": 8.799999997019768,
+          "totalMs": 23.400000020861626
+        },
+        "propertyStats": {
+          "drawn": 25,
+          "chunks": 40,
+          "maxChunkMs": 10.099999994039536,
+          "totalMs": 48.29999999701977
+        }
+      },
+      "frame": {
+        "n": 360,
+        "meanMs": 16.66888888888889,
+        "medianMs": 16.69999999999891,
+        "p90Ms": 16.899999999999636,
+        "p95Ms": 17,
+        "p99Ms": 17.200000000000728,
+        "maxMs": 17.30000000000109,
+        "fpsMean": 59.99200106652446,
+        "fpsMedian": 59.880239520962,
+        "over16_7": 126,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "pending": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "houses": {
+          "collisions": 22,
+          "keys": 22,
+          "drawn": 25
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 355826183,
+          "total": 411938767
+        },
+        "chunkObjectCount": 633
+      }
+    },
+    {
+      "order": 1,
+      "version": "pre-curves-d01f444",
+      "zoom": 0.42,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2363,
+      "visibleStableMs": 0,
+      "allStableMs": 0,
+      "waitSnapshot": {
+        "loaded": 53,
+        "visible": 21,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 50,
+          "empty": 3
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.42,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -4820,
+            "y": -1281,
+            "w": 3205,
+            "h": 1193
+          }
+        },
+        "chunks": {
+          "loaded": 53,
+          "visible": 21,
+          "prefetch": 24,
+          "reserve": 8,
+          "culled": 0,
+          "states": {
+            "loaded": 50,
+            "empty": 3
+          }
+        },
+        "data": {
+          "blocks": 89,
+          "lots": 245,
+          "roads": 102,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 48,
+          "houses": 48,
+          "houseKeys": 48,
+          "properties": 54
+        },
+        "objects": {
+          "scene": 1160,
+          "chunk": 1127,
+          "visible": 851,
+          "graphics": 359,
+          "images": 129,
+          "typeCounts": {
+            "TileSprite": 363,
+            "Graphics": 359,
+            "Image": 129
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 412971910,
+          "total": 464389246
+        },
+        "housesStats": {
+          "drawn": 54,
+          "chunks": 62,
+          "maxChunkMs": 8.799999997019768,
+          "totalMs": 31.900000005960464
+        },
+        "propertyStats": {
+          "drawn": 54,
+          "chunks": 62,
+          "maxChunkMs": 10.099999994039536,
+          "totalMs": 94.10000002384186
+        }
+      },
+      "frame": {
+        "n": 360,
+        "meanMs": 16.668055555555554,
+        "medianMs": 16.69999999999891,
+        "p90Ms": 16.799999999999272,
+        "p95Ms": 16.899999999997817,
+        "p99Ms": 17.200000000000728,
+        "maxMs": 17.299999999999272,
+        "fpsMean": 59.99500041663195,
+        "fpsMedian": 59.880239520962,
+        "over16_7": 179,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 53,
+          "visible": 21,
+          "pending": 0,
+          "states": {
+            "loaded": 50,
+            "empty": 3
+          }
+        },
+        "houses": {
+          "collisions": 48,
+          "keys": 48,
+          "drawn": 54
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 399075252,
+          "total": 443009096
+        },
+        "chunkObjectCount": 1127
+      }
+    },
+    {
+      "order": 1,
+      "version": "pre-curves-d01f444",
+      "zoom": 0.25,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 3156,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 91,
+        "visible": 55,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 83,
+          "empty": 8
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.25,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -5910,
+            "y": -1686,
+            "w": 5384,
+            "h": 2004
+          }
+        },
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "prefetch": 36,
+          "reserve": 0,
+          "culled": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "data": {
+          "blocks": 151,
+          "lots": 412,
+          "roads": 160,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 94,
+          "houses": 77,
+          "houseKeys": 77,
+          "properties": 83
+        },
+        "objects": {
+          "scene": 1972,
+          "chunk": 1939,
+          "visible": 1034,
+          "graphics": 587,
+          "images": 151,
+          "typeCounts": {
+            "TileSprite": 296,
+            "Graphics": 587,
+            "Image": 151
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 476164667,
+          "total": 546744259
+        },
+        "housesStats": {
+          "drawn": 83,
+          "chunks": 99,
+          "maxChunkMs": 8.799999997019768,
+          "totalMs": 40.900000020861626
+        },
+        "propertyStats": {
+          "drawn": 83,
+          "chunks": 99,
+          "maxChunkMs": 10.099999994039536,
+          "totalMs": 147.5
+        }
+      },
+      "frame": {
+        "n": 360,
+        "meanMs": 16.668055555555554,
+        "medianMs": 16.69999999999709,
+        "p90Ms": 16.799999999999272,
+        "p95Ms": 16.799999999999272,
+        "p99Ms": 17.100000000002183,
+        "maxMs": 17.5,
+        "fpsMean": 59.99500041663195,
+        "fpsMedian": 59.880239520968516,
+        "over16_7": 178,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "pending": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "houses": {
+          "collisions": 77,
+          "keys": 77,
+          "drawn": 83
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 483626231,
+          "total": 546744259
+        },
+        "chunkObjectCount": 1939
+      }
+    },
+    {
+      "order": 1,
+      "version": "pre-curves-d01f444",
+      "zoom": 0.2,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 3168,
+      "visibleStableMs": 0,
+      "allStableMs": 0,
+      "waitSnapshot": {
+        "loaded": 128,
+        "visible": 84,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 119,
+          "empty": 9
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.2,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -6583,
+            "y": -1937,
+            "w": 6730,
+            "h": 2505
+          }
+        },
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "prefetch": 44,
+          "reserve": 0,
+          "culled": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "data": {
+          "blocks": 206,
+          "lots": 613,
+          "roads": 193,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 126,
+          "houses": 108,
+          "houseKeys": 108,
+          "properties": 114
+        },
+        "objects": {
+          "scene": 2758,
+          "chunk": 2725,
+          "visible": 1427,
+          "graphics": 864,
+          "images": 169,
+          "typeCounts": {
+            "TileSprite": 394,
+            "Graphics": 864,
+            "Image": 169
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 578550271,
+          "total": 626648235
+        },
+        "housesStats": {
+          "drawn": 114,
+          "chunks": 135,
+          "maxChunkMs": 8.799999997019768,
+          "totalMs": 51.90000003576279
+        },
+        "propertyStats": {
+          "drawn": 114,
+          "chunks": 135,
+          "maxChunkMs": 10.099999994039536,
+          "totalMs": 203.59999999403954
+        }
+      },
+      "frame": {
+        "n": 360,
+        "meanMs": 16.668055555555554,
+        "medianMs": 16.69999999999709,
+        "p90Ms": 16.799999999995634,
+        "p95Ms": 16.80000000000291,
+        "p99Ms": 17.19999999999709,
+        "maxMs": 17.60000000000582,
+        "fpsMean": 59.99500041663195,
+        "fpsMedian": 59.880239520968516,
+        "over16_7": 107,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "pending": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "houses": {
+          "collisions": 108,
+          "keys": 108,
+          "drawn": 114
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 556594939,
+          "total": 626648235
+        },
+        "chunkObjectCount": 2725
+      }
+    },
+    {
+      "order": 2,
+      "version": "curves-intro-645dab2",
+      "zoom": 1.12,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2981,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 36,
+        "visible": 6,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 36
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 1.12,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -3819,
+            "y": -908,
+            "w": 1202,
+            "h": 447
+          }
+        },
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "prefetch": 14,
+          "reserve": 16,
+          "culled": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "data": {
+          "blocks": 61,
+          "lots": 169,
+          "roads": 73,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 28,
+          "houses": 23,
+          "houseKeys": 23,
+          "properties": 25
+        },
+        "objects": {
+          "scene": 693,
+          "chunk": 660,
+          "visible": 592,
+          "graphics": 269,
+          "images": 142,
+          "typeCounts": {
+            "TileSprite": 179,
+            "Graphics": 269,
+            "Image": 142,
+            "Text": 2
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 743705716,
+          "total": 807692924
+        },
+        "housesStats": {
+          "drawn": 25,
+          "chunks": 39,
+          "maxChunkMs": 7,
+          "totalMs": 16.599999994039536
+        },
+        "propertyStats": {
+          "drawn": 25,
+          "chunks": 39,
+          "maxChunkMs": 10.5,
+          "totalMs": 48.1000000089407
+        }
+      },
+      "frame": {
+        "n": 168,
+        "meanMs": 35.81666666666666,
+        "medianMs": 33.30000000000109,
+        "p90Ms": 50,
+        "p95Ms": 50,
+        "p99Ms": 50.79999999999927,
+        "maxMs": 83.5,
+        "fpsMean": 27.91996277338297,
+        "fpsMedian": 30.030030030029046,
+        "over16_7": 159,
+        "over33_3": 113,
+        "over50": 8
+      },
+      "after": {
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "pending": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "houses": {
+          "collisions": 23,
+          "keys": 23,
+          "drawn": 25
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 710962659,
+          "total": 780050203
+        },
+        "chunkObjectCount": 660
+      }
+    },
+    {
+      "order": 2,
+      "version": "curves-intro-645dab2",
+      "zoom": 0.42,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 4154,
+      "visibleStableMs": 36,
+      "allStableMs": 36,
+      "waitSnapshot": {
+        "loaded": 53,
+        "visible": 21,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 50,
+          "empty": 3
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.42,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -4820,
+            "y": -1281,
+            "w": 3205,
+            "h": 1193
+          }
+        },
+        "chunks": {
+          "loaded": 53,
+          "visible": 21,
+          "prefetch": 24,
+          "reserve": 8,
+          "culled": 0,
+          "states": {
+            "loaded": 50,
+            "empty": 3
+          }
+        },
+        "data": {
+          "blocks": 88,
+          "lots": 241,
+          "roads": 101,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 46,
+          "houses": 48,
+          "houseKeys": 48,
+          "properties": 54
+        },
+        "objects": {
+          "scene": 1167,
+          "chunk": 1134,
+          "visible": 831,
+          "graphics": 396,
+          "images": 129,
+          "typeCounts": {
+            "TileSprite": 306,
+            "Graphics": 396,
+            "Image": 129
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 780222918,
+          "total": 852990854
+        },
+        "housesStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 7,
+          "totalMs": 25.00000001490116
+        },
+        "propertyStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 11.099999994039536,
+          "totalMs": 100.80000001192093
+        }
+      },
+      "frame": {
+        "n": 185,
+        "meanMs": 32.52540540540541,
+        "medianMs": 33.29999999999927,
+        "p90Ms": 33.400000000001455,
+        "p95Ms": 33.599999999998545,
+        "p99Ms": 50,
+        "maxMs": 50.20000000000073,
+        "fpsMean": 30.745197101641956,
+        "fpsMedian": 30.030030030030687,
+        "over16_7": 176,
+        "over33_3": 92,
+        "over50": 2
+      },
+      "after": {
+        "chunks": {
+          "loaded": 53,
+          "visible": 21,
+          "pending": 0,
+          "states": {
+            "loaded": 50,
+            "empty": 3
+          }
+        },
+        "houses": {
+          "collisions": 48,
+          "keys": 48,
+          "drawn": 54
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 777618158,
+          "total": 852991286
+        },
+        "chunkObjectCount": 1134
+      }
+    },
+    {
+      "order": 2,
+      "version": "curves-intro-645dab2",
+      "zoom": 0.25,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 6237,
+      "visibleStableMs": 41,
+      "allStableMs": 41,
+      "waitSnapshot": {
+        "loaded": 91,
+        "visible": 55,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 83,
+          "empty": 8
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.25,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -5910,
+            "y": -1686,
+            "w": 5384,
+            "h": 2004
+          }
+        },
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "prefetch": 36,
+          "reserve": 0,
+          "culled": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "data": {
+          "blocks": 151,
+          "lots": 412,
+          "roads": 160,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 94,
+          "houses": 77,
+          "houseKeys": 77,
+          "properties": 83
+        },
+        "objects": {
+          "scene": 2019,
+          "chunk": 1986,
+          "visible": 1022,
+          "graphics": 654,
+          "images": 151,
+          "typeCounts": {
+            "TileSprite": 217,
+            "Graphics": 654,
+            "Image": 151
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 884938089,
+          "total": 961620545
+        },
+        "housesStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 7,
+          "totalMs": 33.29999999701977
+        },
+        "propertyStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 11.099999994039536,
+          "totalMs": 156.3999999910593
+        }
+      },
+      "frame": {
+        "n": 168,
+        "meanMs": 35.717261904761905,
+        "medianMs": 33.30000000000291,
+        "p90Ms": 50,
+        "p95Ms": 50,
+        "p99Ms": 50.099999999998545,
+        "maxMs": 50.10000000000582,
+        "fpsMean": 27.99766686109491,
+        "fpsMedian": 30.030030030027405,
+        "over16_7": 168,
+        "over33_3": 120,
+        "over50": 4
+      },
+      "after": {
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "pending": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "houses": {
+          "collisions": 77,
+          "keys": 77,
+          "drawn": 83
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 900224433,
+          "total": 961620905
+        },
+        "chunkObjectCount": 1986
+      }
+    },
+    {
+      "order": 2,
+      "version": "curves-intro-645dab2",
+      "zoom": 0.2,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 5947,
+      "visibleStableMs": 35,
+      "allStableMs": 35,
+      "waitSnapshot": {
+        "loaded": 128,
+        "visible": 84,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 119,
+          "empty": 9
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.2,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -6583,
+            "y": -1937,
+            "w": 6730,
+            "h": 2505
+          }
+        },
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "prefetch": 44,
+          "reserve": 0,
+          "culled": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "data": {
+          "blocks": 206,
+          "lots": 613,
+          "roads": 193,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 126,
+          "houses": 108,
+          "houseKeys": 108,
+          "properties": 114
+        },
+        "objects": {
+          "scene": 2840,
+          "chunk": 2807,
+          "visible": 1426,
+          "graphics": 955,
+          "images": 169,
+          "typeCounts": {
+            "TileSprite": 302,
+            "Graphics": 955,
+            "Image": 169
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1021204233,
+          "total": 1082579581
+        },
+        "housesStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 7,
+          "totalMs": 42.30000002682209
+        },
+        "propertyStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 11.099999994039536,
+          "totalMs": 210.20000000298023
+        }
+      },
+      "frame": {
+        "n": 152,
+        "meanMs": 39.58947368421052,
+        "medianMs": 33.400000000001455,
+        "p90Ms": 50,
+        "p95Ms": 50.099999999998545,
+        "p99Ms": 50.10000000000582,
+        "maxMs": 50.10000000000582,
+        "fpsMean": 25.259239563945766,
+        "fpsMedian": 29.94011976047774,
+        "over16_7": 152,
+        "over33_3": 123,
+        "over50": 13
+      },
+      "after": {
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "pending": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "houses": {
+          "collisions": 108,
+          "keys": 108,
+          "drawn": 114
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1033234353,
+          "total": 1082580013
+        },
+        "chunkObjectCount": 2807
+      }
+    },
+    {
+      "order": 3,
+      "version": "main-1a2219e",
+      "zoom": 1.12,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2380,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 36,
+        "visible": 6,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 36
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 1.12,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -3819,
+            "y": -908,
+            "w": 1202,
+            "h": 447
+          }
+        },
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "prefetch": 14,
+          "reserve": 16,
+          "culled": 20,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "data": {
+          "blocks": 62,
+          "lots": 169,
+          "roads": 75,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 30,
+          "houses": 25,
+          "houseKeys": 25,
+          "properties": 28
+        },
+        "objects": {
+          "scene": 646,
+          "chunk": 613,
+          "visible": 322,
+          "graphics": 135,
+          "images": 99,
+          "typeCounts": {
+            "TileSprite": 86,
+            "Graphics": 135,
+            "Image": 99,
+            "Text": 2
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1132475896,
+          "total": 1193642564
+        },
+        "housesStats": {
+          "drawn": 28,
+          "chunks": 41,
+          "maxChunkMs": 5.199999988079071,
+          "totalMs": 16.5
+        },
+        "propertyStats": {
+          "drawn": 28,
+          "chunks": 41,
+          "maxChunkMs": 9.5,
+          "totalMs": 51.80000004172325
+        }
+      },
+      "frame": {
+        "n": 359,
+        "meanMs": 16.714484679665738,
+        "medianMs": 16.69999999999891,
+        "p90Ms": 16.800000000000182,
+        "p95Ms": 16.80000000000109,
+        "p99Ms": 17,
+        "maxMs": 33.29999999999927,
+        "fpsMean": 59.82834763769686,
+        "fpsMedian": 59.880239520962,
+        "over16_7": 134,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "pending": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "houses": {
+          "collisions": 25,
+          "keys": 25,
+          "drawn": 28
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1113551442,
+          "total": 1174091530
+        },
+        "chunkObjectCount": 613
+      }
+    },
+    {
+      "order": 3,
+      "version": "main-1a2219e",
+      "zoom": 0.42,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2385,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 51,
+        "visible": 21,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 48,
+          "empty": 3
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.42,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -4820,
+            "y": -1281,
+            "w": 3205,
+            "h": 1193
+          }
+        },
+        "chunks": {
+          "loaded": 51,
+          "visible": 21,
+          "prefetch": 24,
+          "reserve": 6,
+          "culled": 9,
+          "states": {
+            "loaded": 48,
+            "empty": 3
+          }
+        },
+        "data": {
+          "blocks": 85,
+          "lots": 232,
+          "roads": 100,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 46,
+          "houses": 48,
+          "houseKeys": 48,
+          "properties": 54
+        },
+        "objects": {
+          "scene": 1078,
+          "chunk": 1045,
+          "visible": 493,
+          "graphics": 227,
+          "images": 32,
+          "typeCounts": {
+            "TileSprite": 234,
+            "Graphics": 227,
+            "Image": 32
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1152872461,
+          "total": 1217173721
+        },
+        "housesStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 5.199999988079071,
+          "totalMs": 23.00000001490116
+        },
+        "propertyStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 9.5,
+          "totalMs": 96.40000003576279
+        }
+      },
+      "frame": {
+        "n": 341,
+        "meanMs": 17.59648093841642,
+        "medianMs": 16.700000000000728,
+        "p90Ms": 16.799999999999272,
+        "p95Ms": 33.29999999999927,
+        "p99Ms": 33.399999999999636,
+        "maxMs": 33.400000000001455,
+        "fpsMean": 56.829544697020204,
+        "fpsMedian": 59.88023952095548,
+        "over16_7": 190,
+        "over33_3": 9,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 51,
+          "visible": 21,
+          "pending": 0,
+          "states": {
+            "loaded": 48,
+            "empty": 3
+          }
+        },
+        "houses": {
+          "collisions": 48,
+          "keys": 48,
+          "drawn": 54
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1149994545,
+          "total": 1217173937
+        },
+        "chunkObjectCount": 1045
+      }
+    },
+    {
+      "order": 3,
+      "version": "main-1a2219e",
+      "zoom": 0.25,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 4090,
+      "visibleStableMs": 16,
+      "allStableMs": 16,
+      "waitSnapshot": {
+        "loaded": 91,
+        "visible": 55,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 83,
+          "empty": 8
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.25,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -5910,
+            "y": -1686,
+            "w": 5384,
+            "h": 2004
+          }
+        },
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "prefetch": 36,
+          "reserve": 0,
+          "culled": 1,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "data": {
+          "blocks": 151,
+          "lots": 412,
+          "roads": 160,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 94,
+          "houses": 77,
+          "houseKeys": 77,
+          "properties": 83
+        },
+        "objects": {
+          "scene": 1885,
+          "chunk": 1852,
+          "visible": 569,
+          "graphics": 420,
+          "images": 0,
+          "typeCounts": {
+            "TileSprite": 149,
+            "Graphics": 420
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1230873622,
+          "total": 1297840758
+        },
+        "housesStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 5.199999988079071,
+          "totalMs": 32.90000003576279
+        },
+        "propertyStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 9.5,
+          "totalMs": 148.60000002384186
+        }
+      },
+      "frame": {
+        "n": 214,
+        "meanMs": 28.039252336448587,
+        "medianMs": 33.29999999999927,
+        "p90Ms": 33.400000000001455,
+        "p95Ms": 33.400000000001455,
+        "p99Ms": 33.70000000000073,
+        "maxMs": 50.099999999998545,
+        "fpsMean": 35.664289047396856,
+        "fpsMedian": 30.030030030030687,
+        "over16_7": 171,
+        "over33_3": 82,
+        "over50": 1
+      },
+      "after": {
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "pending": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "houses": {
+          "collisions": 77,
+          "keys": 77,
+          "drawn": 83
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1227499550,
+          "total": 1297841154
+        },
+        "chunkObjectCount": 1852
+      }
+    },
+    {
+      "order": 3,
+      "version": "main-1a2219e",
+      "zoom": 0.2,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 5260,
+      "visibleStableMs": 28,
+      "allStableMs": 28,
+      "waitSnapshot": {
+        "loaded": 128,
+        "visible": 84,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 119,
+          "empty": 9
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.2,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -6583,
+            "y": -1937,
+            "w": 6730,
+            "h": 2505
+          }
+        },
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "prefetch": 44,
+          "reserve": 0,
+          "culled": 14,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "data": {
+          "blocks": 206,
+          "lots": 613,
+          "roads": 193,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 126,
+          "houses": 108,
+          "houseKeys": 108,
+          "properties": 114
+        },
+        "objects": {
+          "scene": 2658,
+          "chunk": 2625,
+          "visible": 723,
+          "graphics": 533,
+          "images": 0,
+          "typeCounts": {
+            "TileSprite": 190,
+            "Graphics": 533
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1279667954,
+          "total": 1345905322
+        },
+        "housesStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 5.199999988079071,
+          "totalMs": 42.400000020861626
+        },
+        "propertyStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 9.5,
+          "totalMs": 201.60000005364418
+        }
+      },
+      "frame": {
+        "n": 182,
+        "meanMs": 33.06153846153845,
+        "medianMs": 33.30000000000291,
+        "p90Ms": 33.5,
+        "p95Ms": 49.900000000001455,
+        "p99Ms": 50,
+        "maxMs": 50.099999999998545,
+        "fpsMean": 30.246626337831565,
+        "fpsMedian": 30.030030030027405,
+        "over16_7": 172,
+        "over33_3": 126,
+        "over50": 2
+      },
+      "after": {
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "pending": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "houses": {
+          "collisions": 108,
+          "keys": 108,
+          "drawn": 114
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1280570974,
+          "total": 1345905718
+        },
+        "chunkObjectCount": 2625
+      }
+    },
+    {
+      "order": 4,
+      "version": "pilot-working-tree",
+      "zoom": 1.12,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2402,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 36,
+        "visible": 6,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 36
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 1.12,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -3819,
+            "y": -908,
+            "w": 1202,
+            "h": 447
+          }
+        },
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "prefetch": 14,
+          "reserve": 16,
+          "culled": 20,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "data": {
+          "blocks": 62,
+          "lots": 170,
+          "roads": 75,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 28,
+          "houses": 23,
+          "houseKeys": 23,
+          "properties": 26
+        },
+        "objects": {
+          "scene": 643,
+          "chunk": 610,
+          "visible": 322,
+          "graphics": 117,
+          "images": 99,
+          "typeCounts": {
+            "TileSprite": 86,
+            "Graphics": 117,
+            "Image": 99,
+            "RenderTexture": 18,
+            "Text": 2
+          }
+        },
+        "renderCache": {
+          "bytes": 26997924,
+          "layers": 18,
+          "dirty": false
+        },
+        "heap": {
+          "used": 1391216471,
+          "total": 1454228679
+        },
+        "housesStats": {
+          "drawn": 26,
+          "chunks": 41,
+          "maxChunkMs": 3.2999999970197678,
+          "totalMs": 12.100000038743019
+        },
+        "propertyStats": {
+          "drawn": 26,
+          "chunks": 41,
+          "maxChunkMs": 11.800000011920929,
+          "totalMs": 53.79999999701977
+        }
+      },
+      "frame": {
+        "n": 359,
+        "meanMs": 16.714206128133704,
+        "medianMs": 16.69999999999891,
+        "p90Ms": 16.799999999999272,
+        "p95Ms": 16.80000000000109,
+        "p99Ms": 17,
+        "maxMs": 33.399999999999636,
+        "fpsMean": 59.82934471035265,
+        "fpsMedian": 59.880239520962,
+        "over16_7": 136,
+        "over33_3": 1,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "pending": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "houses": {
+          "collisions": 23,
+          "keys": 23,
+          "drawn": 26
+        },
+        "cache": {
+          "bytes": 26997924,
+          "layers": 18
+        },
+        "heap": {
+          "used": 1330047248,
+          "total": 1386123412
+        },
+        "chunkObjectCount": 610
+      }
+    },
+    {
+      "order": 4,
+      "version": "pilot-working-tree",
+      "zoom": 0.42,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2367,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 52,
+        "visible": 21,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 49,
+          "empty": 3
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.42,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -4820,
+            "y": -1281,
+            "w": 3205,
+            "h": 1193
+          }
+        },
+        "chunks": {
+          "loaded": 52,
+          "visible": 21,
+          "prefetch": 24,
+          "reserve": 7,
+          "culled": 10,
+          "states": {
+            "loaded": 49,
+            "empty": 3
+          }
+        },
+        "data": {
+          "blocks": 87,
+          "lots": 237,
+          "roads": 101,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 46,
+          "houses": 48,
+          "houseKeys": 48,
+          "properties": 54
+        },
+        "objects": {
+          "scene": 1120,
+          "chunk": 1087,
+          "visible": 493,
+          "graphics": 193,
+          "images": 32,
+          "typeCounts": {
+            "TileSprite": 234,
+            "Graphics": 193,
+            "Image": 32,
+            "RenderTexture": 34
+          }
+        },
+        "renderCache": {
+          "bytes": 41861344,
+          "layers": 34,
+          "dirty": false
+        },
+        "heap": {
+          "used": 1365488357,
+          "total": 1433051053
+        },
+        "housesStats": {
+          "drawn": 54,
+          "chunks": 62,
+          "maxChunkMs": 3.2999999970197678,
+          "totalMs": 20.799999982118607
+        },
+        "propertyStats": {
+          "drawn": 54,
+          "chunks": 62,
+          "maxChunkMs": 11.800000011920929,
+          "totalMs": 102.20000004768372
+        }
+      },
+      "frame": {
+        "n": 358,
+        "meanMs": 16.76117318435754,
+        "medianMs": 16.69999999999709,
+        "p90Ms": 16.799999999999272,
+        "p95Ms": 16.799999999999272,
+        "p99Ms": 16.900000000001455,
+        "maxMs": 33.5,
+        "fpsMean": 59.661694858761784,
+        "fpsMedian": 59.880239520968516,
+        "over16_7": 175,
+        "over33_3": 2,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 52,
+          "visible": 21,
+          "pending": 0,
+          "states": {
+            "loaded": 49,
+            "empty": 3
+          }
+        },
+        "houses": {
+          "collisions": 48,
+          "keys": 48,
+          "drawn": 54
+        },
+        "cache": {
+          "bytes": 41861344,
+          "layers": 34
+        },
+        "heap": {
+          "used": 1367538381,
+          "total": 1433051089
+        },
+        "chunkObjectCount": 1087
+      }
+    },
+    {
+      "order": 4,
+      "version": "pilot-working-tree",
+      "zoom": 0.25,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 3827,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 91,
+        "visible": 55,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 83,
+          "empty": 8
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.25,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -5910,
+            "y": -1686,
+            "w": 5384,
+            "h": 2004
+          }
+        },
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "prefetch": 36,
+          "reserve": 0,
+          "culled": 1,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "data": {
+          "blocks": 151,
+          "lots": 412,
+          "roads": 160,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 94,
+          "houses": 77,
+          "houseKeys": 77,
+          "properties": 83
+        },
+        "objects": {
+          "scene": 1919,
+          "chunk": 1886,
+          "visible": 569,
+          "graphics": 386,
+          "images": 0,
+          "typeCounts": {
+            "TileSprite": 149,
+            "Graphics": 386,
+            "RenderTexture": 34
+          }
+        },
+        "renderCache": {
+          "bytes": 41861344,
+          "layers": 34,
+          "dirty": false
+        },
+        "heap": {
+          "used": 1456519543,
+          "total": 1513717919
+        },
+        "housesStats": {
+          "drawn": 83,
+          "chunks": 99,
+          "maxChunkMs": 3.2999999970197678,
+          "totalMs": 31.999999955296516
+        },
+        "propertyStats": {
+          "drawn": 83,
+          "chunks": 99,
+          "maxChunkMs": 11.800000011920929,
+          "totalMs": 154.3999999910593
+        }
+      },
+      "frame": {
+        "n": 244,
+        "meanMs": 24.59180327868853,
+        "medianMs": 16.80000000000291,
+        "p90Ms": 33.39999999999782,
+        "p95Ms": 33.400000000001455,
+        "p99Ms": 33.5,
+        "maxMs": 49.900000000001455,
+        "fpsMean": 40.66395573628424,
+        "fpsMedian": 59.523809523799216,
+        "over16_7": 184,
+        "over33_3": 56,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "pending": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "houses": {
+          "collisions": 77,
+          "keys": 77,
+          "drawn": 83
+        },
+        "cache": {
+          "bytes": 41861344,
+          "layers": 34
+        },
+        "heap": {
+          "used": 1458873547,
+          "total": 1513718279
+        },
+        "chunkObjectCount": 1886
+      }
+    },
+    {
+      "order": 4,
+      "version": "pilot-working-tree",
+      "zoom": 0.2,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 4648,
+      "visibleStableMs": 25,
+      "allStableMs": 25,
+      "waitSnapshot": {
+        "loaded": 128,
+        "visible": 84,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 119,
+          "empty": 9
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.2,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -6583,
+            "y": -1937,
+            "w": 6730,
+            "h": 2505
+          }
+        },
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "prefetch": 44,
+          "reserve": 0,
+          "culled": 14,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "data": {
+          "blocks": 206,
+          "lots": 613,
+          "roads": 193,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 126,
+          "houses": 108,
+          "houseKeys": 108,
+          "properties": 114
+        },
+        "objects": {
+          "scene": 2692,
+          "chunk": 2659,
+          "visible": 723,
+          "graphics": 499,
+          "images": 0,
+          "typeCounts": {
+            "TileSprite": 190,
+            "Graphics": 499,
+            "RenderTexture": 34
+          }
+        },
+        "renderCache": {
+          "bytes": 41861344,
+          "layers": 34,
+          "dirty": false
+        },
+        "heap": {
+          "used": 1526553643,
+          "total": 1579858531
+        },
+        "housesStats": {
+          "drawn": 114,
+          "chunks": 135,
+          "maxChunkMs": 3.2999999970197678,
+          "totalMs": 41.99999997019768
+        },
+        "propertyStats": {
+          "drawn": 114,
+          "chunks": 135,
+          "maxChunkMs": 11.800000011920929,
+          "totalMs": 211.09999994933605
+        }
+      },
+      "frame": {
+        "n": 205,
+        "meanMs": 29.351707317073163,
+        "medianMs": 33.30000000000291,
+        "p90Ms": 33.400000000001455,
+        "p95Ms": 33.5,
+        "p99Ms": 33.700000000004366,
+        "maxMs": 50.099999999998545,
+        "fpsMean": 34.069568396735974,
+        "fpsMedian": 30.030030030027405,
+        "over16_7": 168,
+        "over33_3": 114,
+        "over50": 1
+      },
+      "after": {
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "pending": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "houses": {
+          "collisions": 108,
+          "keys": 108,
+          "drawn": 114
+        },
+        "cache": {
+          "bytes": 41861344,
+          "layers": 34
+        },
+        "heap": {
+          "used": 1537107899,
+          "total": 1579858963
+        },
+        "chunkObjectCount": 2659
+      }
+    },
+    {
+      "order": 5,
+      "version": "pilot-working-tree",
+      "zoom": 1.12,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2367,
+      "visibleStableMs": 9,
+      "allStableMs": 9,
+      "waitSnapshot": {
+        "loaded": 36,
+        "visible": 6,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 36
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 1.12,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -3819,
+            "y": -908,
+            "w": 1202,
+            "h": 447
+          }
+        },
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "prefetch": 14,
+          "reserve": 16,
+          "culled": 20,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "data": {
+          "blocks": 62,
+          "lots": 169,
+          "roads": 78,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 32,
+          "houses": 22,
+          "houseKeys": 22,
+          "properties": 28
+        },
+        "objects": {
+          "scene": 643,
+          "chunk": 610,
+          "visible": 322,
+          "graphics": 117,
+          "images": 99,
+          "typeCounts": {
+            "TileSprite": 86,
+            "Graphics": 117,
+            "Image": 99,
+            "RenderTexture": 18,
+            "Text": 2
+          }
+        },
+        "renderCache": {
+          "bytes": 26997924,
+          "layers": 18,
+          "dirty": false
+        },
+        "heap": {
+          "used": 1474572287,
+          "total": 1565021427
+        },
+        "housesStats": {
+          "drawn": 28,
+          "chunks": 42,
+          "maxChunkMs": 3.3999999910593033,
+          "totalMs": 12.999999955296516
+        },
+        "propertyStats": {
+          "drawn": 28,
+          "chunks": 42,
+          "maxChunkMs": 10.100000008940697,
+          "totalMs": 52.20000001788139
+        }
+      },
+      "frame": {
+        "n": 360,
+        "meanMs": 16.668055555555554,
+        "medianMs": 16.69999999999891,
+        "p90Ms": 16.799999999999272,
+        "p95Ms": 16.800000000000182,
+        "p99Ms": 17.100000000000364,
+        "maxMs": 17.5,
+        "fpsMean": 59.99500041663195,
+        "fpsMedian": 59.880239520962,
+        "over16_7": 119,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "pending": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "houses": {
+          "collisions": 22,
+          "keys": 22,
+          "drawn": 28
+        },
+        "cache": {
+          "bytes": 26997924,
+          "layers": 18
+        },
+        "heap": {
+          "used": 1481767511,
+          "total": 1565021427
+        },
+        "chunkObjectCount": 610
+      }
+    },
+    {
+      "order": 5,
+      "version": "pilot-working-tree",
+      "zoom": 0.42,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2385,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 52,
+        "visible": 21,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 49,
+          "empty": 3
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.42,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -4820,
+            "y": -1281,
+            "w": 3205,
+            "h": 1193
+          }
+        },
+        "chunks": {
+          "loaded": 52,
+          "visible": 21,
+          "prefetch": 24,
+          "reserve": 7,
+          "culled": 10,
+          "states": {
+            "loaded": 49,
+            "empty": 3
+          }
+        },
+        "data": {
+          "blocks": 87,
+          "lots": 237,
+          "roads": 101,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 46,
+          "houses": 48,
+          "houseKeys": 48,
+          "properties": 57
+        },
+        "objects": {
+          "scene": 1120,
+          "chunk": 1087,
+          "visible": 493,
+          "graphics": 193,
+          "images": 32,
+          "typeCounts": {
+            "TileSprite": 234,
+            "Graphics": 193,
+            "Image": 32,
+            "RenderTexture": 34
+          }
+        },
+        "renderCache": {
+          "bytes": 41861344,
+          "layers": 34,
+          "dirty": false
+        },
+        "heap": {
+          "used": 1526976915,
+          "total": 1606332343
+        },
+        "housesStats": {
+          "drawn": 57,
+          "chunks": 63,
+          "maxChunkMs": 3.3999999910593033,
+          "totalMs": 20.399999916553497
+        },
+        "propertyStats": {
+          "drawn": 57,
+          "chunks": 63,
+          "maxChunkMs": 10.100000008940697,
+          "totalMs": 97.6000000089407
+        }
+      },
+      "frame": {
+        "n": 360,
+        "meanMs": 16.668055555555554,
+        "medianMs": 16.700000000000728,
+        "p90Ms": 16.700000000000728,
+        "p95Ms": 16.799999999999272,
+        "p99Ms": 16.900000000001455,
+        "maxMs": 17.399999999997817,
+        "fpsMean": 59.99500041663195,
+        "fpsMedian": 59.88023952095548,
+        "over16_7": 182,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 52,
+          "visible": 21,
+          "pending": 0,
+          "states": {
+            "loaded": 49,
+            "empty": 3
+          }
+        },
+        "houses": {
+          "collisions": 48,
+          "keys": 48,
+          "drawn": 57
+        },
+        "cache": {
+          "bytes": 41861344,
+          "layers": 34
+        },
+        "heap": {
+          "used": 1523432143,
+          "total": 1606332343
+        },
+        "chunkObjectCount": 1087
+      }
+    },
+    {
+      "order": 5,
+      "version": "pilot-working-tree",
+      "zoom": 0.25,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 3844,
+      "visibleStableMs": 0,
+      "allStableMs": 0,
+      "waitSnapshot": {
+        "loaded": 91,
+        "visible": 55,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 83,
+          "empty": 8
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.25,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -5910,
+            "y": -1686,
+            "w": 5384,
+            "h": 2004
+          }
+        },
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "prefetch": 36,
+          "reserve": 0,
+          "culled": 1,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "data": {
+          "blocks": 151,
+          "lots": 412,
+          "roads": 160,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 94,
+          "houses": 77,
+          "houseKeys": 77,
+          "properties": 86
+        },
+        "objects": {
+          "scene": 1919,
+          "chunk": 1886,
+          "visible": 569,
+          "graphics": 386,
+          "images": 0,
+          "typeCounts": {
+            "TileSprite": 149,
+            "Graphics": 386,
+            "RenderTexture": 34
+          }
+        },
+        "renderCache": {
+          "bytes": 41861344,
+          "layers": 34,
+          "dirty": false
+        },
+        "heap": {
+          "used": 1610366636,
+          "total": 1686736984
+        },
+        "housesStats": {
+          "drawn": 86,
+          "chunks": 100,
+          "maxChunkMs": 3.3999999910593033,
+          "totalMs": 28.299999937415123
+        },
+        "propertyStats": {
+          "drawn": 86,
+          "chunks": 100,
+          "maxChunkMs": 10.100000008940697,
+          "totalMs": 148.2000000178814
+        }
+      },
+      "frame": {
+        "n": 238,
+        "meanMs": 25.2126050420168,
+        "medianMs": 33,
+        "p90Ms": 33.400000000001455,
+        "p95Ms": 33.400000000001455,
+        "p99Ms": 33.599999999998545,
+        "maxMs": 50.099999999998545,
+        "fpsMean": 39.66270039662702,
+        "fpsMedian": 30.303030303030305,
+        "over16_7": 179,
+        "over33_3": 65,
+        "over50": 1
+      },
+      "after": {
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "pending": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "houses": {
+          "collisions": 77,
+          "keys": 77,
+          "drawn": 86
+        },
+        "cache": {
+          "bytes": 41861344,
+          "layers": 34
+        },
+        "heap": {
+          "used": 1598998968,
+          "total": 1686737416
+        },
+        "chunkObjectCount": 1886
+      }
+    },
+    {
+      "order": 5,
+      "version": "pilot-working-tree",
+      "zoom": 0.2,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 4643,
+      "visibleStableMs": 35,
+      "allStableMs": 35,
+      "waitSnapshot": {
+        "loaded": 128,
+        "visible": 84,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 119,
+          "empty": 9
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.2,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -6583,
+            "y": -1937,
+            "w": 6730,
+            "h": 2505
+          }
+        },
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "prefetch": 44,
+          "reserve": 0,
+          "culled": 14,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "data": {
+          "blocks": 206,
+          "lots": 613,
+          "roads": 193,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 126,
+          "houses": 108,
+          "houseKeys": 108,
+          "properties": 117
+        },
+        "objects": {
+          "scene": 2692,
+          "chunk": 2659,
+          "visible": 723,
+          "graphics": 499,
+          "images": 0,
+          "typeCounts": {
+            "TileSprite": 190,
+            "Graphics": 499,
+            "RenderTexture": 34
+          }
+        },
+        "renderCache": {
+          "bytes": 41861344,
+          "layers": 34,
+          "dirty": false
+        },
+        "heap": {
+          "used": 1698155392,
+          "total": 1752615452
+        },
+        "housesStats": {
+          "drawn": 117,
+          "chunks": 136,
+          "maxChunkMs": 3.3999999910593033,
+          "totalMs": 36.29999993741512
+        },
+        "propertyStats": {
+          "drawn": 117,
+          "chunks": 136,
+          "maxChunkMs": 10.100000008940697,
+          "totalMs": 204.50000002980232
+        }
+      },
+      "frame": {
+        "n": 205,
+        "meanMs": 29.3517073170732,
+        "medianMs": 33.299999999995634,
+        "p90Ms": 33.400000000001455,
+        "p95Ms": 33.400000000001455,
+        "p99Ms": 50.099999999998545,
+        "maxMs": 50.400000000001455,
+        "fpsMean": 34.06956839673594,
+        "fpsMedian": 30.030030030033966,
+        "over16_7": 168,
+        "over33_3": 102,
+        "over50": 4
+      },
+      "after": {
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "pending": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "houses": {
+          "collisions": 108,
+          "keys": 108,
+          "drawn": 117
+        },
+        "cache": {
+          "bytes": 41861344,
+          "layers": 34
+        },
+        "heap": {
+          "used": 1670151948,
+          "total": 1752615848
+        },
+        "chunkObjectCount": 2659
+      }
+    },
+    {
+      "order": 6,
+      "version": "main-1a2219e",
+      "zoom": 1.12,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2368,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 36,
+        "visible": 6,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 36
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 1.12,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -3819,
+            "y": -908,
+            "w": 1202,
+            "h": 447
+          }
+        },
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "prefetch": 14,
+          "reserve": 16,
+          "culled": 20,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "data": {
+          "blocks": 61,
+          "lots": 169,
+          "roads": 73,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 28,
+          "houses": 23,
+          "houseKeys": 23,
+          "properties": 25
+        },
+        "objects": {
+          "scene": 635,
+          "chunk": 602,
+          "visible": 322,
+          "graphics": 135,
+          "images": 99,
+          "typeCounts": {
+            "TileSprite": 86,
+            "Graphics": 135,
+            "Image": 99,
+            "Text": 2
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1454738923,
+          "total": 1568208283
+        },
+        "housesStats": {
+          "drawn": 25,
+          "chunks": 39,
+          "maxChunkMs": 3.6000000089406967,
+          "totalMs": 11.900000020861626
+        },
+        "propertyStats": {
+          "drawn": 25,
+          "chunks": 39,
+          "maxChunkMs": 9.799999997019768,
+          "totalMs": 46.400000020861626
+        }
+      },
+      "frame": {
+        "n": 357,
+        "meanMs": 16.807843137254903,
+        "medianMs": 16.69999999999891,
+        "p90Ms": 16.799999999999272,
+        "p95Ms": 16.899999999999636,
+        "p99Ms": 17.5,
+        "maxMs": 33.5,
+        "fpsMean": 59.496033597760146,
+        "fpsMedian": 59.880239520962,
+        "over16_7": 118,
+        "over33_3": 1,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "pending": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "houses": {
+          "collisions": 23,
+          "keys": 23,
+          "drawn": 25
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1464954387,
+          "total": 1569519111
+        },
+        "chunkObjectCount": 602
+      }
+    },
+    {
+      "order": 6,
+      "version": "main-1a2219e",
+      "zoom": 0.42,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2418,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 53,
+        "visible": 21,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 50,
+          "empty": 3
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.42,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -4820,
+            "y": -1281,
+            "w": 3205,
+            "h": 1193
+          }
+        },
+        "chunks": {
+          "loaded": 53,
+          "visible": 21,
+          "prefetch": 24,
+          "reserve": 8,
+          "culled": 11,
+          "states": {
+            "loaded": 50,
+            "empty": 3
+          }
+        },
+        "data": {
+          "blocks": 88,
+          "lots": 241,
+          "roads": 101,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 46,
+          "houses": 48,
+          "houseKeys": 48,
+          "properties": 54
+        },
+        "objects": {
+          "scene": 1089,
+          "chunk": 1056,
+          "visible": 493,
+          "graphics": 227,
+          "images": 32,
+          "typeCounts": {
+            "TileSprite": 234,
+            "Graphics": 227,
+            "Image": 32
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1517893070,
+          "total": 1613820826
+        },
+        "housesStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 3.6000000089406967,
+          "totalMs": 19.099999994039536
+        },
+        "propertyStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 9.799999997019768,
+          "totalMs": 88.40000000596046
+        }
+      },
+      "frame": {
+        "n": 358,
+        "meanMs": 16.760893854748602,
+        "medianMs": 16.69999999999891,
+        "p90Ms": 16.700000000000728,
+        "p95Ms": 16.799999999999272,
+        "p99Ms": 16.80000000000291,
+        "maxMs": 33.29999999999927,
+        "fpsMean": 59.6626891540564,
+        "fpsMedian": 59.880239520962,
+        "over16_7": 173,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 53,
+          "visible": 21,
+          "pending": 0,
+          "states": {
+            "loaded": 50,
+            "empty": 3
+          }
+        },
+        "houses": {
+          "collisions": 48,
+          "keys": 48,
+          "drawn": 54
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1520608498,
+          "total": 1613820862
+        },
+        "chunkObjectCount": 1056
+      }
+    },
+    {
+      "order": 6,
+      "version": "main-1a2219e",
+      "zoom": 0.25,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 4071,
+      "visibleStableMs": 15,
+      "allStableMs": 15,
+      "waitSnapshot": {
+        "loaded": 91,
+        "visible": 55,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 83,
+          "empty": 8
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.25,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -5910,
+            "y": -1686,
+            "w": 5384,
+            "h": 2004
+          }
+        },
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "prefetch": 36,
+          "reserve": 0,
+          "culled": 1,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "data": {
+          "blocks": 151,
+          "lots": 412,
+          "roads": 160,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 94,
+          "houses": 77,
+          "houseKeys": 77,
+          "properties": 83
+        },
+        "objects": {
+          "scene": 1885,
+          "chunk": 1852,
+          "visible": 569,
+          "graphics": 420,
+          "images": 0,
+          "typeCounts": {
+            "TileSprite": 149,
+            "Graphics": 420
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1593669543,
+          "total": 1694225503
+        },
+        "housesStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 3.6000000089406967,
+          "totalMs": 26.700000017881393
+        },
+        "propertyStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 9.799999997019768,
+          "totalMs": 141.90000000596046
+        }
+      },
+      "frame": {
+        "n": 210,
+        "meanMs": 28.573333333333323,
+        "medianMs": 33.29999999999927,
+        "p90Ms": 33.400000000001455,
+        "p95Ms": 33.5,
+        "p99Ms": 50,
+        "maxMs": 50.70000000000073,
+        "fpsMean": 34.99766682221186,
+        "fpsMedian": 30.030030030030687,
+        "over16_7": 178,
+        "over33_3": 70,
+        "over50": 3
+      },
+      "after": {
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "pending": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "houses": {
+          "collisions": 77,
+          "keys": 77,
+          "drawn": 83
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1599964355,
+          "total": 1694225935
+        },
+        "chunkObjectCount": 1852
+      }
+    },
+    {
+      "order": 6,
+      "version": "main-1a2219e",
+      "zoom": 0.2,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 5304,
+      "visibleStableMs": 40,
+      "allStableMs": 40,
+      "waitSnapshot": {
+        "loaded": 128,
+        "visible": 84,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 119,
+          "empty": 9
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.2,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -6583,
+            "y": -1937,
+            "w": 6730,
+            "h": 2505
+          }
+        },
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "prefetch": 44,
+          "reserve": 0,
+          "culled": 14,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "data": {
+          "blocks": 206,
+          "lots": 613,
+          "roads": 193,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 126,
+          "houses": 108,
+          "houseKeys": 108,
+          "properties": 114
+        },
+        "objects": {
+          "scene": 2658,
+          "chunk": 2625,
+          "visible": 723,
+          "graphics": 533,
+          "images": 0,
+          "typeCounts": {
+            "TileSprite": 190,
+            "Graphics": 533
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1630729016,
+          "total": 1711435708
+        },
+        "housesStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 3.6000000089406967,
+          "totalMs": 35.20000000298023
+        },
+        "propertyStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 9.799999997019768,
+          "totalMs": 199.2999999821186
+        }
+      },
+      "frame": {
+        "n": 179,
+        "meanMs": 33.61508379888267,
+        "medianMs": 33.30000000000291,
+        "p90Ms": 33.400000000001455,
+        "p95Ms": 49.900000000001455,
+        "p99Ms": 50.099999999998545,
+        "maxMs": 50.299999999995634,
+        "fpsMean": 29.74854996593044,
+        "fpsMedian": 30.030030030027405,
+        "over16_7": 174,
+        "over33_3": 122,
+        "over50": 5
+      },
+      "after": {
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "pending": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "houses": {
+          "collisions": 108,
+          "keys": 108,
+          "drawn": 114
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1651888200,
+          "total": 1711436104
+        },
+        "chunkObjectCount": 2625
+      }
+    },
+    {
+      "order": 7,
+      "version": "curves-intro-645dab2",
+      "zoom": 1.12,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 3358,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 36,
+        "visible": 6,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 36
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 1.12,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -3819,
+            "y": -908,
+            "w": 1202,
+            "h": 447
+          }
+        },
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "prefetch": 14,
+          "reserve": 16,
+          "culled": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "data": {
+          "blocks": 62,
+          "lots": 169,
+          "roads": 75,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 30,
+          "houses": 25,
+          "houseKeys": 25,
+          "properties": 28
+        },
+        "objects": {
+          "scene": 704,
+          "chunk": 671,
+          "visible": 602,
+          "graphics": 269,
+          "images": 149,
+          "typeCounts": {
+            "TileSprite": 182,
+            "Graphics": 269,
+            "Image": 149,
+            "Text": 2
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1829639409,
+          "total": 1889308889
+        },
+        "housesStats": {
+          "drawn": 28,
+          "chunks": 41,
+          "maxChunkMs": 2.7999999970197678,
+          "totalMs": 10.799999982118607
+        },
+        "propertyStats": {
+          "drawn": 28,
+          "chunks": 41,
+          "maxChunkMs": 8.600000008940697,
+          "totalMs": 47.30000001192093
+        }
+      },
+      "frame": {
+        "n": 205,
+        "meanMs": 29.27073170731708,
+        "medianMs": 33.30000000000018,
+        "p90Ms": 33.399999999999636,
+        "p95Ms": 33.400000000001455,
+        "p99Ms": 33.5,
+        "maxMs": 50.099999999999454,
+        "fpsMean": 34.163819681693184,
+        "fpsMedian": 30.030030030029867,
+        "over16_7": 167,
+        "over33_3": 106,
+        "over50": 1
+      },
+      "after": {
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "pending": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "houses": {
+          "collisions": 25,
+          "keys": 25,
+          "drawn": 28
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1822544017,
+          "total": 1889309321
+        },
+        "chunkObjectCount": 671
+      }
+    },
+    {
+      "order": 7,
+      "version": "curves-intro-645dab2",
+      "zoom": 0.42,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 3625,
+      "visibleStableMs": 29,
+      "allStableMs": 29,
+      "waitSnapshot": {
+        "loaded": 51,
+        "visible": 21,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 48,
+          "empty": 3
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.42,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -4820,
+            "y": -1281,
+            "w": 3205,
+            "h": 1193
+          }
+        },
+        "chunks": {
+          "loaded": 51,
+          "visible": 21,
+          "prefetch": 24,
+          "reserve": 6,
+          "culled": 0,
+          "states": {
+            "loaded": 48,
+            "empty": 3
+          }
+        },
+        "data": {
+          "blocks": 85,
+          "lots": 232,
+          "roads": 100,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 46,
+          "houses": 48,
+          "houseKeys": 48,
+          "properties": 54
+        },
+        "objects": {
+          "scene": 1154,
+          "chunk": 1121,
+          "visible": 820,
+          "graphics": 389,
+          "images": 129,
+          "typeCounts": {
+            "TileSprite": 302,
+            "Graphics": 389,
+            "Image": 129
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1907636155,
+          "total": 1953481551
+        },
+        "housesStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 2.7999999970197678,
+          "totalMs": 16.700000002980232
+        },
+        "propertyStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 11.200000002980232,
+          "totalMs": 92.29999999701977
+        }
+      },
+      "frame": {
+        "n": 186,
+        "meanMs": 32.3505376344086,
+        "medianMs": 33.29999999999927,
+        "p90Ms": 33.400000000001455,
+        "p95Ms": 33.70000000000073,
+        "p99Ms": 50.099999999998545,
+        "maxMs": 50.10000000000218,
+        "fpsMean": 30.911387356245427,
+        "fpsMedian": 30.030030030030687,
+        "over16_7": 177,
+        "over33_3": 88,
+        "over50": 3
+      },
+      "after": {
+        "chunks": {
+          "loaded": 51,
+          "visible": 21,
+          "pending": 0,
+          "states": {
+            "loaded": 48,
+            "empty": 3
+          }
+        },
+        "houses": {
+          "collisions": 48,
+          "keys": 48,
+          "drawn": 54
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1900556091,
+          "total": 1953481947
+        },
+        "chunkObjectCount": 1121
+      }
+    },
+    {
+      "order": 7,
+      "version": "curves-intro-645dab2",
+      "zoom": 0.25,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 5898,
+      "visibleStableMs": 30,
+      "allStableMs": 30,
+      "waitSnapshot": {
+        "loaded": 91,
+        "visible": 55,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 83,
+          "empty": 8
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.25,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -5910,
+            "y": -1686,
+            "w": 5384,
+            "h": 2004
+          }
+        },
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "prefetch": 36,
+          "reserve": 0,
+          "culled": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "data": {
+          "blocks": 151,
+          "lots": 412,
+          "roads": 160,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 94,
+          "houses": 77,
+          "houseKeys": 77,
+          "properties": 83
+        },
+        "objects": {
+          "scene": 2019,
+          "chunk": 1986,
+          "visible": 1022,
+          "graphics": 654,
+          "images": 151,
+          "typeCounts": {
+            "TileSprite": 217,
+            "Graphics": 654,
+            "Image": 151
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1973694889,
+          "total": 2043301133
+        },
+        "housesStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 2.7999999970197678,
+          "totalMs": 23.799999982118607
+        },
+        "propertyStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 11.200000002980232,
+          "totalMs": 146.10000002384186
+        }
+      },
+      "frame": {
+        "n": 169,
+        "meanMs": 35.505917159763314,
+        "medianMs": 33.39999999999418,
+        "p90Ms": 49.900000000001455,
+        "p95Ms": 50,
+        "p99Ms": 50.099999999998545,
+        "maxMs": 50.099999999998545,
+        "fpsMean": 28.164319640029998,
+        "fpsMedian": 29.940119760484258,
+        "over16_7": 169,
+        "over33_3": 120,
+        "over50": 3
+      },
+      "after": {
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "pending": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "houses": {
+          "collisions": 77,
+          "keys": 77,
+          "drawn": 83
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1962341185,
+          "total": 2043301565
+        },
+        "chunkObjectCount": 1986
+      }
+    },
+    {
+      "order": 7,
+      "version": "curves-intro-645dab2",
+      "zoom": 0.2,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 6239,
+      "visibleStableMs": 36,
+      "allStableMs": 36,
+      "waitSnapshot": {
+        "loaded": 128,
+        "visible": 84,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 119,
+          "empty": 9
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.2,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -6583,
+            "y": -1937,
+            "w": 6730,
+            "h": 2505
+          }
+        },
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "prefetch": 44,
+          "reserve": 0,
+          "culled": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "data": {
+          "blocks": 206,
+          "lots": 613,
+          "roads": 193,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 126,
+          "houses": 108,
+          "houseKeys": 108,
+          "properties": 114
+        },
+        "objects": {
+          "scene": 2840,
+          "chunk": 2807,
+          "visible": 1426,
+          "graphics": 955,
+          "images": 169,
+          "typeCounts": {
+            "TileSprite": 302,
+            "Graphics": 955,
+            "Image": 169
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 2105296404,
+          "total": 2164784580
+        },
+        "housesStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 2.7999999970197678,
+          "totalMs": 31.10000005364418
+        },
+        "propertyStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 11.200000002980232,
+          "totalMs": 198.89999997615814
+        }
+      },
+      "frame": {
+        "n": 147,
+        "meanMs": 40.933333333333366,
+        "medianMs": 33.400000000001455,
+        "p90Ms": 50.099999999998545,
+        "p95Ms": 50.099999999998545,
+        "p99Ms": 66.59999999999854,
+        "maxMs": 66.69999999999709,
+        "fpsMean": 24.42996742671008,
+        "fpsMedian": 29.94011976047774,
+        "over16_7": 147,
+        "over33_3": 123,
+        "over50": 19
+      },
+      "after": {
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "pending": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "houses": {
+          "collisions": 108,
+          "keys": 108,
+          "drawn": 114
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 2099284356,
+          "total": 2164785012
+        },
+        "chunkObjectCount": 2807
+      }
+    },
+    {
+      "order": 8,
+      "version": "pre-curves-d01f444",
+      "zoom": 1.12,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2360,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 36,
+        "visible": 6,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 36
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 1.12,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -3819,
+            "y": -908,
+            "w": 1202,
+            "h": 447
+          }
+        },
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "prefetch": 14,
+          "reserve": 16,
+          "culled": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "data": {
+          "blocks": 61,
+          "lots": 169,
+          "roads": 73,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 28,
+          "houses": 23,
+          "houseKeys": 23,
+          "properties": 25
+        },
+        "objects": {
+          "scene": 685,
+          "chunk": 652,
+          "visible": 608,
+          "graphics": 240,
+          "images": 142,
+          "typeCounts": {
+            "TileSprite": 224,
+            "Graphics": 240,
+            "Image": 142,
+            "Text": 2
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 2252516450,
+          "total": 2302322458
+        },
+        "housesStats": {
+          "drawn": 25,
+          "chunks": 39,
+          "maxChunkMs": 2.5,
+          "totalMs": 9.999999970197678
+        },
+        "propertyStats": {
+          "drawn": 25,
+          "chunks": 39,
+          "maxChunkMs": 8.5,
+          "totalMs": 44.599999994039536
+        }
+      },
+      "frame": {
+        "n": 360,
+        "meanMs": 16.66777777777778,
+        "medianMs": 16.69999999999891,
+        "p90Ms": 16.800000000000182,
+        "p95Ms": 16.900000000001455,
+        "p99Ms": 17.199999999999818,
+        "maxMs": 17.400000000001455,
+        "fpsMean": 59.996000266648885,
+        "fpsMedian": 59.880239520962,
+        "over16_7": 131,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 36,
+          "visible": 6,
+          "pending": 0,
+          "states": {
+            "loaded": 36
+          }
+        },
+        "houses": {
+          "collisions": 23,
+          "keys": 23,
+          "drawn": 25
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 2231392818,
+          "total": 2302322458
+        },
+        "chunkObjectCount": 652
+      }
+    },
+    {
+      "order": 8,
+      "version": "pre-curves-d01f444",
+      "zoom": 0.42,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 2394,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 53,
+        "visible": 21,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 50,
+          "empty": 3
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.42,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -4820,
+            "y": -1281,
+            "w": 3205,
+            "h": 1193
+          }
+        },
+        "chunks": {
+          "loaded": 53,
+          "visible": 21,
+          "prefetch": 24,
+          "reserve": 8,
+          "culled": 0,
+          "states": {
+            "loaded": 50,
+            "empty": 3
+          }
+        },
+        "data": {
+          "blocks": 88,
+          "lots": 241,
+          "roads": 101,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 46,
+          "houses": 48,
+          "houseKeys": 48,
+          "properties": 54
+        },
+        "objects": {
+          "scene": 1152,
+          "chunk": 1119,
+          "visible": 847,
+          "graphics": 357,
+          "images": 129,
+          "typeCounts": {
+            "TileSprite": 361,
+            "Graphics": 357,
+            "Image": 129
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1455926175,
+          "total": 1564788375
+        },
+        "housesStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 2.5,
+          "totalMs": 17.900000005960464
+        },
+        "propertyStats": {
+          "drawn": 54,
+          "chunks": 61,
+          "maxChunkMs": 10.299999997019768,
+          "totalMs": 101.79999996721745
+        }
+      },
+      "frame": {
+        "n": 361,
+        "meanMs": 16.665927977839328,
+        "medianMs": 16.69999999999891,
+        "p90Ms": 16.799999999999272,
+        "p95Ms": 16.900000000001455,
+        "p99Ms": 17.19999999999709,
+        "maxMs": 17.299999999999272,
+        "fpsMean": 60.00265939764646,
+        "fpsMedian": 59.880239520962,
+        "over16_7": 179,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 53,
+          "visible": 21,
+          "pending": 0,
+          "states": {
+            "loaded": 50,
+            "empty": 3
+          }
+        },
+        "houses": {
+          "collisions": 48,
+          "keys": 48,
+          "drawn": 54
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1466287127,
+          "total": 1564788375
+        },
+        "chunkObjectCount": 1119
+      }
+    },
+    {
+      "order": 8,
+      "version": "pre-curves-d01f444",
+      "zoom": 0.25,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 3168,
+      "visibleStableMs": 1,
+      "allStableMs": 1,
+      "waitSnapshot": {
+        "loaded": 91,
+        "visible": 55,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 83,
+          "empty": 8
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.25,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -5910,
+            "y": -1686,
+            "w": 5384,
+            "h": 2004
+          }
+        },
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "prefetch": 36,
+          "reserve": 0,
+          "culled": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "data": {
+          "blocks": 151,
+          "lots": 412,
+          "roads": 160,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 94,
+          "houses": 77,
+          "houseKeys": 77,
+          "properties": 83
+        },
+        "objects": {
+          "scene": 1972,
+          "chunk": 1939,
+          "visible": 1034,
+          "graphics": 587,
+          "images": 151,
+          "typeCounts": {
+            "TileSprite": 296,
+            "Graphics": 587,
+            "Image": 151
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1566605340,
+          "total": 1660257188
+        },
+        "housesStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 2.5,
+          "totalMs": 25.100000023841858
+        },
+        "propertyStats": {
+          "drawn": 83,
+          "chunks": 98,
+          "maxChunkMs": 10.299999997019768,
+          "totalMs": 151.5999999642372
+        }
+      },
+      "frame": {
+        "n": 360,
+        "meanMs": 16.667777777777783,
+        "medianMs": 16.700000000000728,
+        "p90Ms": 16.799999999999272,
+        "p95Ms": 17,
+        "p99Ms": 17.299999999999272,
+        "maxMs": 17.400000000001455,
+        "fpsMean": 59.99600026664887,
+        "fpsMedian": 59.88023952095548,
+        "over16_7": 181,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 91,
+          "visible": 55,
+          "pending": 0,
+          "states": {
+            "loaded": 83,
+            "empty": 8
+          }
+        },
+        "houses": {
+          "collisions": 77,
+          "keys": 77,
+          "drawn": 83
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1544486120,
+          "total": 1660257188
+        },
+        "chunkObjectCount": 1939
+      }
+    },
+    {
+      "order": 8,
+      "version": "pre-curves-d01f444",
+      "zoom": 0.2,
+      "position": {
+        "x": -3218,
+        "y": -684
+      },
+      "waitMs": 3169,
+      "visibleStableMs": 0,
+      "allStableMs": 0,
+      "waitSnapshot": {
+        "loaded": 128,
+        "visible": 84,
+        "pending": 0,
+        "pendingVisible": 0,
+        "loads": 0,
+        "queued": 0,
+        "ready": 0,
+        "build": 0,
+        "states": {
+          "loaded": 119,
+          "empty": 9
+        }
+      },
+      "before": {
+        "camera": {
+          "zoom": 0.2,
+          "centerX": -3218,
+          "centerY": -684.5,
+          "worldView": {
+            "x": -6583,
+            "y": -1937,
+            "w": 6730,
+            "h": 2505
+          }
+        },
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "prefetch": 44,
+          "reserve": 0,
+          "culled": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "data": {
+          "blocks": 206,
+          "lots": 613,
+          "roads": 193,
+          "rawBuildings": 0,
+          "rawTrees": 0,
+          "props": 126,
+          "houses": 108,
+          "houseKeys": 108,
+          "properties": 114
+        },
+        "objects": {
+          "scene": 2758,
+          "chunk": 2725,
+          "visible": 1427,
+          "graphics": 864,
+          "images": 169,
+          "typeCounts": {
+            "TileSprite": 394,
+            "Graphics": 864,
+            "Image": 169
+          }
+        },
+        "renderCache": {
+          "bytes": 0,
+          "layers": 0,
+          "dirty": null
+        },
+        "heap": {
+          "used": 1657817512,
+          "total": 1737277508
+        },
+        "housesStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 2.5,
+          "totalMs": 35.80000005662441
+        },
+        "propertyStats": {
+          "drawn": 114,
+          "chunks": 134,
+          "maxChunkMs": 10.299999997019768,
+          "totalMs": 199.89999994635582
+        }
+      },
+      "frame": {
+        "n": 360,
+        "meanMs": 16.66777777777776,
+        "medianMs": 16.69999999999709,
+        "p90Ms": 16.799999999995634,
+        "p95Ms": 16.80000000000291,
+        "p99Ms": 17.099999999998545,
+        "maxMs": 17.80000000000291,
+        "fpsMean": 59.99600026664895,
+        "fpsMedian": 59.880239520968516,
+        "over16_7": 115,
+        "over33_3": 0,
+        "over50": 0
+      },
+      "after": {
+        "chunks": {
+          "loaded": 128,
+          "visible": 84,
+          "pending": 0,
+          "states": {
+            "loaded": 119,
+            "empty": 9
+          }
+        },
+        "houses": {
+          "collisions": 108,
+          "keys": 108,
+          "drawn": 114
+        },
+        "cache": {
+          "bytes": 0,
+          "layers": 0
+        },
+        "heap": {
+          "used": 1645794756,
+          "total": 1737277508
+        },
+        "chunkObjectCount": 2725
+      }
+    }
+  ]
+}

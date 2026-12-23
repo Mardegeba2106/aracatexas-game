@@ -1,0 +1,383 @@
+{
+  "generatedAt": "2026-12-22T03:28:28.263Z",
+  "source": "reports/curve-optimization-benchmark-raw-2026-12-22.json",
+  "environment": {
+    "browser": "Chrome headless",
+    "resolution": "1364x653 CSS",
+    "deviceScaleFactor": 1,
+    "rendererExpected": "AMD Radeon hardware GPU, runtime verified; no forced SwiftShader",
+    "sampleMs": 6000,
+    "maxWaitMs": 45000,
+    "center": {
+      "x": -3218,
+      "y": -684
+    },
+    "zooms": [
+      1.12,
+      0.42,
+      0.25,
+      0.2
+    ],
+    "order": [
+      "pre-curves-d01f444",
+      "curves-intro-645dab2",
+      "main-1a2219e",
+      "pilot-working-tree",
+      "pilot-working-tree",
+      "main-1a2219e",
+      "curves-intro-645dab2",
+      "pre-curves-d01f444"
+    ]
+  },
+  "runtimeInfo": {
+    "title": "Araçatexas · Protótipo jogável",
+    "viewport": {
+      "w": 1346,
+      "h": 501
+    },
+    "renderer": {
+      "type": 2,
+      "constructor": "WebGLRenderer",
+      "gpu": {
+        "vendor": "Google Inc. (AMD)",
+        "renderer": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    },
+    "deviceMemory": 16,
+    "heap": {
+      "used": 333888210,
+      "total": 383430454,
+      "limit": 4395630592
+    },
+    "mapMeta": {
+      "blocks": 150,
+      "lots": 2178,
+      "buildings": 0,
+      "roads": 210,
+      "trees": 0,
+      "osm_elements": 1112
+    }
+  },
+  "versions": [
+    "pre-curves-d01f444",
+    "curves-intro-645dab2",
+    "main-1a2219e",
+    "pilot-working-tree"
+  ],
+  "rows": [
+    {
+      "version": "pre-curves-d01f444",
+      "zoom": 1.12,
+      "fps": 59.99400066658667,
+      "p95": 16.950000000000728,
+      "p99": 17.200000000000273,
+      "over33": 0,
+      "objects": 599,
+      "graphics": 235,
+      "images": 140.5,
+      "loadedChunks": 36,
+      "visibleChunks": 6,
+      "houses": 22.5,
+      "cacheMiB": 0
+    },
+    {
+      "version": "pre-curves-d01f444",
+      "zoom": 0.42,
+      "fps": 59.99882990713921,
+      "p95": 16.899999999999636,
+      "p99": 17.19999999999891,
+      "over33": 0,
+      "objects": 849,
+      "graphics": 358,
+      "images": 129,
+      "loadedChunks": 53,
+      "visibleChunks": 21,
+      "houses": 48,
+      "cacheMiB": 0
+    },
+    {
+      "version": "pre-curves-d01f444",
+      "zoom": 0.25,
+      "fps": 59.99550034164041,
+      "p95": 16.899999999999636,
+      "p99": 17.200000000000728,
+      "over33": 0,
+      "objects": 1034,
+      "graphics": 587,
+      "images": 151,
+      "loadedChunks": 91,
+      "visibleChunks": 55,
+      "houses": 77,
+      "cacheMiB": 0
+    },
+    {
+      "version": "pre-curves-d01f444",
+      "zoom": 0.2,
+      "fps": 59.99550034164045,
+      "p95": 16.80000000000291,
+      "p99": 17.149999999997817,
+      "over33": 0,
+      "objects": 1427,
+      "graphics": 864,
+      "images": 169,
+      "loadedChunks": 128,
+      "visibleChunks": 84,
+      "houses": 108,
+      "cacheMiB": 0
+    },
+    {
+      "version": "curves-intro-645dab2",
+      "zoom": 1.12,
+      "fps": 31.041891227538077,
+      "p95": 41.70000000000073,
+      "p99": 42.149999999999636,
+      "over33": 59.48461091753775,
+      "objects": 597,
+      "graphics": 269,
+      "images": 145.5,
+      "loadedChunks": 36,
+      "visibleChunks": 6,
+      "houses": 24,
+      "cacheMiB": 0
+    },
+    {
+      "version": "curves-intro-645dab2",
+      "zoom": 0.42,
+      "fps": 30.828292228943692,
+      "p95": 33.649999999999636,
+      "p99": 50.04999999999927,
+      "over33": 48.52077884335949,
+      "objects": 825.5,
+      "graphics": 392.5,
+      "images": 129,
+      "loadedChunks": 52,
+      "visibleChunks": 21,
+      "houses": 48,
+      "cacheMiB": 0
+    },
+    {
+      "version": "curves-intro-645dab2",
+      "zoom": 0.25,
+      "fps": 28.080993250562454,
+      "p95": 50,
+      "p99": 50.099999999998545,
+      "over33": 71.21724429416737,
+      "objects": 1022,
+      "graphics": 654,
+      "images": 151,
+      "loadedChunks": 91,
+      "visibleChunks": 55,
+      "houses": 77,
+      "cacheMiB": 0
+    },
+    {
+      "version": "curves-intro-645dab2",
+      "zoom": 0.2,
+      "fps": 24.844603495327924,
+      "p95": 50.099999999998545,
+      "p99": 58.35000000000218,
+      "over33": 82.29726100966703,
+      "objects": 1426,
+      "graphics": 955,
+      "images": 169,
+      "loadedChunks": 128,
+      "visibleChunks": 84,
+      "houses": 108,
+      "cacheMiB": 0
+    },
+    {
+      "version": "main-1a2219e",
+      "zoom": 1.12,
+      "fps": 59.6621906177285,
+      "p95": 16.850000000000364,
+      "p99": 17.25,
+      "over33": 0.1400560224089636,
+      "objects": 322,
+      "graphics": 135,
+      "images": 99,
+      "loadedChunks": 36,
+      "visibleChunks": 6,
+      "houses": 24,
+      "cacheMiB": 0
+    },
+    {
+      "version": "main-1a2219e",
+      "zoom": 0.42,
+      "fps": 58.2461169255383,
+      "p95": 25.049999999999272,
+      "p99": 25.100000000001273,
+      "over33": 1.3196480938416422,
+      "objects": 493,
+      "graphics": 227,
+      "images": 32,
+      "loadedChunks": 52,
+      "visibleChunks": 21,
+      "houses": 48,
+      "cacheMiB": 0
+    },
+    {
+      "version": "main-1a2219e",
+      "zoom": 0.25,
+      "fps": 35.33097793480436,
+      "p95": 33.45000000000073,
+      "p99": 41.850000000000364,
+      "over33": 35.82554517133957,
+      "objects": 569,
+      "graphics": 420,
+      "images": 0,
+      "loadedChunks": 91,
+      "visibleChunks": 55,
+      "houses": 77,
+      "cacheMiB": 0
+    },
+    {
+      "version": "main-1a2219e",
+      "zoom": 0.2,
+      "fps": 29.997588151881004,
+      "p95": 49.900000000001455,
+      "p99": 50.04999999999927,
+      "over33": 68.6935969058874,
+      "objects": 723,
+      "graphics": 533,
+      "images": 0,
+      "loadedChunks": 128,
+      "visibleChunks": 84,
+      "houses": 108,
+      "cacheMiB": 0
+    },
+    {
+      "version": "pilot-working-tree",
+      "zoom": 1.12,
+      "fps": 59.912172563492305,
+      "p95": 16.800000000000637,
+      "p99": 17.050000000000182,
+      "over33": 0.1392757660167131,
+      "objects": 322,
+      "graphics": 117,
+      "images": 99,
+      "loadedChunks": 36,
+      "visibleChunks": 6,
+      "houses": 22.5,
+      "cacheMiB": 25.74722671508789
+    },
+    {
+      "version": "pilot-working-tree",
+      "zoom": 0.42,
+      "fps": 59.828347637696865,
+      "p95": 16.799999999999272,
+      "p99": 16.900000000001455,
+      "over33": 0.27932960893854747,
+      "objects": 493,
+      "graphics": 193,
+      "images": 32,
+      "loadedChunks": 52,
+      "visibleChunks": 21,
+      "houses": 48,
+      "cacheMiB": 39.922088623046875
+    },
+    {
+      "version": "pilot-working-tree",
+      "zoom": 0.25,
+      "fps": 40.16332806645563,
+      "p95": 33.400000000001455,
+      "p99": 33.54999999999927,
+      "over33": 25.13087202093952,
+      "objects": 569,
+      "graphics": 386,
+      "images": 0,
+      "loadedChunks": 91,
+      "visibleChunks": 55,
+      "houses": 77,
+      "cacheMiB": 39.922088623046875
+    },
+    {
+      "version": "pilot-working-tree",
+      "zoom": 0.2,
+      "fps": 34.06956839673596,
+      "p95": 33.45000000000073,
+      "p99": 41.900000000001455,
+      "over33": 52.6829268292683,
+      "objects": 723,
+      "graphics": 499,
+      "images": 0,
+      "loadedChunks": 128,
+      "visibleChunks": 84,
+      "houses": 108,
+      "cacheMiB": 39.922088623046875
+    }
+  ],
+  "deltas": [
+    {
+      "zoom": 1.12,
+      "curvesVsPre": -48.25834102971118,
+      "mainVsCurves": 92.19895521314308,
+      "pilotVsMain": 0.41899558694635797,
+      "pilotVsPre": -0.13639380968960557
+    },
+    {
+      "zoom": 0.42,
+      "curvesVsPre": -48.61851093320162,
+      "mainVsCurves": 88.93721550638767,
+      "pilotVsMain": 2.7164569857614396,
+      "pilotVsPre": -0.284142656958819
+    },
+    {
+      "zoom": 0.25,
+      "curvesVsPre": -53.19483446148945,
+      "mainVsCurves": 25.818120532815158,
+      "pilotVsMain": 13.677374400924647,
+      "pilotVsPre": -33.05609947788049
+    },
+    {
+      "zoom": 0.2,
+      "curvesVsPre": -58.589221935225225,
+      "mainVsCurves": 20.74086091783316,
+      "pilotVsMain": 13.574358792573872,
+      "pilotVsPre": -43.213127313333445
+    }
+  ],
+  "tests": {
+    "build": "passou nas quatro versões",
+    "streaming": "passou nas quatro versões",
+    "freecam": "passou nas quatro versões",
+    "walls": "passou nas quatro versões",
+    "ownership": "passou nas quatro versões",
+    "properties": "passou nas quatro versões",
+    "data": "31 de 32 passaram em cada versão; 1 falha igual nas quatro: 1674 lotes split no mapa vs novos_terrenos=0 no public/data/lot-split-report.json. A divergência já existe antes das curvas.",
+    "sidewalks": "inconclusivo: o script compara snapshots durante streaming incompleto"
+  },
+  "optimizationMetrics": [
+    {
+      "zoom": 1.12,
+      "graphicsIncrease": 14.468085106382977,
+      "objectsChange": -0.33388981636059967,
+      "cullingObjects": 46.063651591289776,
+      "cullingGraphics": 49.81412639405205,
+      "cacheGraphics": 13.33333333333333
+    },
+    {
+      "zoom": 0.42,
+      "graphicsIncrease": 9.636871508379885,
+      "objectsChange": -2.7679623085983485,
+      "cullingObjects": 40.278619018776496,
+      "cullingGraphics": 42.1656050955414,
+      "cacheGraphics": 14.977973568281943
+    },
+    {
+      "zoom": 0.25,
+      "graphicsIncrease": 11.413969335604769,
+      "objectsChange": -1.1605415860735047,
+      "cullingObjects": 44.324853228962816,
+      "cullingGraphics": 35.77981651376147,
+      "cacheGraphics": 8.0952380952381
+    },
+    {
+      "zoom": 0.2,
+      "graphicsIncrease": 10.532407407407419,
+      "objectsChange": -0.07007708479327412,
+      "cullingObjects": 49.298737727910236,
+      "cullingGraphics": 44.188481675392666,
+      "cacheGraphics": 6.378986866791747
+    }
+  ]
+}

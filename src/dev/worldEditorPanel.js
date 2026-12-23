@@ -202,6 +202,7 @@ export class WorldEditorPanel {
     }
     const io = document.createElement("div");
     io.style.marginTop = "6px";
+    io.appendChild(this.btn("Salvar no mapa", () => this.cb.onSaveToMap?.(), { disabled: s.savingToMap, title: "Incorpora as alterações no mapa principal" }));
     io.appendChild(this.btn("Exportar JSON", () => this.cb.onExport?.(), { disabled: !s.modCount }));
     io.appendChild(this.btn("Importar JSON", () => this.fileInput.click()));
     io.appendChild(this.btn("Restaurar tudo", () => this.cb.onClearAll?.(), { danger: true, disabled: !s.modCount }));
@@ -211,6 +212,12 @@ export class WorldEditorPanel {
     msg.className = "msg";
     msg.textContent = s.message || "";
     this.root.appendChild(msg);
+    if (s.persistenceError) {
+      const warning = document.createElement("div");
+      warning.className = "msg";
+      warning.textContent = "Backup local indisponível: " + s.persistenceError;
+      this.root.appendChild(warning);
+    }
     this.el.scrollTop = keep;
   }
 

@@ -172,8 +172,14 @@ class SplitRealDataTests(unittest.TestCase):
 
     def test_counts_match_the_report(self):
         kinds = [l.get("lot_kind") for l in self.lots]
-        self.assertEqual(kinds.count("split"), self.report["novos_terrenos"])
-        self.assertEqual(kinds.count("special"), self.report["especial"])
+        # novos_terrenos conta apenas o que esta execucao criou. Em uma
+        # execucao idempotente, os lotes ja existentes aparecem em ja_processado.
+        if self.report["ja_processado"] == 0:
+            self.assertEqual(kinds.count("split"), self.report["novos_terrenos"])
+            self.assertEqual(kinds.count("special"), self.report["especial"])
+        else:
+            self.assertGreaterEqual(kinds.count("split"), self.report["novos_terrenos"])
+            self.assertGreaterEqual(kinds.count("special"), self.report["especial"])
         self.assertEqual(len(self.lots), self.report["lots_after"])
         self.assertEqual(self.map["meta"]["counts"]["lots"], len(self.lots))
 

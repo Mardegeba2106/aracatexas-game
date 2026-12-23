@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-21T04:13:25.535Z",
+  "environment": "Chrome headless SwiftShader uncapped; 1364x654 CSS viewport; camera zoom 1.12; player at Rotatoria Irineu Milani region; 36 loaded chunks, 6 active viewport chunks, 16 reserve; single persistent RAF sampler",
+  "results": [
+    {
+      "label": "A1-culling-on",
+      "culled": 19,
+      "unculled": 17,
+      "visibleObjects": 341,
+      "visibleGraphics": 144,
+      "n": 334,
+      "fps": 100,
+      "frameMs": 10,
+      "p95": 13.7
+    },
+    {
+      "label": "B1-culling-off",
+      "culled": 0,
+      "unculled": 36,
+      "visibleObjects": 652,
+      "visibleGraphics": 313,
+      "n": 200,
+      "fps": 57.14,
+      "frameMs": 17.5,
+      "p95": 34.2
+    },
+    {
+      "label": "A2-culling-restored",
+      "culled": 19,
+      "unculled": 17,
+      "visibleObjects": 341,
+      "visibleGraphics": 144,
+      "n": 338,
+      "fps": 100,
+      "frameMs": 10,
+      "p95": 11.9
+    },
+    {
+      "label": "B2-culling-off-repeat",
+      "culled": 0,
+      "unculled": 36,
+      "visibleObjects": 652,
+      "visibleGraphics": 313,
+      "n": 201,
+      "fps": 58.48,
+      "frameMs": 17.1,
+      "p95": 34
+    }
+  ]
+}

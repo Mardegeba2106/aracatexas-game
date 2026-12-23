@@ -8,7 +8,6 @@
 // exportável/importável por JSON. O WorldChunkManager consulta essa camada ao desenhar e
 // ao montar colisões, então tudo sobrevive a descarregar/recarregar chunks e à página.
 import { ModStore, ModPersistence, ids, parentOf, STORAGE_KEY, parseMods, mapVersionKey } from "../scenes/worldMods.js";
-import defaultWorldMods from "../data/world-mods.default.json";
 import { screenToWorld } from "./inspectorCore.js";
 import {
   EditorSession, pickCandidates, locateElement, lotAssociations, describeElement, selectElementsInRect, collisionOriginal
@@ -16,7 +15,6 @@ import {
 import { ModeRegistry } from "./worldEditorModes.js";
 import { WorldEditorPanel } from "./worldEditorPanel.js";
 
-const DEFAULT_WORLD_MODS_VERSION = 3;
 const COLOR = { selected: 0xffdf78, hover: 0x00e5ff, hidden: 0xff9f43, removed: 0xff4d4d, noCollision: 0xb28cff, ghost: 0x9aa6a0 };
 
 const view = cam => ({
@@ -34,6 +32,7 @@ export class WorldEditor {
     this.scene = scene;
     this.manager = scene.chunkManager;
     this.open = false;
+    this.savingToMap = false;
     this.showGhosts = false;
     this.message = "";
     this.cand = []; this.candIndex = 0; this.lastClick = null;
@@ -45,14 +44,14 @@ export class WorldEditor {
     this._sig = ""; this._sinceHover = 0;
 
     const hasCustomStore = Boolean(options.store);
-    const defaultModsCompatible = defaultWorldMods.mapVersion === this.mapVersion();
-    this.store = options.store || scene.worldMods || new ModStore(defaultModsCompatible ? defaultWorldMods : null);
+    this.store = options.store || scene.worldMods || new ModStore();
     const storage = options.storage === undefined ? defaultStorage() : options.storage;
+    const baselineVersion = hasCustomStore ? null : (Number(scene.worldModsDefaultsVersion) || null);
     this.persistence = storage
       ? new ModPersistence(this.store, storage, {
           key: options.storageKey || STORAGE_KEY,
           meta: () => ({ mapVersion: this.mapVersion() }),
-          baselineVersion: hasCustomStore || !defaultModsCompatible ? null : DEFAULT_WORLD_MODS_VERSION
+          baselineVersion
         })
       : null;
     // Carrega o que foi salvo ANTES de ligar à cena: chunks montados depois já nascem editados.
@@ -71,6 +70,7 @@ export class WorldEditor {
       onSelectId: id => this.selectId(id),
       onToggleGhosts: () => { this.showGhosts = !this.showGhosts; this._sig = ""; this.refresh(); },
       onExport: () => this.exportJSON(),
+      onSaveToMap: () => this.saveToMap(),
       onImport: file => this.importFile(file),
       onClearAll: () => this.clearAll()
     });
@@ -190,7 +190,7 @@ export class WorldEditor {
   }
 
   exportJSON() {
-    const text = JSON.stringify(this.store.toJSON({ mapVersion: this.mapVersion() }), null, 2);
+    const text = JSON.stringify(this.store.toJSON({ mapVersion: this.mapVersion(), defaultsVersion: this.scene.worldModsDefaultsVersion || undefined }), null, 2);
     if (typeof document === "undefined") return text;
     const blob = new Blob([text], { type: "application/json" });
     const a = document.createElement("a");
@@ -201,6 +201,45 @@ export class WorldEditor {
     this.message = "Exportado.";
     this.refresh();
     return text;
+  }
+
+  async saveToMap() {
+    if (this.savingToMap) return null;
+    this.savingToMap = true;
+    this.message = "Gravando alterações no mapa...";
+    this.refresh();
+    const nextDefaultsVersion = Math.max(1, Number(this.scene.worldModsDefaultsVersion) || 0) + 1;
+    const payload = this.store.toJSON({
+      mapVersion: this.mapVersion(),
+      defaultsVersion: nextDefaultsVersion
+    });
+    try {
+      const response = await fetch("/__aracatexas/save-world-mods", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || ("HTTP " + response.status));
+      this.scene.worldModsDefaultsVersion = nextDefaultsVersion;
+      this.scene.mapData.worldMods = payload;
+      if (this.persistence) {
+        this.persistence.baselineVersion = nextDefaultsVersion;
+        if (!this.persistence.save()) {
+          this.message = "Mapa gravado. O backup local do navegador falhou: " +
+            (this.persistence.lastError?.message || "armazenamento indisponível") + ".";
+          return result;
+        }
+      }
+      this.message = "Salvo no mapa principal: " + this.store.totalCount + " modificações incorporadas. Backup criado.";
+      return result;
+    } catch (error) {
+      this.message = "Não foi possível gravar no mapa: " + error.message + ". As alterações continuam na sessão/navegador.";
+      return null;
+    } finally {
+      this.savingToMap = false;
+      this.refresh();
+    }
   }
 
   async importFile(file) {
@@ -365,7 +404,9 @@ export class WorldEditor {
       open: this.open, modeId: this.modes.activeId, modes: this.modes.list().map(m => ({ id: m.id, label: m.label, enabled: m.enabled, reason: m.reason })),
       selection, selectedCount: this.selectedIds.size, canUndo: this.session.history.canUndo, canRedo: this.session.history.canRedo,
       undoLabel: top?.label, redoLabel: redoTop?.label, showGhosts: this.showGhosts,
-      modCount: this.store.totalCount, hiddenList, message: this.message
+      modCount: this.store.totalCount, hiddenList, message: this.message,
+      savingToMap: this.savingToMap,
+      persistenceError: this.persistence?.lastError?.message || ""
     };
   }
 

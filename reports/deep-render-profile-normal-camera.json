@@ -1,0 +1,4389 @@
+{
+  "date": "2026-12-21T03:48:08.690Z",
+  "environment": "Chrome headless SwiftShader; 1906x911 physical window, force-device-scale-factor 1.4; default main scene URL ?properties=all; zoom 1.12; player reset to (208,429); requires >=30 resident chunks, all in loaded state, no pending/queued/ready/building; 1s settle before samples; F3 and layers isolated; FPS uncapped",
+  "expectedReference": {
+    "userScreenshot": {
+      "fps": 51.8,
+      "average5s": 54.4,
+      "frameMs": 19.3,
+      "objects": 900,
+      "enabled": 374,
+      "graphics": 409,
+      "residentChunks": 36,
+      "visibleChunks": 6,
+      "reserveChunks": 16,
+      "zoom": 1.12,
+      "viewport": [
+        1364,
+        654
+      ],
+      "mapBuildings": 0,
+      "mapTrees": 0,
+      "roads": 210,
+      "lots": 2178,
+      "blocks": 150
+    }
+  },
+  "initial": {
+    "viewport": {
+      "css": [
+        1364.2857666015625,
+        653.5714721679688
+      ],
+      "dpr": 1.399999976158142,
+      "canvas": [
+        1364,
+        653
+      ],
+      "camera": [
+        1218,
+        584
+      ],
+      "zoom": 1.12
+    },
+    "player": [
+      -3218,
+      -684
+    ],
+    "loaded": 36,
+    "state": {
+      "loaded": 36
+    },
+    "loading": 0,
+    "queued": 0,
+    "ready": 0,
+    "building": 0,
+    "visibleChunks": 6,
+    "reserveChunks": 16,
+    "objects": 718,
+    "active": 718,
+    "visible": 343,
+    "byType": {
+      "TileSprite": 164,
+      "Graphics": 359,
+      "Arc": 2,
+      "Text": 23,
+      "Image": 163,
+      "Sprite": 1,
+      "Triangle": 1,
+      "Rectangle": 5
+    },
+    "byVisible": {
+      "hidden": 375,
+      "visible": 343
+    },
+    "graphicsByDepth": {
+      "0": 28,
+      "1": 33,
+      "10": 4,
+      "30": 12,
+      "31": 50,
+      "32": 12,
+      "33": 17,
+      "34": 17,
+      "35": 17,
+      "90": 32,
+      "880": 1,
+      "885": 1,
+      "890": 1,
+      "1000": 4,
+      "1001": 1,
+      "1002": 1,
+      "1090": 1,
+      "1091": 1,
+      "1100": 1,
+      "1200": 1,
+      "1201": 1,
+      "1249": 1,
+      "1250": 10,
+      "1260": 1,
+      "1300": 1,
+      "1301": 1,
+      "1302": 1,
+      "1303": 2,
+      "-100": 36,
+      "-30": 35,
+      "-20": 35,
+      "-3": 33,
+      "-2": 27,
+      "-1.5": 33,
+      "29.9": 99,
+      "29.91": 2,
+      "30.5": 4,
+      "30.6": 4,
+      "31.5": 2,
+      "31.6": 2,
+      "58.2475": 1,
+      "58.25125": 1,
+      "58.35125": 1,
+      "58.638275": 1,
+      "58.704825": 1,
+      "58.787275": 1,
+      "58.7935": 1,
+      "58.797891666666665": 1,
+      "58.8318": 1,
+      "58.84388333333334": 1,
+      "58.85751666666667": 1,
+      "58.881125": 1,
+      "58.91023333333334": 1,
+      "58.918382696720286": 1,
+      "58.99234996975274": 1,
+      "59.069180782298446": 1,
+      "59.09583333333333": 1,
+      "59.10125": 1,
+      "59.102916666666665": 1,
+      "59.10545833333333": 1,
+      "59.108333333333334": 1,
+      "59.115433333333335": 1,
+      "59.116033333333334": 1,
+      "59.13875": 1,
+      "59.14375": 1,
+      "59.157916666666665": 1,
+      "59.15949763390674": 1,
+      "59.16291666666667": 1,
+      "59.17333333333333": 1,
+      "59.1775": 1,
+      "59.19583333333333": 1,
+      "59.19805994575984": 1,
+      "59.208333333333336": 1,
+      "59.21357157383419": 1,
+      "59.23875": 1,
+      "59.26291666666667": 1,
+      "59.2775": 1,
+      "59.33475097226203": 1,
+      "59.35907567982711": 1,
+      "59.360549100708624": 1,
+      "59.39399722730551": 1,
+      "59.41270867563989": 1,
+      "59.41314891366721": 1,
+      "59.41791666666667": 1,
+      "59.422916666666666": 1,
+      "59.43": 1,
+      "59.43625": 1,
+      "59.44125": 1,
+      "59.455416666666665": 1,
+      "59.46083333333333": 1,
+      "59.477916666666665": 1,
+      "59.48291666666667": 1,
+      "59.484858333333335": 1,
+      "59.497083333333336": 1,
+      "59.501666666666665": 1,
+      "59.51291666666667": 1,
+      "59.5175": 1,
+      "59.51791666666667": 1,
+      "59.54125": 1,
+      "59.560833333333335": 1,
+      "59.56121666666667": 1,
+      "59.57791666666667": 1,
+      "59.58708269406256": 1,
+      "59.59708333333334": 1,
+      "59.61291666666667": 1,
+      "59.64115833333334": 1,
+      "59.64123754505586": 1,
+      "59.67893134955359": 1,
+      "59.69781087838919": 1,
+      "59.703402181969025": 1,
+      "59.78562036530169": 1,
+      "59.80825585648771": 1,
+      "59.82080965485299": 1,
+      "59.841467786975336": 1,
+      "59.864999999999995": 1,
+      "59.87916200449065": 1,
+      "59.880937081961065": 1,
+      "59.894999999999996": 1,
+      "59.898041120308676": 1,
+      "59.92160513114857": 1,
+      "59.92798333333333": 1,
+      "59.95583333333333": 1,
+      "59.95833333333333": 1,
+      "59.96541666666667": 1,
+      "59.968333333333334": 1,
+      "59.975": 1,
+      "59.97833333333333": 1,
+      "59.98125": 1,
+      "60.01875": 1,
+      "60.05583333333333": 1,
+      "60.068333333333335": 1,
+      "60.081250000000004": 1,
+      "60.118090805537676": 1,
+      "60.12041666666667": 1,
+      "60.1262": 1,
+      "60.15968218676792": 1,
+      "60.16416666666667": 1,
+      "60.17821986722964": 1,
+      "60.192058333333335": 1,
+      "60.21079422590208": 1,
+      "60.2175": 1,
+      "60.22689166666667": 1,
+      "60.23798333333333": 1,
+      "60.266666666666666": 1,
+      "60.27815": 1,
+      "60.29459737269456": 1,
+      "60.342591666666664": 1,
+      "60.46821151808521": 1,
+      "60.5520129504917": 1,
+      "60.58486416722851": 1,
+      "60.5875": 1,
+      "60.59125": 1,
+      "60.597475": 1,
+      "60.599583333333335": 1,
+      "60.60333333333333": 1,
+      "60.61208333333333": 1,
+      "60.615833333333335": 1,
+      "60.62166666666667": 1,
+      "60.625416666666666": 1,
+      "60.691250000000004": 1,
+      "60.69958333333334": 1,
+      "60.71208333333333": 1,
+      "60.72083755428479": 1,
+      "60.72541666666667": 1,
+      "60.755833333333335": 1,
+      "60.805": 1,
+      "60.85020655731205": 1,
+      "60.8675": 1,
+      "60.89769166666667": 1,
+      "60.901719166997516": 1,
+      "60.91166666666666": 1,
+      "60.916250000000005": 1,
+      "60.96083333333333": 1,
+      "60.991969935213234": 1,
+      "61.013015520101256": 1,
+      "61.031666666666666": 1,
+      "61.0733": 1,
+      "61.07666666666667": 1,
+      "61.08083333333333": 1,
+      "61.095983333333336": 1,
+      "61.113725": 1,
+      "61.117737719962406": 1,
+      "61.125416666666666": 1,
+      "61.125739024311784": 1,
+      "61.13522271631938": 1,
+      "61.224583333333335": 1,
+      "61.252674999999996": 1,
+      "61.26875": 1,
+      "61.27333333333333": 1,
+      "61.317499999999995": 1,
+      "61.321358333333336": 1,
+      "61.334675000000004": 1,
+      "61.35111666666667": 1
+    },
+    "graphicsObjects": [
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 53,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 211,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 159,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 323,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 159,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 111,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 117,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 139,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 53,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 321,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 99,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 59,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 151,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 59,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 133,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 163,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 99,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 71,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 71,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 165,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 235,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 99,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 159,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 65,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 189,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 53,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 265,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 141,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 83,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 171,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 157,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 99,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": true,
+        "commands": 93,
+        "path": 0
+      },
+      {
+        "depth": -30,
+        "visible": false,
+        "commands": 53,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 395,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 349,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 461,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 275,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 271,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 225,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 393,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 391,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 353,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 243,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 297,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 349,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 197,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 339,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 163,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 153,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 65,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 179,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 261,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 269,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 345,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 351,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 219,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 119,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 159,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 233,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 53,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 245,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 357,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 383,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": true,
+        "commands": 247,
+        "path": 0
+      },
+      {
+        "depth": -20,
+        "visible": false,
+        "commands": 391,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 32,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 45,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 67,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 105,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 223,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 115,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 70,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 77,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 77,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 147,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 326,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 102,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 187,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 60,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 113,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 261,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 265,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 48,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 70,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -3,
+        "visible": true,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 128,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 55,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 153,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 131,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 67,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 67,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 77,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 205,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 83,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 223,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 140,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 70,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 77,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 140,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 147,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 326,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 102,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 285,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 60,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 242,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 147,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 112,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 55,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 309,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 265,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 143,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 48,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": false,
+        "commands": 190,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 105,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 77,
+        "path": 0
+      },
+      {
+        "depth": -1.5,
+        "visible": true,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 32,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 45,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 64,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 99,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 214,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 109,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 67,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 74,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 74,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 138,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 308,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 96,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 184,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 60,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 110,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 249,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 256,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 48,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 67,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 0,
+        "visible": false,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 128,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 55,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 153,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 131,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 67,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 67,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 77,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 62,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 205,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 83,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 227,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 140,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 114,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 77,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 244,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 227,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 390,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 154,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 333,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 64,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 298,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 164,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 55,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 409,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 325,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 143,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 52,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": false,
+        "commands": 190,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 149,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 129,
+        "path": 0
+      },
+      {
+        "depth": 1,
+        "visible": true,
+        "commands": 42,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": false,
+        "commands": 95,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": false,
+        "commands": 117,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": false,
+        "commands": 205,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": false,
+        "commands": 249,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": true,
+        "commands": 95,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": true,
+        "commands": 447,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": true,
+        "commands": 95,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": false,
+        "commands": 95,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": true,
+        "commands": 447,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": true,
+        "commands": 161,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": true,
+        "commands": 29,
+        "path": 0
+      },
+      {
+        "depth": 30,
+        "visible": false,
+        "commands": 271,
+        "path": 0
+      },
+      {
+        "depth": 30.5,
+        "visible": false,
+        "commands": 247,
+        "path": 0
+      },
+      {
+        "depth": 30.5,
+        "visible": true,
+        "commands": 895,
+        "path": 0
+      },
+      {
+        "depth": 30.5,
+        "visible": true,
+        "commands": 483,
+        "path": 0
+      },
+      {
+        "depth": 30.5,
+        "visible": false,
+        "commands": 243,
+        "path": 0
+      },
+      {
+        "depth": 30.6,
+        "visible": false,
+        "commands": 512,
+        "path": 0
+      },
+      {
+        "depth": 30.6,
+        "visible": true,
+        "commands": 1855,
+        "path": 0
+      },
+      {
+        "depth": 30.6,
+        "visible": true,
+        "commands": 1327,
+        "path": 0
+      },
+      {
+        "depth": 30.6,
+        "visible": false,
+        "commands": 622,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 33,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 33,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 33,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 247,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 62,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 33,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 85,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 247,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 36,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": true,
+        "commands": 211,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 140,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 111,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 33,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 33,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 140,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": true,
+        "commands": 451,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 59,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 59,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": true,
+        "commands": 247,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 33,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 33,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 85,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 31,
+        "visible": false,
+        "commands": 33,
+        "path": 0
+      },
+      {
+        "depth": 31.5,
+        "visible": false,
+        "commands": 211,
+        "path": 0
+      },
+      {
+        "depth": 31.5,
+        "visible": true,
+        "commands": 243,
+        "path": 0
+      },
+      {
+        "depth": 31.6,
+        "visible": false,
+        "commands": 200,
+        "path": 0
+      },
+      {
+        "depth": 31.6,
+        "visible": true,
+        "commands": 514,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": false,
+        "commands": 1164,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": false,
+        "commands": 1140,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": true,
+        "commands": 644,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": true,
+        "commands": 1737,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": true,
+        "commands": 1244,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 32,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 307,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 107,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 807,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 307,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 407,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 207,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 507,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 1107,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": true,
+        "commands": 907,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": true,
+        "commands": 1607,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": true,
+        "commands": 307,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 607,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": true,
+        "commands": 1807,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": true,
+        "commands": 607,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": true,
+        "commands": 407,
+        "path": 0
+      },
+      {
+        "depth": 33,
+        "visible": false,
+        "commands": 1207,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 247,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 407,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 647,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 567,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 327,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 807,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 407,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 887,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": true,
+        "commands": 1047,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": true,
+        "commands": 1527,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": true,
+        "commands": 407,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 247,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 647,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": true,
+        "commands": 1927,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": true,
+        "commands": 567,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": true,
+        "commands": 407,
+        "path": 0
+      },
+      {
+        "depth": 34,
+        "visible": false,
+        "commands": 1207,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 679,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 391,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 919,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 439,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 343,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 775,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 487,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 1159,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": true,
+        "commands": 823,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": true,
+        "commands": 1831,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": true,
+        "commands": 391,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 535,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 775,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": true,
+        "commands": 1927,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": true,
+        "commands": 775,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": true,
+        "commands": 391,
+        "path": 0
+      },
+      {
+        "depth": 35,
+        "visible": false,
+        "commands": 1159,
+        "path": 0
+      },
+      {
+        "depth": 58.35125,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.19583333333333,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.208333333333336,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.23875,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.26291666666667,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.2775,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.51791666666667,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.54125,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.560833333333335,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.57791666666667,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.59708333333334,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.61291666666667,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 59.864999999999995,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 59.894999999999996,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 59.975,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 60.01875,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 60.05583333333333,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 60.068333333333335,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 60.081250000000004,
+        "visible": true,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 60.12041666666667,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 60.16416666666667,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 60.2175,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 60.266666666666666,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 60.691250000000004,
+        "visible": false,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 60.69958333333334,
+        "visible": false,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 60.71208333333333,
+        "visible": false,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 60.72541666666667,
+        "visible": false,
+        "commands": 35,
+        "path": 0
+      },
+      {
+        "depth": 60.755833333333335,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 60.805,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 60.8675,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 60.91166666666666,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 60.916250000000005,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 60.96083333333333,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 61.031666666666666,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 61.07666666666667,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 61.08083333333333,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 61.125416666666666,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 61.224583333333335,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 61.26875,
+        "visible": false,
+        "commands": 199,
+        "path": 0
+      },
+      {
+        "depth": 61.27333333333333,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 61.317499999999995,
+        "visible": false,
+        "commands": 135,
+        "path": 0
+      },
+      {
+        "depth": 880,
+        "visible": true,
+        "commands": 0,
+        "path": 0
+      },
+      {
+        "depth": 885,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 890,
+        "visible": true,
+        "commands": 7,
+        "path": 0
+      },
+      {
+        "depth": 1001,
+        "visible": true,
+        "commands": 2708,
+        "path": 0
+      },
+      {
+        "depth": 1302,
+        "visible": false,
+        "commands": 7,
+        "path": 0
+      }
+    ],
+    "layers": {
+      "terrain": {
+        "count": 36,
+        "Graphics": 0,
+        "visible": 17,
+        "Sprite": 0,
+        "Image": 0,
+        "TileSprite": 36,
+        "Rope": 0
+      },
+      "urbanProps": {
+        "count": 18,
+        "Graphics": 0,
+        "visible": 8,
+        "Sprite": 0,
+        "Image": 18,
+        "TileSprite": 0,
+        "Rope": 0
+      },
+      "foliage": {
+        "count": 87,
+        "Graphics": 0,
+        "visible": 50,
+        "Sprite": 0,
+        "Image": 87,
+        "TileSprite": 0,
+        "Rope": 0
+      },
+      "walls": {
+        "count": 130,
+        "Graphics": 92,
+        "visible": 63,
+        "Sprite": 0,
+        "Image": 38,
+        "TileSprite": 0,
+        "Rope": 0
+      },
+      "labels": {
+        "count": 4,
+        "Graphics": 0,
+        "visible": 2,
+        "Sprite": 0,
+        "Image": 0,
+        "TileSprite": 0,
+        "Rope": 0,
+        "Text": 4
+      },
+      "houseFar": {
+        "count": 18,
+        "Graphics": 18,
+        "visible": 0,
+        "Sprite": 0,
+        "Image": 0,
+        "TileSprite": 0,
+        "Rope": 0
+      },
+      "houseBody": {
+        "count": 38,
+        "Graphics": 18,
+        "visible": 20,
+        "Sprite": 0,
+        "Image": 20,
+        "TileSprite": 0,
+        "Rope": 0
+      },
+      "houseDetail": {
+        "count": 18,
+        "Graphics": 18,
+        "visible": 9,
+        "Sprite": 0,
+        "Image": 0,
+        "TileSprite": 0,
+        "Rope": 0
+      },
+      "properties": {
+        "count": 113,
+        "Graphics": 12,
+        "visible": 62,
+        "Sprite": 0,
+        "Image": 0,
+        "TileSprite": 101,
+        "Rope": 0
+      }
+    },
+    "unlayeredCount": 223,
+    "unlayeredTypes": {
+      "Graphics": 196,
+      "TileSprite": 27
+    },
+    "renderer": {
+      "type": 2,
+      "constructor": "WebGLRenderer",
+      "glVersion": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+      "extensions": [
+        "ANGLE_instanced_arrays",
+        "EXT_blend_minmax",
+        "EXT_clip_control",
+        "EXT_color_buffer_half_float",
+        "EXT_depth_clamp",
+        "EXT_disjoint_timer_query",
+        "EXT_float_blend",
+        "EXT_frag_depth",
+        "EXT_polygon_offset_clamp",
+        "EXT_shader_texture_lod",
+        "EXT_texture_compression_bptc",
+        "EXT_texture_compression_rgtc",
+        "EXT_texture_filter_anisotropic",
+        "EXT_texture_mirror_clamp_to_edge",
+        "EXT_sRGB",
+        "KHR_parallel_shader_compile",
+        "OES_element_index_uint",
+        "OES_fbo_render_mipmap",
+        "OES_standard_derivatives",
+        "OES_texture_float",
+        "OES_texture_float_linear",
+        "OES_texture_half_float",
+        "OES_texture_half_float_linear",
+        "OES_vertex_array_object",
+        "WEBGL_blend_func_extended",
+        "WEBGL_color_buffer_float",
+        "WEBGL_compressed_texture_s3tc",
+        "WEBGL_compressed_texture_s3tc_srgb",
+        "WEBGL_debug_renderer_info",
+        "WEBGL_debug_shaders",
+        "WEBGL_depth_texture",
+        "WEBGL_draw_buffers",
+        "WEBGL_lose_context",
+        "WEBGL_multi_draw",
+        "WEBGL_polygon_mode"
+      ]
+    },
+    "targetFps": 60,
+    "fpsLimit": 0,
+    "houseStats": {
+      "specsBuilt": 43,
+      "specHits": 43,
+      "housesDrawn": 32,
+      "architectureSprites": 14,
+      "compactaProfileSprites": 4,
+      "compactaV3Sprites": 4,
+      "lastChunkMs": 1,
+      "totalMs": 29.600000143051147,
+      "chunks": 51,
+      "maxChunkMs": 10.800000071525574,
+      "over6ms": 1,
+      "slow": [
+        {
+          "key": "-8_-2",
+          "ms": 10.8,
+          "n": 39,
+          "houses": 5,
+          "plan": 0,
+          "spec": 0.6,
+          "faces": 0.2,
+          "paint": 0.2
+        }
+      ],
+      "planMs": 0.20000004768371582,
+      "specMs": 10.999999403953552,
+      "facesMs": 2.600000262260437,
+      "paintMs": 1.9000002145767212
+    },
+    "propertyStats": {
+      "propertiesDrawn": 32,
+      "tiles": 128,
+      "plants": 44,
+      "chunks": 51,
+      "totalMs": 64.29999947547913,
+      "maxChunkMs": 9.299999952316284,
+      "pilotsDrawn": []
+    }
+  },
+  "results": [
+    {
+      "label": "baseline-F3-on",
+      "frames": 562,
+      "fps": 100,
+      "frameMs": 10,
+      "p95FrameMs": 15.1,
+      "gameFps": 96.99,
+      "gameFrameMs": 10.31,
+      "loaded": 36,
+      "objects": 718,
+      "visibleObjects": 343,
+      "graphics": 359,
+      "visibleGraphics": 144,
+      "memoryMB": 117.2,
+      "timers": {
+        "WorldScene.updatePerformance": {
+          "calls": 562,
+          "totalMs": 18.8,
+          "maxMs": 1.5,
+          "avgUs": 33.45
+        },
+        "FreeCamera.update": {
+          "calls": 562,
+          "totalMs": 1.1,
+          "maxMs": 0.1,
+          "avgUs": 1.96
+        },
+        "WorldInspector.update": {
+          "calls": 562,
+          "totalMs": 14.8,
+          "maxMs": 0.2,
+          "avgUs": 26.33
+        },
+        "WorldEditor.update": {
+          "calls": 562,
+          "totalMs": 0.7,
+          "maxMs": 0.1,
+          "avgUs": 1.25
+        },
+        "WorldLODManager.update": {
+          "calls": 562,
+          "totalMs": 0.4,
+          "maxMs": 0.1,
+          "avgUs": 0.71
+        },
+        "ChunkManager.applyViewCulling": {
+          "calls": 562,
+          "totalMs": 10.6,
+          "maxMs": 0.2,
+          "avgUs": 18.86
+        },
+        "ChunkManager.processReadyChunks": {
+          "calls": 562,
+          "totalMs": 4.1,
+          "maxMs": 0.1,
+          "avgUs": 7.3
+        },
+        "ChunkManager.pumpLoadQueue": {
+          "calls": 562,
+          "totalMs": 0.4,
+          "maxMs": 0.1,
+          "avgUs": 0.71
+        },
+        "ChunkManager.updateVisible": {
+          "calls": 562,
+          "totalMs": 29.6,
+          "maxMs": 0.3,
+          "avgUs": 52.67
+        },
+        "WorldScene.updateMinimapPlayer": {
+          "calls": 562,
+          "totalMs": 4.4,
+          "maxMs": 0.2,
+          "avgUs": 7.83
+        },
+        "WorldScene.refreshPerformancePanel": {
+          "calls": 12,
+          "totalMs": 8.8,
+          "maxMs": 1,
+          "avgUs": 733.33
+        }
+      }
+    },
+    {
+      "label": "F3-off",
+      "frames": 500,
+      "fps": 102.04,
+      "frameMs": 9.8,
+      "p95FrameMs": 11.6,
+      "gameFps": 96.34,
+      "gameFrameMs": 10.38,
+      "loaded": 36,
+      "objects": 718,
+      "visibleObjects": 341,
+      "graphics": 359,
+      "visibleGraphics": 144,
+      "memoryMB": 137.2,
+      "timers": {
+        "WorldScene.updatePerformance": {
+          "calls": 500,
+          "totalMs": 7.4,
+          "maxMs": 0.6,
+          "avgUs": 14.8
+        },
+        "FreeCamera.update": {
+          "calls": 500,
+          "totalMs": 0.3,
+          "maxMs": 0.1,
+          "avgUs": 0.6
+        },
+        "WorldInspector.update": {
+          "calls": 500,
+          "totalMs": 14,
+          "maxMs": 0.2,
+          "avgUs": 28
+        },
+        "WorldEditor.update": {
+          "calls": 500,
+          "totalMs": 0.4,
+          "maxMs": 0.1,
+          "avgUs": 0.8
+        },
+        "WorldLODManager.update": {
+          "calls": 500,
+          "totalMs": 0.9,
+          "maxMs": 0.1,
+          "avgUs": 1.8
+        },
+        "ChunkManager.applyViewCulling": {
+          "calls": 500,
+          "totalMs": 8.2,
+          "maxMs": 0.1,
+          "avgUs": 16.4
+        },
+        "ChunkManager.processReadyChunks": {
+          "calls": 500,
+          "totalMs": 1.7,
+          "maxMs": 0.1,
+          "avgUs": 3.4
+        },
+        "ChunkManager.pumpLoadQueue": {
+          "calls": 500,
+          "totalMs": 0.5,
+          "maxMs": 0.1,
+          "avgUs": 1
+        },
+        "ChunkManager.updateVisible": {
+          "calls": 500,
+          "totalMs": 15.3,
+          "maxMs": 0.2,
+          "avgUs": 30.6
+        },
+        "WorldScene.updateMinimapPlayer": {
+          "calls": 500,
+          "totalMs": 1.1,
+          "maxMs": 0.1,
+          "avgUs": 2.2
+        },
+        "WorldScene.refreshPerformancePanel": {
+          "calls": 0,
+          "totalMs": 0,
+          "maxMs": 0,
+          "avgUs": 0
+        }
+      }
+    },
+    {
+      "label": "F3-on-repeat",
+      "frames": 492,
+      "fps": 101.01,
+      "frameMs": 9.9,
+      "p95FrameMs": 12.3,
+      "gameFps": 101.45,
+      "gameFrameMs": 9.86,
+      "loaded": 36,
+      "objects": 718,
+      "visibleObjects": 343,
+      "graphics": 359,
+      "visibleGraphics": 144,
+      "memoryMB": 144.5,
+      "timers": {
+        "WorldScene.updatePerformance": {
+          "calls": 492,
+          "totalMs": 11.5,
+          "maxMs": 1.7,
+          "avgUs": 23.37
+        },
+        "FreeCamera.update": {
+          "calls": 492,
+          "totalMs": 0.3,
+          "maxMs": 0.1,
+          "avgUs": 0.61
+        },
+        "WorldInspector.update": {
+          "calls": 492,
+          "totalMs": 13.1,
+          "maxMs": 0.1,
+          "avgUs": 26.63
+        },
+        "WorldEditor.update": {
+          "calls": 492,
+          "totalMs": 0.2,
+          "maxMs": 0.1,
+          "avgUs": 0.41
+        },
+        "WorldLODManager.update": {
+          "calls": 492,
+          "totalMs": 1.3,
+          "maxMs": 0.1,
+          "avgUs": 2.64
+        },
+        "ChunkManager.applyViewCulling": {
+          "calls": 492,
+          "totalMs": 7.9,
+          "maxMs": 0.1,
+          "avgUs": 16.06
+        },
+        "ChunkManager.processReadyChunks": {
+          "calls": 492,
+          "totalMs": 1.6,
+          "maxMs": 0.1,
+          "avgUs": 3.25
+        },
+        "ChunkManager.pumpLoadQueue": {
+          "calls": 492,
+          "totalMs": 1,
+          "maxMs": 0.1,
+          "avgUs": 2.03
+        },
+        "ChunkManager.updateVisible": {
+          "calls": 492,
+          "totalMs": 17.7,
+          "maxMs": 0.2,
+          "avgUs": 35.98
+        },
+        "WorldScene.updateMinimapPlayer": {
+          "calls": 492,
+          "totalMs": 1.4,
+          "maxMs": 0.1,
+          "avgUs": 2.85
+        },
+        "WorldScene.refreshPerformancePanel": {
+          "calls": 10,
+          "totalMs": 6.2,
+          "maxMs": 0.9,
+          "avgUs": 620
+        }
+      }
+    }
+  ],
+  "cpuTop": [
+    {
+      "function": "GraphicsWebGLRenderer",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 38591,
+      "selfMs": 1560.22,
+      "samples": 990
+    },
+    {
+      "function": "sortLinked",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68820,
+      "selfMs": 703.81,
+      "samples": 449
+    },
+    {
+      "function": "batchFillPath",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 133355,
+      "selfMs": 564.63,
+      "samples": 360
+    },
+    {
+      "function": "isEarHashed",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68697,
+      "selfMs": 527.47,
+      "samples": 335
+    },
+    {
+      "function": "(program)",
+      "url": "",
+      "line": -1,
+      "selfMs": 456.36,
+      "samples": 86
+    },
+    {
+      "function": "earcutLinked",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68658,
+      "selfMs": 429,
+      "samples": 273
+    },
+    {
+      "function": "earcut",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68610,
+      "selfMs": 363.35,
+      "samples": 230
+    },
+    {
+      "function": "GraphicsWebGLRenderer",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 38591,
+      "selfMs": 343.54,
+      "samples": 219
+    },
+    {
+      "function": "bufferData",
+      "url": "",
+      "line": -1,
+      "selfMs": 247.78,
+      "samples": 158
+    },
+    {
+      "function": "sortLinked",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68820,
+      "selfMs": 184.03,
+      "samples": 118
+    },
+    {
+      "function": "isEarHashed",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68697,
+      "selfMs": 139.03,
+      "samples": 89
+    },
+    {
+      "function": "batchLine",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 133437,
+      "selfMs": 130.85,
+      "samples": 83
+    },
+    {
+      "function": "zOrder",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68859,
+      "selfMs": 118.59,
+      "samples": 75
+    },
+    {
+      "function": "batchQuad",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 127465,
+      "selfMs": 107.03,
+      "samples": 67
+    },
+    {
+      "function": "batchFillPath",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 133355,
+      "selfMs": 97.96,
+      "samples": 62
+    },
+    {
+      "function": "render",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 130338,
+      "selfMs": 94.81,
+      "samples": 60
+    },
+    {
+      "function": "earcutLinked",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68658,
+      "selfMs": 91.55,
+      "samples": 58
+    },
+    {
+      "function": "sortByDepth",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 24733,
+      "selfMs": 87.83,
+      "samples": 56
+    },
+    {
+      "function": "earcut",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68610,
+      "selfMs": 81.72,
+      "samples": 52
+    },
+    {
+      "function": "(garbage collector)",
+      "url": "",
+      "line": -1,
+      "selfMs": 71.04,
+      "samples": 45
+    },
+    {
+      "function": "render",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 8633,
+      "selfMs": 68.19,
+      "samples": 43
+    },
+    {
+      "function": "bufferSubData",
+      "url": "",
+      "line": -1,
+      "selfMs": 64.67,
+      "samples": 41
+    },
+    {
+      "function": "render",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 142957,
+      "selfMs": 55.14,
+      "samples": 35
+    },
+    {
+      "function": "batchSprite",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 133047,
+      "selfMs": 45,
+      "samples": 28
+    },
+    {
+      "function": "ImageWebGLRenderer",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 40237,
+      "selfMs": 39.73,
+      "samples": 25
+    },
+    {
+      "function": "zOrder",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 68859,
+      "selfMs": 37.1,
+      "samples": 24
+    },
+    {
+      "function": "batchFillRect",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 133266,
+      "selfMs": 28.07,
+      "samples": 18
+    },
+    {
+      "function": "updateCanvas",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 60139,
+      "selfMs": 27.57,
+      "samples": 18
+    },
+    {
+      "function": "bindTexture",
+      "url": "",
+      "line": -1,
+      "selfMs": 26.78,
+      "samples": 17
+    },
+    {
+      "function": "bufferSubData",
+      "url": "",
+      "line": -1,
+      "selfMs": 24.05,
+      "samples": 15
+    },
+    {
+      "function": "batchQuad",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 127465,
+      "selfMs": 20.51,
+      "samples": 13
+    },
+    {
+      "function": "GetCalcMatrix",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 25915,
+      "selfMs": 20.5,
+      "samples": 13
+    },
+    {
+      "function": "obj.<computed>",
+      "url": "",
+      "line": 0,
+      "selfMs": 17.47,
+      "samples": 11
+    },
+    {
+      "function": "multiply",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 33716,
+      "selfMs": 15.79,
+      "samples": 10
+    },
+    {
+      "function": "batchTexture",
+      "url": "http://127.0.0.1:4197/node_modules/.vite/deps/phaser.js?v=51b5f76f",
+      "line": 133161,
+      "selfMs": 15.78,
+      "samples": 10
+    }
+  ],
+  "layerTests": [
+    {
+      "layer": "terrain",
+      "applied": {
+        "count": 36,
+        "previouslyVisible": 17,
+        "types": {
+          "TileSprite": 36
+        }
+      },
+      "measured": {
+        "label": "hide-layer-terrain",
+        "frames": 402,
+        "fps": 102.04,
+        "frameMs": 9.8,
+        "p95FrameMs": 11.4,
+        "gameFps": 100.55,
+        "gameFrameMs": 9.95,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 326,
+        "graphics": 359,
+        "visibleGraphics": 144,
+        "memoryMB": 131.1,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 402,
+            "totalMs": 9.5,
+            "maxMs": 1.2,
+            "avgUs": 23.63
+          },
+          "FreeCamera.update": {
+            "calls": 402,
+            "totalMs": 0.5,
+            "maxMs": 0.1,
+            "avgUs": 1.24
+          },
+          "WorldInspector.update": {
+            "calls": 402,
+            "totalMs": 9.9,
+            "maxMs": 0.1,
+            "avgUs": 24.63
+          },
+          "WorldEditor.update": {
+            "calls": 402,
+            "totalMs": 0.8,
+            "maxMs": 0.1,
+            "avgUs": 1.99
+          },
+          "WorldLODManager.update": {
+            "calls": 402,
+            "totalMs": 1.1,
+            "maxMs": 0.1,
+            "avgUs": 2.74
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 402,
+            "totalMs": 8.3,
+            "maxMs": 0.7,
+            "avgUs": 20.65
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 402,
+            "totalMs": 0.9,
+            "maxMs": 0.1,
+            "avgUs": 2.24
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 402,
+            "totalMs": 1,
+            "maxMs": 0.1,
+            "avgUs": 2.49
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 402,
+            "totalMs": 14.4,
+            "maxMs": 0.7,
+            "avgUs": 35.82
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 402,
+            "totalMs": 0.8,
+            "maxMs": 0.1,
+            "avgUs": 1.99
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 8,
+            "totalMs": 5.1,
+            "maxMs": 0.7,
+            "avgUs": 637.5
+          }
+        }
+      },
+      "restored": true
+    },
+    {
+      "layer": "urbanProps",
+      "applied": {
+        "count": 18,
+        "previouslyVisible": 8,
+        "types": {
+          "Image": 18
+        }
+      },
+      "measured": {
+        "label": "hide-layer-urbanProps",
+        "frames": 396,
+        "fps": 101.01,
+        "frameMs": 9.9,
+        "p95FrameMs": 11.9,
+        "gameFps": 96.96,
+        "gameFrameMs": 10.31,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 335,
+        "graphics": 359,
+        "visibleGraphics": 144,
+        "memoryMB": 140.4,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 396,
+            "totalMs": 9.6,
+            "maxMs": 1.4,
+            "avgUs": 24.24
+          },
+          "FreeCamera.update": {
+            "calls": 396,
+            "totalMs": 0.7,
+            "maxMs": 0.1,
+            "avgUs": 1.77
+          },
+          "WorldInspector.update": {
+            "calls": 396,
+            "totalMs": 10,
+            "maxMs": 0.2,
+            "avgUs": 25.25
+          },
+          "WorldEditor.update": {
+            "calls": 396,
+            "totalMs": 0.6,
+            "maxMs": 0.1,
+            "avgUs": 1.52
+          },
+          "WorldLODManager.update": {
+            "calls": 396,
+            "totalMs": 0.8,
+            "maxMs": 0.1,
+            "avgUs": 2.02
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 396,
+            "totalMs": 7,
+            "maxMs": 0.2,
+            "avgUs": 17.68
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 396,
+            "totalMs": 2.2,
+            "maxMs": 0.1,
+            "avgUs": 5.56
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 396,
+            "totalMs": 0.4,
+            "maxMs": 0.1,
+            "avgUs": 1.01
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 396,
+            "totalMs": 14.5,
+            "maxMs": 0.2,
+            "avgUs": 36.62
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 396,
+            "totalMs": 1.4,
+            "maxMs": 0.1,
+            "avgUs": 3.54
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 8,
+            "totalMs": 5.4,
+            "maxMs": 0.9,
+            "avgUs": 675
+          }
+        }
+      },
+      "restored": true
+    },
+    {
+      "layer": "foliage",
+      "applied": {
+        "count": 87,
+        "previouslyVisible": 50,
+        "types": {
+          "Image": 87
+        }
+      },
+      "measured": {
+        "label": "hide-layer-foliage",
+        "frames": 351,
+        "fps": 97.09,
+        "frameMs": 10.3,
+        "p95FrameMs": 17.4,
+        "gameFps": 99.36,
+        "gameFrameMs": 10.06,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 293,
+        "graphics": 359,
+        "visibleGraphics": 144,
+        "memoryMB": 148.2,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 351,
+            "totalMs": 10.1,
+            "maxMs": 1.6,
+            "avgUs": 28.77
+          },
+          "FreeCamera.update": {
+            "calls": 351,
+            "totalMs": 0.3,
+            "maxMs": 0.1,
+            "avgUs": 0.85
+          },
+          "WorldInspector.update": {
+            "calls": 351,
+            "totalMs": 9.8,
+            "maxMs": 0.1,
+            "avgUs": 27.92
+          },
+          "WorldEditor.update": {
+            "calls": 351,
+            "totalMs": 0.7,
+            "maxMs": 0.1,
+            "avgUs": 1.99
+          },
+          "WorldLODManager.update": {
+            "calls": 351,
+            "totalMs": 0.9,
+            "maxMs": 0.1,
+            "avgUs": 2.56
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 351,
+            "totalMs": 5.5,
+            "maxMs": 0.1,
+            "avgUs": 15.67
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 351,
+            "totalMs": 2.4,
+            "maxMs": 0.1,
+            "avgUs": 6.84
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 351,
+            "totalMs": 0.6,
+            "maxMs": 0.1,
+            "avgUs": 1.71
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 351,
+            "totalMs": 13.1,
+            "maxMs": 0.2,
+            "avgUs": 37.32
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 351,
+            "totalMs": 0.9,
+            "maxMs": 0.1,
+            "avgUs": 2.56
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 8,
+            "totalMs": 6.3,
+            "maxMs": 1.1,
+            "avgUs": 787.5
+          }
+        }
+      },
+      "restored": true
+    },
+    {
+      "layer": "walls",
+      "applied": {
+        "count": 130,
+        "previouslyVisible": 63,
+        "types": {
+          "Graphics": 92,
+          "Image": 38
+        }
+      },
+      "measured": {
+        "label": "hide-layer-walls",
+        "frames": 421,
+        "fps": 106.38,
+        "frameMs": 9.4,
+        "p95FrameMs": 10.6,
+        "gameFps": 105.62,
+        "gameFrameMs": 9.47,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 280,
+        "graphics": 359,
+        "visibleGraphics": 111,
+        "memoryMB": 133.5,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 421,
+            "totalMs": 9.9,
+            "maxMs": 1.2,
+            "avgUs": 23.52
+          },
+          "FreeCamera.update": {
+            "calls": 421,
+            "totalMs": 0.9,
+            "maxMs": 0.1,
+            "avgUs": 2.14
+          },
+          "WorldInspector.update": {
+            "calls": 421,
+            "totalMs": 10.6,
+            "maxMs": 0.1,
+            "avgUs": 25.18
+          },
+          "WorldEditor.update": {
+            "calls": 421,
+            "totalMs": 0.5,
+            "maxMs": 0.1,
+            "avgUs": 1.19
+          },
+          "WorldLODManager.update": {
+            "calls": 421,
+            "totalMs": 1.2,
+            "maxMs": 0.1,
+            "avgUs": 2.85
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 421,
+            "totalMs": 7.2,
+            "maxMs": 0.4,
+            "avgUs": 17.1
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 421,
+            "totalMs": 2,
+            "maxMs": 0.1,
+            "avgUs": 4.75
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 421,
+            "totalMs": 0.2,
+            "maxMs": 0.1,
+            "avgUs": 0.48
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 421,
+            "totalMs": 15.2,
+            "maxMs": 0.4,
+            "avgUs": 36.1
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 421,
+            "totalMs": 1.2,
+            "maxMs": 0.1,
+            "avgUs": 2.85
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 8,
+            "totalMs": 5.7,
+            "maxMs": 0.9,
+            "avgUs": 712.5
+          }
+        }
+      },
+      "restored": true
+    },
+    {
+      "layer": "labels",
+      "applied": {
+        "count": 4,
+        "previouslyVisible": 2,
+        "types": {
+          "Text": 4
+        }
+      },
+      "measured": {
+        "label": "hide-layer-labels",
+        "frames": 395,
+        "fps": 101.01,
+        "frameMs": 9.9,
+        "p95FrameMs": 12.1,
+        "gameFps": 99.07,
+        "gameFrameMs": 10.09,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 341,
+        "graphics": 359,
+        "visibleGraphics": 144,
+        "memoryMB": 146.3,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 395,
+            "totalMs": 9.5,
+            "maxMs": 1.4,
+            "avgUs": 24.05
+          },
+          "FreeCamera.update": {
+            "calls": 395,
+            "totalMs": 0.2,
+            "maxMs": 0.1,
+            "avgUs": 0.51
+          },
+          "WorldInspector.update": {
+            "calls": 395,
+            "totalMs": 9.1,
+            "maxMs": 0.2,
+            "avgUs": 23.04
+          },
+          "WorldEditor.update": {
+            "calls": 395,
+            "totalMs": 1.1,
+            "maxMs": 0.1,
+            "avgUs": 2.78
+          },
+          "WorldLODManager.update": {
+            "calls": 395,
+            "totalMs": 1.6,
+            "maxMs": 0.1,
+            "avgUs": 4.05
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 395,
+            "totalMs": 7.4,
+            "maxMs": 0.1,
+            "avgUs": 18.73
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 395,
+            "totalMs": 1.3,
+            "maxMs": 0.1,
+            "avgUs": 3.29
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 395,
+            "totalMs": 0.8,
+            "maxMs": 0.1,
+            "avgUs": 2.03
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 395,
+            "totalMs": 14.5,
+            "maxMs": 0.2,
+            "avgUs": 36.71
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 395,
+            "totalMs": 1.2,
+            "maxMs": 0.1,
+            "avgUs": 3.04
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 8,
+            "totalMs": 5.7,
+            "maxMs": 0.9,
+            "avgUs": 712.5
+          }
+        }
+      },
+      "restored": true
+    },
+    {
+      "layer": "houseFar",
+      "applied": {
+        "count": 18,
+        "previouslyVisible": 0,
+        "types": {
+          "Graphics": 18
+        }
+      },
+      "measured": {
+        "label": "hide-layer-houseFar",
+        "frames": 391,
+        "fps": 100,
+        "frameMs": 10,
+        "p95FrameMs": 12.6,
+        "gameFps": 100.83,
+        "gameFrameMs": 9.92,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 343,
+        "graphics": 359,
+        "visibleGraphics": 144,
+        "memoryMB": 139.2,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 391,
+            "totalMs": 8.6,
+            "maxMs": 1.5,
+            "avgUs": 21.99
+          },
+          "FreeCamera.update": {
+            "calls": 391,
+            "totalMs": 0.3,
+            "maxMs": 0.1,
+            "avgUs": 0.77
+          },
+          "WorldInspector.update": {
+            "calls": 391,
+            "totalMs": 8.7,
+            "maxMs": 0.2,
+            "avgUs": 22.25
+          },
+          "WorldEditor.update": {
+            "calls": 391,
+            "totalMs": 0.5,
+            "maxMs": 0.1,
+            "avgUs": 1.28
+          },
+          "WorldLODManager.update": {
+            "calls": 391,
+            "totalMs": 0.8,
+            "maxMs": 0.1,
+            "avgUs": 2.05
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 391,
+            "totalMs": 7.4,
+            "maxMs": 0.1,
+            "avgUs": 18.93
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 391,
+            "totalMs": 2.3,
+            "maxMs": 0.1,
+            "avgUs": 5.88
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 391,
+            "totalMs": 0.6,
+            "maxMs": 0.1,
+            "avgUs": 1.53
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 391,
+            "totalMs": 16.1,
+            "maxMs": 0.2,
+            "avgUs": 41.18
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 391,
+            "totalMs": 1,
+            "maxMs": 0.1,
+            "avgUs": 2.56
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 8,
+            "totalMs": 5.2,
+            "maxMs": 1,
+            "avgUs": 650
+          }
+        }
+      },
+      "restored": true
+    },
+    {
+      "layer": "houseBody",
+      "applied": {
+        "count": 38,
+        "previouslyVisible": 20,
+        "types": {
+          "Graphics": 18,
+          "Image": 20
+        }
+      },
+      "measured": {
+        "label": "hide-layer-houseBody",
+        "frames": 381,
+        "fps": 101.01,
+        "frameMs": 9.9,
+        "p95FrameMs": 13.6,
+        "gameFps": 93.46,
+        "gameFrameMs": 10.7,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 323,
+        "graphics": 359,
+        "visibleGraphics": 135,
+        "memoryMB": 147.5,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 381,
+            "totalMs": 8.9,
+            "maxMs": 1.3,
+            "avgUs": 23.36
+          },
+          "FreeCamera.update": {
+            "calls": 381,
+            "totalMs": 0.4,
+            "maxMs": 0.1,
+            "avgUs": 1.05
+          },
+          "WorldInspector.update": {
+            "calls": 381,
+            "totalMs": 8.9,
+            "maxMs": 0.1,
+            "avgUs": 23.36
+          },
+          "WorldEditor.update": {
+            "calls": 381,
+            "totalMs": 0.2,
+            "maxMs": 0.1,
+            "avgUs": 0.52
+          },
+          "WorldLODManager.update": {
+            "calls": 381,
+            "totalMs": 1.5,
+            "maxMs": 0.1,
+            "avgUs": 3.94
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 381,
+            "totalMs": 6.8,
+            "maxMs": 0.1,
+            "avgUs": 17.85
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 381,
+            "totalMs": 1.1,
+            "maxMs": 0.1,
+            "avgUs": 2.89
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 381,
+            "totalMs": 0.4,
+            "maxMs": 0.1,
+            "avgUs": 1.05
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 381,
+            "totalMs": 13.3,
+            "maxMs": 0.2,
+            "avgUs": 34.91
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 381,
+            "totalMs": 1.2,
+            "maxMs": 0.1,
+            "avgUs": 3.15
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 8,
+            "totalMs": 5.4,
+            "maxMs": 0.9,
+            "avgUs": 675
+          }
+        }
+      },
+      "restored": true
+    },
+    {
+      "layer": "houseDetail",
+      "applied": {
+        "count": 18,
+        "previouslyVisible": 9,
+        "types": {
+          "Graphics": 18
+        }
+      },
+      "measured": {
+        "label": "hide-layer-houseDetail",
+        "frames": 409,
+        "fps": 103.09,
+        "frameMs": 9.7,
+        "p95FrameMs": 10.7,
+        "gameFps": 103.75,
+        "gameFrameMs": 9.64,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 334,
+        "graphics": 359,
+        "visibleGraphics": 135,
+        "memoryMB": 136.5,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 409,
+            "totalMs": 9.1,
+            "maxMs": 1.1,
+            "avgUs": 22.25
+          },
+          "FreeCamera.update": {
+            "calls": 409,
+            "totalMs": 0.4,
+            "maxMs": 0.1,
+            "avgUs": 0.98
+          },
+          "WorldInspector.update": {
+            "calls": 409,
+            "totalMs": 11,
+            "maxMs": 0.3,
+            "avgUs": 26.89
+          },
+          "WorldEditor.update": {
+            "calls": 409,
+            "totalMs": 0.5,
+            "maxMs": 0.1,
+            "avgUs": 1.22
+          },
+          "WorldLODManager.update": {
+            "calls": 409,
+            "totalMs": 1.3,
+            "maxMs": 0.1,
+            "avgUs": 3.18
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 409,
+            "totalMs": 7.8,
+            "maxMs": 0.1,
+            "avgUs": 19.07
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 409,
+            "totalMs": 1.3,
+            "maxMs": 0.1,
+            "avgUs": 3.18
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 409,
+            "totalMs": 0.3,
+            "maxMs": 0.1,
+            "avgUs": 0.73
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 409,
+            "totalMs": 15.9,
+            "maxMs": 0.2,
+            "avgUs": 38.88
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 409,
+            "totalMs": 1.1,
+            "maxMs": 0.1,
+            "avgUs": 2.69
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 8,
+            "totalMs": 5.6,
+            "maxMs": 0.9,
+            "avgUs": 700
+          }
+        }
+      },
+      "restored": true
+    },
+    {
+      "layer": "properties",
+      "applied": {
+        "count": 113,
+        "previouslyVisible": 62,
+        "types": {
+          "Graphics": 12,
+          "TileSprite": 101
+        }
+      },
+      "measured": {
+        "label": "hide-layer-properties",
+        "frames": 373,
+        "fps": 98.04,
+        "frameMs": 10.2,
+        "p95FrameMs": 13.7,
+        "gameFps": 84.35,
+        "gameFrameMs": 11.86,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 281,
+        "graphics": 359,
+        "visibleGraphics": 138,
+        "memoryMB": 148,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 373,
+            "totalMs": 9,
+            "maxMs": 1.3,
+            "avgUs": 24.13
+          },
+          "FreeCamera.update": {
+            "calls": 373,
+            "totalMs": 0.4,
+            "maxMs": 0.1,
+            "avgUs": 1.07
+          },
+          "WorldInspector.update": {
+            "calls": 373,
+            "totalMs": 10.7,
+            "maxMs": 0.2,
+            "avgUs": 28.69
+          },
+          "WorldEditor.update": {
+            "calls": 373,
+            "totalMs": 0.4,
+            "maxMs": 0.1,
+            "avgUs": 1.07
+          },
+          "WorldLODManager.update": {
+            "calls": 373,
+            "totalMs": 0.7,
+            "maxMs": 0.1,
+            "avgUs": 1.88
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 373,
+            "totalMs": 5.4,
+            "maxMs": 0.1,
+            "avgUs": 14.48
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 373,
+            "totalMs": 2,
+            "maxMs": 0.1,
+            "avgUs": 5.36
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 373,
+            "totalMs": 0.8,
+            "maxMs": 0.1,
+            "avgUs": 2.14
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 373,
+            "totalMs": 12.6,
+            "maxMs": 0.2,
+            "avgUs": 33.78
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 373,
+            "totalMs": 1.2,
+            "maxMs": 0.1,
+            "avgUs": 3.22
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 7,
+            "totalMs": 5.2,
+            "maxMs": 1,
+            "avgUs": 742.86
+          }
+        }
+      },
+      "restored": true
+    },
+    {
+      "layer": "unlayered-Graphics",
+      "applied": {
+        "count": 196,
+        "visible": 0,
+        "byDepth": {
+          "0": 27,
+          "1": 33,
+          "-30": 35,
+          "-20": 35,
+          "-3": 33,
+          "-1.5": 33
+        }
+      },
+      "measured": {
+        "label": "hide-unlayered-graphics",
+        "frames": 1249,
+        "fps": 256.41,
+        "frameMs": 3.9,
+        "p95FrameMs": 5.1,
+        "gameFps": 259.78,
+        "gameFrameMs": 3.85,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 260,
+        "graphics": 359,
+        "visibleGraphics": 61,
+        "memoryMB": 148,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 1249,
+            "totalMs": 13.2,
+            "maxMs": 1.2,
+            "avgUs": 10.57
+          },
+          "FreeCamera.update": {
+            "calls": 1249,
+            "totalMs": 1.5,
+            "maxMs": 0.1,
+            "avgUs": 1.2
+          },
+          "WorldInspector.update": {
+            "calls": 1249,
+            "totalMs": 22.6,
+            "maxMs": 0.3,
+            "avgUs": 18.09
+          },
+          "WorldEditor.update": {
+            "calls": 1249,
+            "totalMs": 1.4,
+            "maxMs": 0.1,
+            "avgUs": 1.12
+          },
+          "WorldLODManager.update": {
+            "calls": 1249,
+            "totalMs": 1.9,
+            "maxMs": 0.1,
+            "avgUs": 1.52
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 1249,
+            "totalMs": 16.8,
+            "maxMs": 0.1,
+            "avgUs": 13.45
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 1249,
+            "totalMs": 3.5,
+            "maxMs": 0.1,
+            "avgUs": 2.8
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 1249,
+            "totalMs": 1.3,
+            "maxMs": 0.1,
+            "avgUs": 1.04
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 1249,
+            "totalMs": 32,
+            "maxMs": 0.2,
+            "avgUs": 25.62
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 1249,
+            "totalMs": 3.3,
+            "maxMs": 0.2,
+            "avgUs": 2.64
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 10,
+            "totalMs": 6.9,
+            "maxMs": 0.8,
+            "avgUs": 690
+          }
+        }
+      }
+    },
+    {
+      "layer": "all-Graphics",
+      "applied": {
+        "count": 359,
+        "visible": 0
+      },
+      "measured": {
+        "label": "hide-all-Graphics",
+        "frames": 1721,
+        "fps": 370.37,
+        "frameMs": 2.7,
+        "p95FrameMs": 4.3,
+        "gameFps": 367.21,
+        "gameFrameMs": 2.72,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 199,
+        "graphics": 359,
+        "visibleGraphics": 0,
+        "memoryMB": 129,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 1721,
+            "totalMs": 15.6,
+            "maxMs": 1.8,
+            "avgUs": 9.06
+          },
+          "FreeCamera.update": {
+            "calls": 1721,
+            "totalMs": 1.1,
+            "maxMs": 0.1,
+            "avgUs": 0.64
+          },
+          "WorldInspector.update": {
+            "calls": 1721,
+            "totalMs": 23.5,
+            "maxMs": 0.3,
+            "avgUs": 13.65
+          },
+          "WorldEditor.update": {
+            "calls": 1721,
+            "totalMs": 1.4,
+            "maxMs": 0.1,
+            "avgUs": 0.81
+          },
+          "WorldLODManager.update": {
+            "calls": 1721,
+            "totalMs": 2.6,
+            "maxMs": 0.1,
+            "avgUs": 1.51
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 1721,
+            "totalMs": 17.9,
+            "maxMs": 0.2,
+            "avgUs": 10.4
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 1721,
+            "totalMs": 5.8,
+            "maxMs": 0.1,
+            "avgUs": 3.37
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 1721,
+            "totalMs": 1.7,
+            "maxMs": 0.5,
+            "avgUs": 0.99
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 1721,
+            "totalMs": 37.7,
+            "maxMs": 0.6,
+            "avgUs": 21.91
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 1721,
+            "totalMs": 4.4,
+            "maxMs": 0.1,
+            "avgUs": 2.56
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 10,
+            "totalMs": 7.9,
+            "maxMs": 1.4,
+            "avgUs": 790
+          }
+        }
+      }
+    },
+    {
+      "layer": "all-chunk-world-objects",
+      "applied": {
+        "count": 685,
+        "visible": 329,
+        "types": {
+          "TileSprite": 164,
+          "Graphics": 354,
+          "Image": 163,
+          "Text": 4
+        }
+      },
+      "measured": {
+        "label": "hide-all-chunk-world-objects",
+        "frames": 7038,
+        "fps": 1428.57,
+        "frameMs": 0.7,
+        "p95FrameMs": 1,
+        "gameFps": 1391.3,
+        "gameFrameMs": 0.72,
+        "loaded": 36,
+        "objects": 718,
+        "visibleObjects": 14,
+        "graphics": 359,
+        "visibleGraphics": 4,
+        "memoryMB": 132.4,
+        "timers": {
+          "WorldScene.updatePerformance": {
+            "calls": 7038,
+            "totalMs": 20.6,
+            "maxMs": 1.4,
+            "avgUs": 2.93
+          },
+          "FreeCamera.update": {
+            "calls": 7038,
+            "totalMs": 4,
+            "maxMs": 0.1,
+            "avgUs": 0.57
+          },
+          "WorldInspector.update": {
+            "calls": 7038,
+            "totalMs": 57.7,
+            "maxMs": 0.3,
+            "avgUs": 8.2
+          },
+          "WorldEditor.update": {
+            "calls": 7038,
+            "totalMs": 3.2,
+            "maxMs": 0.1,
+            "avgUs": 0.45
+          },
+          "WorldLODManager.update": {
+            "calls": 7038,
+            "totalMs": 8.5,
+            "maxMs": 0.1,
+            "avgUs": 1.21
+          },
+          "ChunkManager.applyViewCulling": {
+            "calls": 7038,
+            "totalMs": 31.7,
+            "maxMs": 0.3,
+            "avgUs": 4.5
+          },
+          "ChunkManager.processReadyChunks": {
+            "calls": 7038,
+            "totalMs": 13.3,
+            "maxMs": 0.4,
+            "avgUs": 1.89
+          },
+          "ChunkManager.pumpLoadQueue": {
+            "calls": 7038,
+            "totalMs": 3.4,
+            "maxMs": 0.1,
+            "avgUs": 0.48
+          },
+          "ChunkManager.updateVisible": {
+            "calls": 7038,
+            "totalMs": 91.6,
+            "maxMs": 0.4,
+            "avgUs": 13.02
+          },
+          "WorldScene.updateMinimapPlayer": {
+            "calls": 7038,
+            "totalMs": 6.6,
+            "maxMs": 0.1,
+            "avgUs": 0.94
+          },
+          "WorldScene.refreshPerformancePanel": {
+            "calls": 10,
+            "totalMs": 8.1,
+            "maxMs": 0.9,
+            "avgUs": 810
+          }
+        }
+      }
+    }
+  ],
+  "finalState": {
+    "renderer": "WebGLRenderer",
+    "gameType": 2,
+    "glVersion": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+    "extensions": [
+      "ANGLE_instanced_arrays",
+      "EXT_blend_minmax",
+      "EXT_clip_control",
+      "EXT_color_buffer_half_float",
+      "EXT_depth_clamp",
+      "EXT_disjoint_timer_query",
+      "EXT_float_blend",
+      "EXT_frag_depth",
+      "EXT_polygon_offset_clamp",
+      "EXT_shader_texture_lod",
+      "EXT_texture_compression_bptc",
+      "EXT_texture_compression_rgtc",
+      "EXT_texture_filter_anisotropic",
+      "EXT_texture_mirror_clamp_to_edge",
+      "EXT_sRGB",
+      "KHR_parallel_shader_compile",
+      "OES_element_index_uint",
+      "OES_fbo_render_mipmap",
+      "OES_standard_derivatives",
+      "OES_texture_float",
+      "OES_texture_float_linear",
+      "OES_texture_half_float",
+      "OES_texture_half_float_linear",
+      "OES_vertex_array_object",
+      "WEBGL_blend_func_extended",
+      "WEBGL_color_buffer_float",
+      "WEBGL_compressed_texture_s3tc",
+      "WEBGL_compressed_texture_s3tc_srgb",
+      "WEBGL_debug_renderer_info",
+      "WEBGL_debug_shaders",
+      "WEBGL_depth_texture",
+      "WEBGL_draw_buffers",
+      "WEBGL_lose_context",
+      "WEBGL_multi_draw",
+      "WEBGL_polygon_mode"
+    ],
+    "graphicsCount": 359,
+    "graphicsCommands": {
+      "total": 91515,
+      "median": 140,
+      "max": 2708
+    },
+    "graphicsPathPoints": {
+      "total": 0,
+      "max": 0
+    },
+    "houseStats": {
+      "specsBuilt": 43,
+      "specHits": 43,
+      "housesDrawn": 32,
+      "architectureSprites": 14,
+      "compactaProfileSprites": 4,
+      "compactaV3Sprites": 4,
+      "lastChunkMs": 1,
+      "totalMs": 29.600000143051147,
+      "chunks": 51,
+      "maxChunkMs": 10.800000071525574,
+      "over6ms": 1,
+      "slow": [
+        {
+          "key": "-8_-2",
+          "ms": 10.8,
+          "n": 39,
+          "houses": 5,
+          "plan": 0,
+          "spec": 0.6,
+          "faces": 0.2,
+          "paint": 0.2
+        }
+      ],
+      "planMs": 0.20000004768371582,
+      "specMs": 10.999999403953552,
+      "facesMs": 2.600000262260437,
+      "paintMs": 1.9000002145767212
+    },
+    "propertyStats": {
+      "propertiesDrawn": 32,
+      "tiles": 128,
+      "plants": 44,
+      "chunks": 51,
+      "totalMs": 64.29999947547913,
+      "maxChunkMs": 9.299999952316284,
+      "pilotsDrawn": []
+    },
+    "sceneUpdate": {
+      "elapsedMs": 146937.5066666703,
+      "frames": 26394,
+      "fps": 1391.3043478260854,
+      "averageFps": 1402.5871518019217,
+      "minFps": 1315.7368526294667,
+      "maxFps": 1493.0444515510117,
+      "frameMs": 0.7187500000000008,
+      "maxFrameMs": 1.060000000000582,
+      "windowElapsedMs": 124.75000000000004,
+      "windowFrames": 179,
+      "windowMaxFrameMs": 1.3800000000017463,
+      "history": [
+        {
+          "time": 142309.23666666765,
+          "fps": 1315.7368526294667,
+          "frameMs": 0.7600303951367823
+        },
+        {
+          "time": 142809.906666668,
+          "fps": 1366.1693330936437,
+          "frameMs": 0.7319736842105321
+        },
+        {
+          "time": 143310.22666666843,
+          "fps": 1493.0444515510117,
+          "frameMs": 0.669772423025433
+        },
+        {
+          "time": 143810.2566666689,
+          "fps": 1427.914325140503,
+          "frameMs": 0.7003221288515349
+        },
+        {
+          "time": 144310.59666666915,
+          "fps": 1437.022824479339,
+          "frameMs": 0.6958831710709392
+        },
+        {
+          "time": 144810.91666666907,
+          "fps": 1453.0700351774906,
+          "frameMs": 0.6881980742778522
+        },
+        {
+          "time": 145311.58666666917,
+          "fps": 1388.1398925439962,
+          "frameMs": 0.7203884892086305
+        },
+        {
+          "time": 145812.01666666975,
+          "fps": 1398.797034550292,
+          "frameMs": 0.7148999999999973
+        },
+        {
+          "time": 146312.50666666997,
+          "fps": 1354.672421027387,
+          "frameMs": 0.738185840707968
+        },
+        {
+          "time": 146812.75666667026,
+          "fps": 1391.3043478260854,
+          "frameMs": 0.7187500000000008
+        }
+      ],
+      "collisionChecks": 0,
+      "checksPerSecond": 0,
+      "lastRefresh": 146812.75666667026
+    }
+  }
+}

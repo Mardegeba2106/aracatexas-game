@@ -6,6 +6,7 @@
 import { pointInPolygon, polygonCentroid } from "../utils/geometry.js";
 import { ids, kindOf, parentOf } from "../scenes/worldMods.js";
 import { PPM, chunkCoordsAt, worldToMeters } from "./inspectorCore.js";
+import { WALL_CFG } from "../scenes/lotWalls.js";
 
 const inBounds = (b, p, pad = 0) =>
   p.x >= b.minX - pad && p.x <= b.maxX + pad && p.y >= b.minY - pad && p.y <= b.maxY + pad;
@@ -85,7 +86,7 @@ function wallElements(manager, lotKey, plan) {
     if (seg.piece === undefined || seg.piece === "gate") continue;
     out.push({
       id: ids.wallPiece(lotKey, seg.piece), kind: "wall", label: "Trecho de muro",
-      bounds: boundsOfPoints([seg.a, seg.b], 28), geometry: { type: "segment", a: seg.a, b: seg.b },
+      bounds: boundsOfPoints([seg.a, seg.b, { x: seg.a.x, y: seg.a.y - WALL_CFG.height }, { x: seg.b.x, y: seg.b.y - WALL_CFG.height }], 40), geometry: { type: "segment", a: seg.a, b: seg.b },
       parts: [], lotKey
     });
   }
@@ -143,7 +144,9 @@ export function pickCandidates(manager, p, { wallTolerance = 7, includeLots = tr
     let best = null;
     for (const el of wallElements(manager, lotKey, plan)) {
       const d = segDist(p, el.geometry.a, el.geometry.b);
-      if (d <= wallTolerance && (!best || d < best.d)) best = { el, d };
+      const raised = segDist({ x: p.x, y: p.y + WALL_CFG.height }, el.geometry.a, el.geometry.b);
+      const hitDistance = Math.min(d, raised);
+      if (hitDistance <= wallTolerance + 2 && (!best || hitDistance < best.d)) best = { el, d: hitDistance };
     }
     if (best) add(best.el);
   }
@@ -154,10 +157,13 @@ export function pickCandidates(manager, p, { wallTolerance = 7, includeLots = tr
       if (inBounds(el.bounds, p) && pointInPolygon(p, [el.geometry.ring])) add(el);
     }
     for (const h of record.editorHidden) {
-      if (h.kind === "prop" && Math.hypot(p.x - h.point.x, p.y - h.point.y) <= h.radius) {
+      if (h.meta && h.spriteId && (h.kind === "prop" || h.kind === "tree")) {
+        const ghost = propElement(h, chunk.key);
+        if (pointInPolygon(p, [ghost.geometry.ring])) add({ ...ghost, ghost: true });
+      } else if (h.kind === "prop" && h.point && Math.hypot(p.x - h.point.x, p.y - h.point.y) <= (h.radius || 5)) {
         add({ id: h.id, kind: "prop", label: PROP_LABEL, chunkKey: chunk.key, ghost: true,
-          bounds: { minX: h.point.x - h.radius - 4, minY: h.point.y - h.radius - 12, maxX: h.point.x + h.radius + 4, maxY: h.point.y + 8 },
-          geometry: { type: "circle", x: h.point.x, y: h.point.y - 4, r: h.radius }, parts: [], point: h.point, radius: h.radius });
+          bounds: { minX: h.point.x - 9, minY: h.point.y - 17, maxX: h.point.x + 9, maxY: h.point.y + 8 },
+          geometry: { type: "circle", x: h.point.x, y: h.point.y - 4, r: h.radius || 5 }, parts: [], point: h.point, radius: h.radius || 5 });
       }
     }
   }
@@ -170,10 +176,18 @@ export function pickCandidates(manager, p, { wallTolerance = 7, includeLots = tr
       if (h.kind === "tree" && Math.hypot(p.x - h.point.x, p.y - h.point.y) <= h.radius) {
         add({ ...treeElement({ feature: { id: h.id.slice(5) }, point: h.point, radius: h.radius }, chunk.key), ghost: true });
       }
-      if (h.kind === "wall" && h.segment && segDist(p, h.segment.a, h.segment.b) <= wallTolerance) {
-        add({ id: h.id, kind: "wall", label: "Trecho de muro", ghost: true,
-          bounds: boundsOfPoints([h.segment.a, h.segment.b], 28),
-          geometry: { type: "segment", a: h.segment.a, b: h.segment.b }, parts: [], lotKey: h.id.slice(5).split("#")[0] });
+      if (h.kind === "wall" && h.segment) {
+        const baseDistance = segDist(p, h.segment.a, h.segment.b);
+        const raisedDistance = segDist({ x: p.x, y: p.y + WALL_CFG.height }, h.segment.a, h.segment.b);
+        if (Math.min(baseDistance, raisedDistance) <= wallTolerance + 2) {
+          add({ id: h.id, kind: "wall", label: "Trecho de muro", ghost: true,
+            bounds: boundsOfPoints([
+              h.segment.a, h.segment.b,
+              { x: h.segment.a.x, y: h.segment.a.y - WALL_CFG.height },
+              { x: h.segment.b.x, y: h.segment.b.y - WALL_CFG.height }
+            ], 8),
+            geometry: { type: "segment", a: h.segment.a, b: h.segment.b }, parts: [], lotKey: h.id.slice(5).split("#")[0] });
+        }
       }
       if (h.kind === "building" && h.ring && pointInPolygon(p, [h.ring])) {
         // construção totalmente oculta não está mais em record.buildings visíveis? (continua em
@@ -207,19 +221,22 @@ const PROP_LABEL = "Poste / objeto de rua";
 // Poste ou árvore de rua: a área clicável é o sprite inteiro (copa incluída), vinda do catálogo.
 function propElement(prop, chunkKey) {
   const m = prop.meta || {};
-  const ax = m.ancora_px?.[0] ?? 0, ay = m.ancora_px?.[1] ?? 0;
-  const w = m.largura_px ?? 16, h = m.altura_px ?? 16;
-  const x0 = prop.x - ax, y0 = prop.y - ay;
+  const w = Math.max(1, Number(m.largura_px) || 16);
+  const h = Math.max(1, Number(m.altura_px) || 16);
+  const origin = Array.isArray(m.ancora_phaser) && m.ancora_phaser.length === 2
+    ? m.ancora_phaser : [0.5, 0.94];
+  const x = Number.isFinite(prop.x) ? prop.x : prop.point?.x;
+  const y = Number.isFinite(prop.y) ? prop.y : prop.point?.y;
+  const x0 = x - origin[0] * w, y0 = y - origin[1] * h;
   const ring = [{ x: x0, y: y0 }, { x: x0 + w, y: y0 }, { x: x0 + w, y: y0 + h }, { x: x0, y: y0 + h }];
   const isTree = prop.kind === "tree";
   return {
     id: prop.id, kind: isTree ? "tree" : "prop", label: isTree ? "Árvore de rua" : PROP_LABEL, chunkKey,
-    bounds: { minX: x0, minY: y0, maxX: x0 + w, maxY: y0 + h },
-    geometry: { type: "ring", ring }, parts: [], point: { x: prop.x, y: prop.y },
-    radius: isTree ? 7 : 5, feature: { id: String(prop.id).slice(5) }, spriteId: prop.spriteId
+    bounds: boundsOfPoints(ring, 2), geometry: { type: "ring", ring }, parts: [],
+    point: { x, y }, radius: isTree ? 7 : 5,
+    feature: { id: String(prop.id).slice(5) }, spriteId: prop.spriteId, meta: m, flipX: Boolean(prop.flipX)
   };
 }
-
 function treeElement(tree, chunkKey) {
   return {
     id: ids.tree(tree.feature.id), kind: "tree", label: "Árvore", chunkKey,
@@ -245,10 +262,15 @@ export function locateElement(manager, id) {
     for (const { chunk, record } of records) {
       const prop = (record.props || []).find(x => x.id === base);
       if (prop) return propElement(prop, chunk.key);
-      const ghost = record.editorHidden.find(x => x.id === base && x.kind === "prop");
-      if (ghost) return { id: ghost.id, kind: "prop", label: PROP_LABEL, chunkKey: chunk.key, ghost: true,
-        bounds: { minX: ghost.point.x - 9, minY: ghost.point.y - 17, maxX: ghost.point.x + 9, maxY: ghost.point.y + 8 },
-        geometry: { type: "circle", x: ghost.point.x, y: ghost.point.y - 4, r: ghost.radius }, parts: [], point: ghost.point, radius: ghost.radius };
+      const ghost = record.editorHidden.find(x => x.id === base && (x.kind === "prop" || x.kind === "tree"));
+      if (ghost) {
+        if (ghost.meta && ghost.spriteId) return { ...propElement(ghost, chunk.key), ghost: true };
+        const point = ghost.point || { x: ghost.x, y: ghost.y };
+        return { id: ghost.id, kind: ghost.kind === "tree" ? "tree" : "prop",
+          label: ghost.kind === "tree" ? "Árvore de rua" : PROP_LABEL, chunkKey: chunk.key, ghost: true,
+          bounds: { minX: point.x - 9, minY: point.y - 17, maxX: point.x + 9, maxY: point.y + 8 },
+          geometry: { type: "circle", x: point.x, y: point.y - 4, r: ghost.radius || 5 }, parts: [], point, radius: ghost.radius || 5 };
+      }
     }
   }
   if (kind === "tree") {
@@ -332,7 +354,17 @@ export function selectElementsInRect(manager, rect, { crossing = false } = {}) {
     if (!b) continue;
     const overlaps = b.maxX >= rect.minX && b.minX <= rect.maxX && b.maxY >= rect.minY && b.minY <= rect.maxY;
     const contained = b.minX >= rect.minX && b.maxX <= rect.maxX && b.minY >= rect.minY && b.maxY <= rect.maxY;
-    if (crossing ? overlaps : contained) selected.push(el);
+    const raisedBounds = el.kind === "wall" && el.geometry?.type === "segment"
+      ? boundsOfPoints([
+          { x: el.geometry.a.x, y: el.geometry.a.y - WALL_CFG.height },
+          { x: el.geometry.b.x, y: el.geometry.b.y - WALL_CFG.height }
+        ], 4)
+      : null;
+    const raisedOverlaps = raisedBounds && raisedBounds.maxX >= rect.minX && raisedBounds.minX <= rect.maxX &&
+      raisedBounds.maxY >= rect.minY && raisedBounds.minY <= rect.maxY;
+    const raisedContained = raisedBounds && raisedBounds.minX >= rect.minX && raisedBounds.maxX <= rect.maxX &&
+      raisedBounds.minY >= rect.minY && raisedBounds.maxY <= rect.maxY;
+    if (crossing ? (overlaps || raisedOverlaps) : (contained || raisedContained)) selected.push(el);
   }
   return selected;
 }

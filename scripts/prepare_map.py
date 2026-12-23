@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import hashlib
 import math
 import sys
 from pathlib import Path
@@ -303,8 +304,26 @@ def road_width(highway: str, tags: dict) -> float:
     return 6.0
 
 
+def map_geometry_fingerprint(map_data: dict) -> str:
+    keys = ("meta", "blocks", "lots", "buildings", "roads", "trees")
+    geometry = {key: map_data.get(key) for key in keys}
+    encoded = json.dumps(geometry, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(encoded.encode("utf-8")).hexdigest()[:16]
+
 def prepare(source: Path, output: Path, radius: float = RADIUS_M) -> dict:
+    previous = None
+    if output.exists():
+        try:
+            previous = json.loads(output.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            previous = None
     city_dir, cache_file = resolve_inputs(source)
+    source_hasher = hashlib.sha256()
+    source_paths = sorted(city_dir.glob("*.geojson")) + [cache_file]
+    for input_path in source_paths:
+        source_hasher.update(input_path.name.encode("utf-8"))
+        source_hasher.update(input_path.read_bytes())
+    source_fingerprint = source_hasher.hexdigest()[:16]
 
     collections = {}
     for name in ("blocks", "lots"):
@@ -328,6 +347,7 @@ def prepare(source: Path, output: Path, radius: float = RADIUS_M) -> dict:
             "radius_m": radius,
             "units": "meters relative to origin; x east, y north",
             "source": "Knoxify procedural_city + OpenStreetMap Overpass cache",
+            "source_fingerprint": source_fingerprint,
             "osm_base_timestamp": (osm.get("osm3s") or {}).get("timestamp_osm_base"),
             "attribution": "© OpenStreetMap contributors · ODbL",
         },
@@ -438,6 +458,18 @@ def prepare(source: Path, output: Path, radius: float = RADIUS_M) -> dict:
         "trees": len(result["trees"]),
         "osm_elements": len(elements),
     }
+
+    # Preserve o snapshot de edição. Ele só será aplicado se a identidade do mapa bater.
+    if previous:
+        if isinstance(previous.get("world_mods"), dict):
+            result["world_mods"] = previous["world_mods"]
+        previous_source_fingerprint = (previous.get("meta") or {}).get("source_fingerprint")
+        if previous_source_fingerprint == source_fingerprint:
+            for key in ("map_version", "wall_ownership_hash"):
+                if previous.get(key):
+                    result[key] = previous[key]
+        elif previous.get("map_version"):
+            result["map_version"] = source_fingerprint
 
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("w", encoding="utf-8") as fh:

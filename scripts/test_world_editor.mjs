@@ -41,25 +41,22 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const data = p => JSON.parse(fs.readFileSync(path.join(root, "public", "data", p), "utf8"));
 const manifest = data("world-manifest.json");
 const roadIndex = data("roads-index.json");
-const defaultWorldMods = JSON.parse(fs.readFileSync(path.join(root, "src", "data", "world-mods.default.json"), "utf8"));
+const defaultWorldMods = manifest.world_mods;
 const currentMapVersion = mapVersionKey({ chunkManifest: manifest });
-if (defaultWorldMods.mapVersion === currentMapVersion) {
-  ok(true, "baseline oficial pertence exatamente à versão atual do mapa");
-} else {
-  console.log(`AVISO: baseline local é da versão ${defaultWorldMods.mapVersion}, mas o mapa atual é ${currentMapVersion}; o jogo a ignora com segurança e as 386 edições não foram reativadas automaticamente.`);
-}
-const defaultModIds = Object.keys(defaultWorldMods.mods || {});
+ok(Boolean(defaultWorldMods) && String(defaultWorldMods.mapVersion) === String(currentMapVersion),
+  "baseline aprovado está incorporado no manifesto e pertence ao mapa atual");
+const defaultModIds = Object.keys(defaultWorldMods?.mods || {});
 const defaultKinds = defaultModIds.reduce((counts, id) => {
   const kind = id.split(":", 1)[0];
   counts[kind] = (counts[kind] || 0) + 1;
   return counts;
 }, {});
-ok(defaultModIds.length === 386 && defaultKinds.wall === 299 &&
-  defaultKinds.gate === 63 && defaultKinds.house === 24 &&
+ok(defaultModIds.length === 599 && defaultKinds.wall === 492 &&
+  defaultKinds.gate === 80 && defaultKinds.house === 25 && defaultKinds.prop === 1 &&
+  defaultKinds.tree === 1 &&
   defaultModIds.every(id => defaultWorldMods.mods[id]?.removed === true) &&
-  defaultWorldMods.defaultsVersion === 3,
-  "baseline oficial contém as 386 remoções do JSON aprovado (299 muros, 63 portões, 24 casas)");
-
+  defaultWorldMods.defaultsVersion >= 6,
+  "baseline incorpora as 599 altera??es do snapshot de 23/12/2026 (492 muros, 80 port?es, 25 casas, 1 objeto e 1 ?rvore)");
 // ---- cena falsa: objetos que só registram o que foi desenhado --------------------
 function fakeObject(kind) {
   const o = { kind, depth: 0, destroyed: false, calls: [] };
@@ -142,6 +139,27 @@ const rawTrees = JSON.parse(JSON.stringify(rawWalls));
 const rawTreesSnapshot = JSON.stringify(rawTrees);
 console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvores nos dados reais: ${treesInData} (usando 4 sintéticas)`);
 
+// Hitbox de objetos urbanos acompanha o sprite inteiro, inclusive quando removido.
+{
+  const { m } = makeManager();
+  const chunk = loadChunk(m, rawWalls);
+  const prop = {
+    id: "prop:editor-test:post", kind: "prop", x: 250, y: 300,
+    spriteId: "post_power", atlas: "exp-urbano", flipX: false,
+    meta: { largura_px: 32, altura_px: 96, ancora_phaser: [0.5, 0.94] }
+  };
+  chunk.record.props = [prop];
+  const point = { x: 250, y: 250 };
+  const visible = pickCandidates(m, point, { includeLots: false }).find(el => el.id === prop.id);
+  ok(visible?.kind === "prop", "clique na área superior do sprite seleciona o objeto urbano inteiro");
+  ok(locateElement(m, prop.id)?.bounds?.minY < 250, "resolução do objeto usa a origem real do sprite");
+  chunk.record.props = [];
+  chunk.record.editorHidden = [{ ...prop, point: { x: prop.x, y: prop.y }, radius: 5 }];
+  const ghost = pickCandidates(m, point, { includeLots: false }).find(el => el.id === prop.id);
+  ok(ghost?.ghost === true && locateElement(m, prop.id)?.ghost === true,
+    "objeto urbano removido continua selecionável pelo sprite inteiro para restauração");
+}
+
 // ============================================================ 1) camada de modificações
 {
   const s = new ModStore();
@@ -183,6 +201,26 @@ console.log(`chunk de teste: ${rawWalls.cx}_${rawWalls.cy} (${wallScore}); árvo
   throws(() => parseMods({ format: MODS_FORMAT, version: 1, mods: { "casa:1": { hidden: true } } }), "ID de tipo desconhecido é recusado");
   const houseMods = parseMods({ format: MODS_FORMAT, version: 1, mods: { [ids.house("lote_teste:0")]: { removed: true } } });
   ok(houseMods.mods[ids.house("lote_teste:0")]?.removed, "IDs de casas procedurais são aceitos no JSON do editor");
+  const streetPropId = "prop:way-1@0_0:0:2:post";
+  const propMods = parseMods({ format: MODS_FORMAT, version: 1, mods: { [streetPropId]: { removed: true } } });
+  ok(propMods.mods[streetPropId]?.removed, "IDs prop de postes e objetos urbanos são aceitos no JSON do editor");
+
+  const garagePlan = {
+    faces: [], tops: [],
+    pillars: [
+      { gate: true, gateKind: "social" },
+      { gate: true, gateKind: "garage" },
+      { gate: false, pieces: ["0.0"] }
+    ],
+    collisions: [{ piece: "0.0" }, { piece: "gate" }, { piece: "garage" }]
+  };
+  const garageMods = new ModStore();
+  garageMods.set(ids.wallPiece("lot_teste:0", "garage"), { removed: true });
+  const garageView = applyWallMods(garagePlan, "lot_teste:0", garageMods);
+  ok(garageView.hiddenPieces.includes("garage") && !garageView.collisions.some(x => x.piece === "garage") &&
+    garageView.collisions.some(x => x.piece === "gate") && !garageView.pillars.some(x => x.gateKind === "garage") &&
+    garageView.pillars.some(x => x.gateKind === "social"),
+    "remover wall:<lote>#garage também remove portão, pilares e colisão, sem afetar o portão social");
   const legacyVersion = parseMods(
     { format: MODS_FORMAT, version: 1, mapVersion: 1, mods: {} },
     { expectedMapVersion: "cache-a" }

@@ -65,7 +65,7 @@ try {
   if (!ready) throw new Error("World Editor não carregou.");
   const initial = await evaluate("({editorOpen:window.__araScene.devEditor.open,panelOpen:document.querySelector('.wed').classList.contains('open'),inspectorReady:Boolean(window.__araScene.devInspector),baselineCount:window.__araScene.devEditor.store.size})");
   if (initial.editorOpen || initial.panelOpen) throw new Error("Editor deveria iniciar fechado.");
-  if (initial.baselineCount !== 386) throw new Error("O baseline oficial deveria iniciar com 386 remoções: " + initial.baselineCount);
+  if (initial.baselineCount !== 599) throw new Error("O baseline incorporado deveria iniciar com 451 modificações: " + initial.baselineCount);
   const cleanMap = await evaluate("(() => { const m=window.__araScene.chunkManager; const chunks=[...m.loaded.values()]; return {buildings:chunks.reduce((n,c)=>n+(c.record?.buildings?.length||0),0), rendered:chunks.some(c=>c.buildingsRendered), collisions:window.__araScene.buildingCollision.length}; })()");
   if (cleanMap.buildings !== 0 || cleanMap.rendered || cleanMap.collisions !== 0) throw new Error("A camada antiga de edifícios ainda está ativa: " + JSON.stringify(cleanMap));
 
@@ -73,8 +73,8 @@ try {
     type, code: "F8", key: "F8", windowsVirtualKeyCode: 119, nativeVirtualKeyCode: 119
   });
   await key("keyDown"); await sleep(80); await key("keyUp"); await sleep(180);
-  const opened = await evaluate("({editorOpen:window.__araScene.devEditor.open,panelOpen:document.querySelector('.wed').classList.contains('open'),hasEdit:document.querySelector('.wed').innerText.includes('Edição'),hasBuild:document.querySelector('.wed').innerText.includes('Construção'),buildReserved:document.querySelector('.wed').innerText.includes('em breve')})");
-  if (!opened.editorOpen || !opened.panelOpen || !opened.hasEdit || !opened.hasBuild || !opened.buildReserved) {
+  const opened = await evaluate("({editorOpen:window.__araScene.devEditor.open,panelOpen:document.querySelector('.wed').classList.contains('open'),hasEdit:document.querySelector('.wed').innerText.includes('Edição'),hasBuild:document.querySelector('.wed').innerText.includes('Construção'),buildReserved:document.querySelector('.wed').innerText.includes('em breve'),saveToMap:document.querySelector('.wed').innerText.includes('Salvar no mapa')})");
+  if (!opened.editorOpen || !opened.panelOpen || !opened.hasEdit || !opened.hasBuild || !opened.buildReserved || !opened.saveToMap) {
     throw new Error("Painel F8 abriu com conteúdo inesperado: " + JSON.stringify(opened));
   }
   await send("Input.dispatchKeyEvent", { type: "keyDown", code: "F7", key: "F7", windowsVirtualKeyCode: 118, nativeVirtualKeyCode: 118 });

@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-21T12:09:37.491Z",
+  "environment": "Chrome headless SwiftShader; same Rotatoria Irineu Milani route; 1364x653 viewport; emulated 20 MiB cache budget; count bounds attempts before/after 4s idle",
+  "first": {
+    "budget": 20971520,
+    "bytes": 20508360,
+    "withinBudget": true,
+    "visible": 6,
+    "caches": [
+      {
+        "key": "-6_-1",
+        "depths": [
+          -1.5,
+          1
+        ],
+        "skipped": [
+          [
+            "road-curb",
+            4
+          ]
+        ]
+      },
+      {
+        "key": "-8_-2",
+        "depths": [
+          -1.5,
+          1
+        ],
+        "skipped": [
+          [
+            "road-curb",
+            4
+          ]
+        ]
+      },
+      {
+        "key": "-7_-2",
+        "depths": [
+          -1.5,
+          1,
+          -3
+        ],
+        "skipped": []
+      },
+      {
+        "key": "-6_-2",
+        "depths": [
+          -1.5,
+          1,
+          -3
+        ],
+        "skipped": []
+      },
+      {
+        "key": "-8_-1",
+        "depths": [
+          -1.5,
+          1
+        ],
+        "skipped": [
+          [
+            "road-curb",
+            4
+          ]
+        ]
+      },
+      {
+        "key": "-7_-1",
+        "depths": [
+          -1.5,
+          1
+        ],
+        "skipped": [
+          [
+            "road-curb",
+            4
+          ]
+        ]
+      }
+    ],
+    "boundsCalls": {
+      "total": 18,
+      "byDepth": {
+        "1": 6,
+        "-1.5": 6,
+        "-3": 6
+      }
+    }
+  },
+  "second": {
+    "bytes": 20508360,
+    "boundsCalls": {
+      "total": 18,
+      "byDepth": {
+        "1": 6,
+        "-1.5": 6,
+        "-3": 6
+      }
+    }
+  },
+  "stableAttempts": true
+}

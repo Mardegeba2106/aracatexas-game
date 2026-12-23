@@ -1,6 +1,5 @@
 import Phaser from "phaser";
 import { loadPreparedMap } from "../data/mapLoader.js";
-import defaultWorldMods from "../data/world-mods.default.json";
 import { ModStore, mapVersionKey } from "./worldMods.js";
 import WorldChunkManager from "./WorldChunkManager.js";
 import { ySortDepth } from "./depthLayers.js";
@@ -8,6 +7,14 @@ import { ARCHITECTURE_FAMILY_IDS } from "./houses/architectureFamilySprites.js";
 import {
   toWorld, pointInPolygon
 } from "../utils/geometry.js";
+import {
+  NPC_STATE,
+  setNpcGoal,
+  updateNpcBrain
+} from "../ai/NpcBrain.js";
+import { createNpcBrainFromProfile } from "../ai/NpcProfiles.js";
+import { buildSidewalkNavigationGraph } from "../ai/worldNavigation.js";
+import { getNpcLod, NPC_LOD_DISTANCE } from "../ai/NpcLod.js";
 
 const PUBLIC_BASE = import.meta.env.BASE_URL;
 const assetUrl = (path) => `${PUBLIC_BASE}${path}`;
@@ -18,6 +25,32 @@ const MINIMAP_REDRAW_INTERVAL_MS = 100;
 const WORLD_EXTENT = 710;
 const PLAYER_SPEED = 118;
 const PLAYER_RADIUS = 8;
+
+// População por streaming: mantém uma vizinhança povoada sem simular a cidade inteira.
+const NPC_POPULATION_LIMIT = 64;
+const NPC_LOCAL_TARGET = 48;
+const NPC_VISIBLE_TARGET = 16;
+const NPC_ENTRY_MIN_MARGIN = 190;
+const NPC_ENTRY_MAX_MARGIN = 1100;
+const NPC_ENTRY_MAX_PATH = 1900;
+const NPC_RECYCLE_VIEW_MARGIN = 280;
+const NPC_LOCAL_RADIUS = 3400;
+const NPC_RECYCLE_DISTANCE = NPC_LOD_DISTANCE.FAR + 160;
+const NPC_STREAM_REFRESH_INTERVAL_MS = 800;
+const NPC_STREAM_MOVE_THRESHOLD = 520;
+const NPC_STREAM_BATCH = 16;
+const NPC_PROFILE_SEQUENCE = Object.freeze([
+  "pedestrian", "pedestrian", "resident", "pedestrian",
+  "shopkeeper", "pedestrian", "pedestrian", "resident",
+  "pedestrian", "guard", "pedestrian", "pedestrian",
+  "resident", "pedestrian", "shopkeeper", "pedestrian"
+]);
+const NPC_VISUALS = Object.freeze({
+  pedestrian: { label: "pedestre", tint: 0xffd06e },
+  resident: { label: "morador", tint: 0x75c7a0 },
+  shopkeeper: { label: "comerciante", tint: 0xd59bdf },
+  guard: { label: "guarda", tint: 0xec7770 }
+});
 
 const palette = {
   grass: [0x426b43, 0x4a7448, 0x527b4c, 0x3d6240],
@@ -46,6 +79,16 @@ export default class WorldScene extends Phaser.Scene {
     this.wallCollision = [];
     this.player = null;
     this.keys = null;
+    this.npcNavigationGraph = null;
+    this.npcNavigationLanes = [];
+    this.npcNavigationStats = null;
+    this.npcLodStats = { near: 0, medium: 0, far: 0, sleep: 0, visible: 0 };
+    this.npcs = [];
+    this.npcPopulationRefreshAccumulatorMs = 0;
+    this.npcPopulationLastAnchor = null;
+    this.npcPopulationRecycleCount = 0;
+    this.npcSpawnSequence = 0;
+    this.npcProfileCounters = {};
     this.facing = "down";
     this.touch = window.__araControls;
     this.toastUntil = 0;
@@ -314,15 +357,20 @@ export default class WorldScene extends Phaser.Scene {
     const worldPx = WORLD_EXTENT * 2 * PPM;
     this.chunkManager = new WorldChunkManager(this, this.mapData, WORLD_EXTENT);
 
-    // Aplica a configuração oficial do mundo em qualquer build, não só no Dev Mode.
-    // O arquivo é vinculado à identidade do mapa para evitar IDs sobre um mapa diferente.
-    const compatibleDefaultMods = defaultWorldMods.mapVersion === mapVersionKey(this.mapData)
-      ? defaultWorldMods
+    // As modificações aprovadas fazem parte do próprio mapa/manifesto, sem override JSON externo.
+    const bakedWorldMods = this.mapData.worldMods || null;
+    const currentMapVersion = mapVersionKey(this.mapData);
+    const compatibleWorldMods = bakedWorldMods &&
+      String(bakedWorldMods.mapVersion) === String(currentMapVersion);
+    this.worldModsDefaultsVersion = compatibleWorldMods
+      ? Math.max(1, Number(bakedWorldMods.defaultsVersion) || 1)
       : null;
-    this.worldMods = new ModStore(compatibleDefaultMods);
+    this.worldMods = new ModStore(compatibleWorldMods ? bakedWorldMods : null);
     this.chunkManager.setWorldMods(this.worldMods, { rebuild: false });
-    if (!compatibleDefaultMods) {
-      console.warn("[Aracatexas] Configuração padrão de modificações ignorada: a versão do mapa mudou.");
+    if (bakedWorldMods && !compatibleWorldMods) {
+      console.warn("[Araçatexas] Modificações incorporadas ignoradas: pertencem a outra versão do mapa.", {
+        saved: bakedWorldMods.mapVersion, current: currentMapVersion
+      });
     }
 
     this.buildingCollision = this.chunkManager.buildingCollision;
@@ -331,6 +379,7 @@ export default class WorldScene extends Phaser.Scene {
     this.treeCollision = this.chunkManager.treeCollision;
 
     this.createPlayer();
+    this.createNpcPopulation();
 
     this.cameras.main.setBounds(
       -WORLD_EXTENT * PPM, -WORLD_EXTENT * PPM, worldPx, worldPx
@@ -409,6 +458,545 @@ export default class WorldScene extends Phaser.Scene {
 
     this.cameras.main.startFollow(this.player, true, 0.12, 0.12);
     this.cameras.main.setRoundPixels(true);
+  }
+
+  createNpcPopulation() {
+    const result = buildSidewalkNavigationGraph(this.mapData?.roadIndex || [], {
+      pixelsPerMeter: PPM,
+      maxSpacing: 88,
+      minRoadLength: 100
+    });
+    this.npcNavigationGraph = result.graph;
+    this.npcNavigationLanes = result.lanes;
+    this.npcNavigationStats = result.stats;
+
+    if (!this.npcNavigationLanes.length || !this.player) {
+      console.warn("[Araçatexas] IA dos NPCs sem trilhas de calçada utilizáveis.", result.stats);
+      return;
+    }
+
+    const origin = { x: this.player.x, y: this.player.y };
+    this.npcPopulationLastAnchor = { ...origin };
+    const spawnViewBounds = this.getNpcViewBounds(origin);
+    const localCandidates = this.getNpcSpawnCandidates(origin, NPC_LOCAL_RADIUS, 58)
+      .filter(candidate =>
+        this.getNpcDistanceOutsideBounds(candidate.start, spawnViewBounds) >= NPC_ENTRY_MIN_MARGIN
+      );
+    const selected = [];
+    const selectedLaneIds = new Set();
+    const selectedPositions = [];
+
+    // Todos os NPCs começam fora do enquadramento. Os primeiros recebem uma
+    // rota de entrada pela calçada até um ponto realmente visível da câmera.
+    const entryCandidates = this.getNpcEntryCandidates(origin, spawnViewBounds);
+    this.selectNpcSpawnCandidates(entryCandidates, {
+      limit: NPC_VISIBLE_TARGET,
+      separation: 150,
+      selected,
+      selectedLaneIds,
+      occupiedPositions: selectedPositions
+    });
+
+    const selectRange = (minDistance, maxDistance, limit, separation) => {
+      const range = localCandidates.filter(candidate =>
+        candidate.distance >= minDistance && candidate.distance <= maxDistance
+      );
+      const remaining = Math.max(0, NPC_LOCAL_TARGET - selected.length);
+      if (!remaining) return;
+      this.selectNpcSpawnCandidates(range, {
+        limit: Math.min(limit, remaining),
+        separation,
+        selected,
+        selectedLaneIds,
+        occupiedPositions: selectedPositions
+      });
+    };
+
+    // Completa o entorno com pontos também fora da tela, sem materializar NPCs visíveis.
+    selectRange(58, 720, 14, 125);
+    selectRange(720, 1800, 22, 145);
+    selectRange(1800, NPC_LOCAL_RADIUS, 12, 165);
+
+    if (selected.length < NPC_LOCAL_TARGET) {
+      this.selectNpcSpawnCandidates(localCandidates, {
+        limit: NPC_LOCAL_TARGET - selected.length,
+        separation: 120,
+        selected,
+        selectedLaneIds,
+        occupiedPositions: selectedPositions
+      });
+    }
+
+    for (const candidate of selected) this.activateNpcAtCandidate(candidate);
+
+    // Reserva agentes distantes, mas nunca usa pontos dentro do enquadramento.
+    if (this.npcs.length < NPC_POPULATION_LIMIT) {
+      const farCandidates = this.getNpcSpawnCandidates(origin, 9200, NPC_LOCAL_RADIUS)
+        .filter(candidate =>
+          this.getNpcDistanceOutsideBounds(candidate.start, spawnViewBounds) >= NPC_ENTRY_MIN_MARGIN
+        )
+        .sort((a, b) => b.distance - a.distance);
+      const farSelected = [];
+      this.selectNpcSpawnCandidates(farCandidates, {
+        limit: NPC_POPULATION_LIMIT - this.npcs.length,
+        separation: 230,
+        selected: farSelected,
+        selectedLaneIds,
+        occupiedPositions: selectedPositions
+      });
+      for (const candidate of farSelected) this.activateNpcAtCandidate(candidate);
+    }
+
+    console.info("[Araçatexas] População com entrada natural inicializada.", {
+      ...result.stats,
+      activeNpcs: this.npcs.length,
+      localTarget: NPC_LOCAL_TARGET,
+      entryCandidates: entryCandidates.length,
+      entryRoutes: this.npcs.filter(npc => npc.entryTargetNodeId).length,
+      populationLimit: NPC_POPULATION_LIMIT
+    });
+  }
+
+  getNpcViewBounds(center = this.player) {
+    const zoom = this.scale.width < 700 ? 1.0 : 1.12;
+    const halfWidth = this.scale.width / (2 * zoom);
+    const halfHeight = this.scale.height / (2 * zoom);
+    return {
+      minX: center.x - halfWidth, maxX: center.x + halfWidth,
+      minY: center.y - halfHeight, maxY: center.y + halfHeight
+    };
+  }
+
+  getNpcDistanceOutsideBounds(point, bounds) {
+    const dx = Math.max(bounds.minX - point.x, 0, point.x - bounds.maxX);
+    const dy = Math.max(bounds.minY - point.y, 0, point.y - bounds.maxY);
+    return Math.hypot(dx, dy);
+  }
+
+  getNpcEntryTargetForLane(lane, startIndex, bounds) {
+    const points = lane.points;
+    if (!points || points.length < 2) return null;
+    const cumulative = new Array(points.length).fill(0);
+    for (let index = 1; index < points.length; index++) {
+      cumulative[index] = cumulative[index - 1] + Phaser.Math.Distance.Between(
+        points[index - 1].x, points[index - 1].y, points[index].x, points[index].y
+      );
+    }
+
+    let bestIndex = -1;
+    let bestPathLength = Infinity;
+    for (let index = 0; index < points.length; index++) {
+      const point = points[index];
+      if (point.x < bounds.minX || point.x > bounds.maxX ||
+          point.y < bounds.minY || point.y > bounds.maxY) continue;
+      const pathLength = Math.abs(cumulative[index] - cumulative[startIndex]);
+      if (pathLength < bestPathLength) {
+        bestPathLength = pathLength;
+        bestIndex = index;
+      }
+    }
+
+    if (bestIndex < 0 || bestPathLength < 150 ||
+        bestPathLength > NPC_ENTRY_MAX_PATH || bestIndex === startIndex) return null;
+    return { index: bestIndex, pathLength: bestPathLength };
+  }
+
+  getNpcEntryCandidates(origin, bounds) {
+    const candidates = [];
+    for (const lane of this.npcNavigationLanes) {
+      if (lane.nodeIds.length < 4) continue;
+      for (let index = 0; index < lane.points.length; index++) {
+        const start = lane.points[index];
+        const outsideDistance = this.getNpcDistanceOutsideBounds(start, bounds);
+        if (outsideDistance < NPC_ENTRY_MIN_MARGIN ||
+            outsideDistance > NPC_ENTRY_MAX_MARGIN) continue;
+        if (this.isBlocked(start.x, start.y, 7, true)) continue;
+
+        // O destino precisa ficar dentro da câmera; a margem externa só pré-carrega o sprite.
+        const entry = this.getNpcEntryTargetForLane(lane, index, bounds);
+        if (!entry) continue;
+        const target = lane.points[entry.index];
+        if (this.isBlocked(target.x, target.y, 7, true)) continue;
+
+        candidates.push({
+          lane,
+          startIndex: index,
+          distance: Phaser.Math.Distance.Between(origin.x, origin.y, start.x, start.y),
+          start,
+          slotId: lane.id + ":p" + index,
+          entryTargetIndex: entry.index,
+          entryPathLength: entry.pathLength,
+          outsideDistance
+        });
+      }
+    }
+    candidates.sort((a, b) =>
+      a.entryPathLength - b.entryPathLength ||
+      a.outsideDistance - b.outsideDistance ||
+      a.lane.roadId.localeCompare(b.lane.roadId)
+    );
+    return candidates;
+  }
+
+  getNpcSpawnCandidates(origin, maxDistance, minDistance = 58) {
+    const candidates = [];
+
+    for (const lane of this.npcNavigationLanes) {
+      if (lane.nodeIds.length < 4) continue;
+
+      let nearestIndex = 0;
+      let nearestDistance = Infinity;
+      for (let index = 0; index < lane.points.length; index++) {
+        const point = lane.points[index];
+        const distance = Phaser.Math.Distance.Between(origin.x, origin.y, point.x, point.y);
+        if (distance < nearestDistance) {
+          nearestDistance = distance;
+          nearestIndex = index;
+        }
+      }
+
+      // Cada calçada longa oferece vários pontos possíveis, separados por três nós.
+      const candidateIndexes = [...new Set([
+        nearestIndex - 6, nearestIndex - 3, nearestIndex,
+        nearestIndex + 3, nearestIndex + 6
+      ])].filter(index => index >= 0 && index < lane.points.length);
+
+      for (const candidateIndex of candidateIndexes) {
+        const start = lane.points[candidateIndex];
+        const distance = Phaser.Math.Distance.Between(origin.x, origin.y, start.x, start.y);
+        if (distance < minDistance || distance > maxDistance) continue;
+        if (this.isBlocked(start.x, start.y, 7, true)) continue;
+
+        const entry = this.getNpcEntryTargetForLane(lane, candidateIndex, this.getNpcViewBounds(origin));
+        candidates.push({
+          lane,
+          startIndex: candidateIndex,
+          distance,
+          start,
+          slotId: lane.id + ":p" + candidateIndex,
+          entryTargetIndex: entry?.index,
+          entryPathLength: entry?.pathLength
+        });
+      }
+    }
+
+    candidates.sort((a, b) =>
+      a.distance - b.distance ||
+      a.lane.roadId.localeCompare(b.lane.roadId) ||
+      a.startIndex - b.startIndex
+    );
+    return candidates;
+  }
+
+  selectNpcSpawnCandidates(candidates, {
+    limit,
+    separation,
+    selected = [],
+    selectedLaneIds = new Set(),
+    occupiedPositions = []
+  } = {}) {
+    let added = 0;
+
+    for (const candidate of candidates) {
+      if (added >= limit) break;
+      const slotId = candidate.slotId || candidate.lane.id;
+      if (selectedLaneIds.has(slotId)) continue;
+
+      const tooClose = occupiedPositions.some(position =>
+        Phaser.Math.Distance.Between(
+          position.x, position.y, candidate.start.x, candidate.start.y
+        ) < separation
+      );
+      if (tooClose) continue;
+
+      selected.push(candidate);
+      selectedLaneIds.add(slotId);
+      occupiedPositions.push(candidate.start);
+      added++;
+    }
+
+    return added;
+  }
+
+  activateNpcAtCandidate(candidate, existingNpc = null) {
+    const lane = candidate.lane;
+    const startIndex = candidate.startIndex;
+    const clampIndex = value => Phaser.Math.Clamp(value, 0, lane.nodeIds.length - 1);
+    const step = Math.max(2, Math.floor((lane.nodeIds.length - 1) / 3));
+    const hasEntryRoute = Number.isInteger(candidate.entryTargetIndex) &&
+      candidate.entryTargetIndex !== startIndex;
+    const direction = hasEntryRoute
+      ? Math.sign(candidate.entryTargetIndex - startIndex)
+      : (startIndex < lane.nodeIds.length - 1 ? 1 : -1);
+    const entryIndex = hasEntryRoute ? candidate.entryTargetIndex :
+      clampIndex(startIndex + direction * step);
+    const patrolIndices = hasEntryRoute
+      ? [entryIndex, clampIndex(entryIndex + direction * step), clampIndex(entryIndex + direction * step * 2)]
+      : [
+          clampIndex(startIndex + direction * step),
+          clampIndex(startIndex + direction * step * 2),
+          startIndex
+        ];
+    const patrol = [...new Set(patrolIndices)]
+      .filter(nodeIndex => nodeIndex !== startIndex)
+      .map(nodeIndex => lane.nodeIds[nodeIndex]);
+    if (!patrol.length) return false;
+
+    let profile = existingNpc?.profile;
+    let id = existingNpc?.id;
+    if (!existingNpc) {
+      profile = NPC_PROFILE_SEQUENCE[
+        this.npcSpawnSequence % NPC_PROFILE_SEQUENCE.length
+      ];
+      this.npcSpawnSequence++;
+      const visual = NPC_VISUALS[profile];
+      this.npcProfileCounters[profile] = (this.npcProfileCounters[profile] || 0) + 1;
+      id = visual.label + "-" +
+        String(this.npcProfileCounters[profile]).padStart(3, "0");
+    }
+
+    const visual = NPC_VISUALS[profile];
+    const brain = createNpcBrainFromProfile(profile, {
+      id,
+      x: candidate.start.x,
+      y: candidate.start.y,
+      patrol,
+      patrolWaitMs: 700 + (this.npcSpawnSequence % 4) * 180,
+      arrivalRadius: 5,
+      maxSnapDistance: 28,
+      stuckAfterMs: 1600
+    });
+
+    if (!setNpcGoal(brain, patrol[0], this.npcNavigationGraph, {
+      activity: hasEntryRoute ? "entering-area" : "walking",
+      source: "patrol",
+      dwellMs: hasEntryRoute ? 250 : brain.patrolWaitMs
+    })) return false;
+    brain.patrolIndex = patrol.length > 1 ? 1 : 0;
+
+    if (existingNpc) {
+      existingNpc.brain = brain;
+      existingNpc.laneId = lane.id;
+      existingNpc.spawnSlotId = candidate.slotId || lane.id;
+      existingNpc.entryTargetNodeId = hasEntryRoute ? lane.nodeIds[entryIndex] : null;
+      existingNpc.entering = hasEntryRoute;
+      existingNpc.lodTier = "sleep";
+      existingNpc.lodAccumulatorMs = 0;
+      existingNpc.animationKey = null;
+      existingNpc.sprite.stop();
+      existingNpc.sprite.setPosition(candidate.start.x, candidate.start.y)
+        .setDepth(ySortDepth(candidate.start.y))
+        .setFrame(1)
+        .setVisible(false);
+      existingNpc.marker?.setPosition(candidate.start.x, candidate.start.y + 4)
+        .setDepth(ySortDepth(candidate.start.y) - 0.1)
+        .setVisible(false);
+      this.npcPopulationRecycleCount++;
+      return true;
+    }
+
+    // A pele usa as cores originais; a categoria é identificada pelo marcador no chão.
+    const marker = this.add.ellipse(
+      candidate.start.x, candidate.start.y + 4, 8, 4, visual.tint, 0.95
+    ).setStrokeStyle(1, 0x263329, 0.9)
+      .setDepth(ySortDepth(candidate.start.y) - 0.1)
+      .setVisible(false);
+    const sprite = this.add.sprite(
+      candidate.start.x, candidate.start.y, "player", 1
+    ).setOrigin(0.5, 0.86).setScale(0.82)
+      .setDepth(ySortDepth(candidate.start.y))
+      .setVisible(false);
+
+    this.npcs.push({
+      id,
+      brain,
+      sprite,
+      marker,
+      profile,
+      tint: visual.tint,
+      laneId: lane.id,
+      spawnSlotId: candidate.slotId || lane.id,
+      entryTargetNodeId: hasEntryRoute ? lane.nodeIds[entryIndex] : null,
+      entering: hasEntryRoute,
+      animationKey: null,
+      lodTier: "sleep",
+      lodAccumulatorMs: 0
+    });
+    return true;
+  }
+
+  updateNpcPopulationStreaming(delta) {
+    if (!this.player || !this.npcNavigationGraph || !this.npcs.length) return;
+
+    this.npcPopulationRefreshAccumulatorMs += Math.max(0, Math.min(delta, 250));
+    if (this.npcPopulationRefreshAccumulatorMs < NPC_STREAM_REFRESH_INTERVAL_MS) return;
+    this.npcPopulationRefreshAccumulatorMs = 0;
+
+    const origin = { x: this.player.x, y: this.player.y };
+    const view = this.cameras.main.worldView;
+    const viewBounds = { minX: view.x, maxX: view.right, minY: view.y, maxY: view.bottom };
+    const distanceFromAnchor = this.npcPopulationLastAnchor
+      ? Phaser.Math.Distance.Between(origin.x, origin.y, this.npcPopulationLastAnchor.x, this.npcPopulationLastAnchor.y)
+      : Infinity;
+    const localCount = this.npcs.filter(npc =>
+      Phaser.Math.Distance.Between(origin.x, origin.y, npc.brain.position.x, npc.brain.position.y)
+        <= NPC_LOCAL_RADIUS
+    ).length;
+    const visibleBounds = {
+      minX: view.x - 144, maxX: view.right + 144,
+      minY: view.y - 144, maxY: view.bottom + 144
+    };
+    const visibleCount = this.npcs.filter(npc =>
+      this.getNpcDistanceOutsideBounds(npc.brain.position, visibleBounds) === 0
+    ).length;
+    const neededVisible = Math.max(0, NPC_VISIBLE_TARGET - visibleCount);
+
+    if (distanceFromAnchor < NPC_STREAM_MOVE_THRESHOLD &&
+        localCount >= NPC_LOCAL_TARGET - 3 && neededVisible === 0) return;
+
+    this.npcPopulationLastAnchor = { ...origin };
+    const recycleBounds = {
+      minX: view.x - NPC_RECYCLE_VIEW_MARGIN, maxX: view.right + NPC_RECYCLE_VIEW_MARGIN,
+      minY: view.y - NPC_RECYCLE_VIEW_MARGIN, maxY: view.bottom + NPC_RECYCLE_VIEW_MARGIN
+    };
+    const recyclable = this.npcs
+      .map(npc => ({
+        npc,
+        distance: Phaser.Math.Distance.Between(origin.x, origin.y, npc.brain.position.x, npc.brain.position.y),
+        outside: this.getNpcDistanceOutsideBounds(npc.brain.position, recycleBounds)
+      }))
+      .filter(entry => entry.distance > NPC_RECYCLE_DISTANCE && entry.outside > 0)
+      .sort((a, b) => b.distance - a.distance)
+      .map(entry => entry.npc);
+    const recyclableSet = new Set(recyclable);
+    const occupiedNpcs = this.npcs.filter(npc => !recyclableSet.has(npc));
+    const occupiedPositions = occupiedNpcs.map(npc => npc.brain.position);
+    const occupiedLaneIds = new Set(occupiedNpcs.map(npc => npc.spawnSlotId || npc.laneId).filter(Boolean));
+
+    const neededLocal = Math.max(0, NPC_LOCAL_TARGET - localCount);
+    const needed = Math.max(neededLocal, neededVisible);
+    const capacity = Math.max(0, NPC_POPULATION_LIMIT - this.npcs.length);
+    const batchLimit = Math.min(NPC_STREAM_BATCH, needed, recyclable.length + capacity);
+    if (batchLimit <= 0) return;
+
+    const selected = [];
+    if (neededVisible > 0) {
+      const entryCandidates = this.getNpcEntryCandidates(origin, viewBounds);
+      this.selectNpcSpawnCandidates(entryCandidates, {
+        limit: Math.min(batchLimit, neededVisible),
+        separation: 150,
+        selected,
+        selectedLaneIds: occupiedLaneIds,
+        occupiedPositions
+      });
+    }
+
+    const remainingBatch = batchLimit - selected.length;
+    if (remainingBatch > 0 && neededLocal > selected.length) {
+      const localCandidates = this.getNpcSpawnCandidates(origin, NPC_LOCAL_RADIUS, 58)
+        .filter(candidate =>
+          this.getNpcDistanceOutsideBounds(candidate.start, viewBounds) >= NPC_ENTRY_MIN_MARGIN
+        );
+      this.selectNpcSpawnCandidates(localCandidates, {
+        limit: Math.min(remainingBatch, neededLocal - selected.length),
+        separation: 125,
+        selected,
+        selectedLaneIds: occupiedLaneIds,
+        occupiedPositions
+      });
+    }
+
+    // Sem uma calçada que entre no enquadramento, não materializa ninguém na frente da câmera.
+    for (const candidate of selected) {
+      const reusableNpc = recyclable.shift();
+      if (reusableNpc) this.activateNpcAtCandidate(candidate, reusableNpc);
+      else if (this.npcs.length < NPC_POPULATION_LIMIT) this.activateNpcAtCandidate(candidate);
+    }
+  }
+
+  updateNpcPopulation(delta) {
+    this.updateNpcPopulationStreaming(delta);
+    if (!this.npcNavigationGraph || !this.npcs.length || !this.player) return;
+
+    const playerPosition = { x: this.player.x, y: this.player.y };
+    const view = this.cameras.main.worldView;
+    const stats = { near: 0, medium: 0, far: 0, sleep: 0, visible: 0 };
+    const cameraPadding = 144;
+
+    for (const npc of this.npcs) {
+      const distance = Phaser.Math.Distance.Between(
+        playerPosition.x, playerPosition.y,
+        npc.brain.position.x, npc.brain.position.y
+      );
+      const lod = getNpcLod(distance);
+      npc.lodTier = lod.tier;
+      stats[lod.tier]++;
+
+      if (lod.tier === "sleep") {
+        npc.lodAccumulatorMs = 0;
+        npc.sprite.setVisible(false);
+        npc.marker?.setVisible(false);
+        if (npc.animationKey) {
+          npc.sprite.stop();
+          npc.animationKey = null;
+        }
+        continue;
+      }
+
+      const visible = npc.brain.position.x >= view.x - cameraPadding &&
+        npc.brain.position.x <= view.right + cameraPadding &&
+        npc.brain.position.y >= view.y - cameraPadding &&
+        npc.brain.position.y <= view.bottom + cameraPadding;
+      npc.sprite.setVisible(visible);
+      npc.marker?.setVisible(visible);
+      if (visible) stats.visible++;
+      else if (npc.animationKey) {
+        npc.sprite.stop();
+        npc.animationKey = null;
+      }
+
+      npc.lodAccumulatorMs += Math.max(0, Math.min(delta, 250));
+      let stepDelta = Math.min(delta, 100);
+
+      if (lod.updateIntervalMs > 0) {
+        if (npc.lodAccumulatorMs < lod.updateIntervalMs) continue;
+        stepDelta = Math.min(npc.lodAccumulatorMs, 1000);
+        npc.lodAccumulatorMs = 0;
+      } else {
+        npc.lodAccumulatorMs = 0;
+      }
+
+      const result = updateNpcBrain(npc.brain, stepDelta, {
+        graph: this.npcNavigationGraph,
+        player: lod.socialReactions ? playerPosition : null,
+        canMove: (x, y, radius) => !this.isBlocked(x, y, radius, true)
+      });
+
+      npc.sprite.setPosition(result.x, result.y)
+        .setDepth(ySortDepth(result.y));
+      npc.marker?.setPosition(result.x, result.y + 4)
+        .setDepth(ySortDepth(result.y) - 0.1);
+      if (npc.entering && npc.entryTargetNodeId &&
+          npc.brain.goalNodeId !== npc.entryTargetNodeId) {
+        npc.entering = false;
+        npc.entryTargetNodeId = null;
+      }
+
+      if (!visible) continue;
+      if (result.moving) {
+        const animationKey = "walk-" + result.facing;
+        if (npc.animationKey !== animationKey) {
+          npc.sprite.play(animationKey, true);
+          npc.animationKey = animationKey;
+        }
+      } else {
+        npc.sprite.stop();
+        npc.animationKey = null;
+        npc.sprite.setFrame(({ down: 1, left: 4, right: 7, up: 10 })[result.facing] ?? 1);
+      }
+    }
+
+    this.npcLodStats = stats;
   }
 
   getSafeAreaInsets() {
@@ -523,36 +1111,38 @@ export default class WorldScene extends Phaser.Scene {
       `Radar: área 3× · ${coverage.width.toFixed(0)} × ${coverage.height.toFixed(0)} m`,
       `HUD cam: ${hudCamera ? `${hudCamera.x},${hudCamera.y} ${hudCamera.width}x${hudCamera.height} z=${hudCamera.zoom} id=${hudCamera.id}` : "ausente"}`,
       `Jogador: ${this.player ? `${Math.round(this.player.x)}, ${Math.round(this.player.y)}` : "aguardando"}`,
+      `NPCs: ${this.npcs.length} ativos · ${this.npcs.filter(npc => npc.brain.state === NPC_STATE.MOVING).length} em movimento · ${this.npcNavigationStats?.nodes || 0} nós de calçada`,
+      `IA LOD: ${this.npcLodStats?.near || 0} próxima · ${this.npcLodStats?.medium || 0} média · ${this.npcLodStats?.far || 0} distante · ${this.npcLodStats?.sleep || 0} dormindo · ${this.npcLodStats?.visible || 0} visíveis`,
       memoryLine
     ];
     this.perfPanelText.setText(lines.join("\n"));
   }
 
-  isBlocked(x, y) {
-    // A câmera livre não é uma entidade física; não precisa consultar colisões.
-    // A colisão do personagem volta a ser aplicada assim que o modo é encerrado.
-    if (this.devFreeCam?.blocksPlayer === true) return false;
+  isBlocked(x, y, radius = PLAYER_RADIUS, ignoreFreeCam = false) {
+    // A câmera livre não bloqueia o protagonista; NPCs continuam respeitando obstáculos.
+    if (!ignoreFreeCam && this.devFreeCam?.blocksPlayer === true) return false;
 
+    const footY = y + Math.max(3, Math.min(5, radius * 0.625));
     const samples = [
-      { x, y: y + 5 }, { x: x - PLAYER_RADIUS, y: y + 5 },
-      { x: x + PLAYER_RADIUS, y: y + 5 }, { x, y: y + 5 - PLAYER_RADIUS }
+      { x, y: footY }, { x: x - radius, y: footY },
+      { x: x + radius, y: footY }, { x, y: footY - radius }
     ];
     const candidates = this.chunkManager
-      ? this.chunkManager.getCollisionCandidates(x, y, PLAYER_RADIUS + 13)
+      ? this.chunkManager.getCollisionCandidates(x, y, radius + 13)
       : new Set([...(this.treeCollision || []), ...(this.buildingCollision || []),
         ...(this.houseCollision || []), ...(this.wallCollision || [])]);
 
     for (const candidate of candidates) {
       this.performanceMetrics.collisionChecks++;
       if (Number.isFinite(candidate.radius)) {
-        if (Phaser.Math.Distance.Between(x, y + 5, candidate.x, candidate.y) <
-            PLAYER_RADIUS + candidate.radius) return true;
+        if (Phaser.Math.Distance.Between(x, footY, candidate.x, candidate.y) <
+            radius + candidate.radius) return true;
         continue;
       }
       if (candidate.bounds && (x < candidate.bounds.minX || x > candidate.bounds.maxX ||
-          y + 5 < candidate.bounds.minY || y + 5 > candidate.bounds.maxY)) continue;
+          footY < candidate.bounds.minY || footY > candidate.bounds.maxY)) continue;
       if (candidate.segments) {
-        const point = { x, y: y + 5 };
+        const point = { x, y: footY };
         const blocked = candidate.segments.some(segment => {
           const dx = segment.b.x - segment.a.x;
           const dy = segment.b.y - segment.a.y;
@@ -563,13 +1153,13 @@ export default class WorldScene extends Phaser.Scene {
           const nearestX = segment.a.x + dx * t;
           const nearestY = segment.a.y + dy * t;
           return Phaser.Math.Distance.Between(point.x, point.y, nearestX, nearestY) <
-            PLAYER_RADIUS + (candidate.thickness || 4);
+            radius + (candidate.thickness || 4);
         });
         if (blocked) return true;
         continue;
       }
       if (x < candidate.bounds.minX || x > candidate.bounds.maxX ||
-          y + 5 < candidate.bounds.minY || y + 5 > candidate.bounds.maxY) continue;
+          footY < candidate.bounds.minY || footY > candidate.bounds.maxY) continue;
       if (samples.some(point => pointInPolygon(point, candidate.rings))) return true;
     }
     return false;
@@ -620,6 +1210,7 @@ export default class WorldScene extends Phaser.Scene {
     // y-sort: quem tem o pé mais ao sul fica na frente (troncos, postes, portões, veículos).
     // As copas usam DEPTH.OVERHEAD e ficam sempre acima do jogador.
     this.player.setDepth(ySortDepth(this.player.y));
+    this.updateNpcPopulation(delta);
 
     const keyboardInteract = Phaser.Input.Keyboard.JustDown(this.keys.E);
     const touchInteract = touch.interact;

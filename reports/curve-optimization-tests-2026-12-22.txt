@@ -1,0 +1,13 @@
+Araçatexas – testes comparativos (22/12/2026)
+Versões: d01f444 (pré-curvas), 645dab2 (primeiro commit de curvas), 1a2219e (main com culling), working tree (main + cache experimental).
+
+BUILD: passou nas quatro versões.
+STREAMING: passou nas quatro versões.
+CÂMERA LIVRE: passou nas quatro versões.
+PAREDES: passou nas quatro versões.
+OWNERSHIP: passou nas quatro versões.
+PROPRIEDADES: passou nas quatro versões.
+
+DADOS / PYTHON 3.15: 32 testes por versão. 31 aprovados e 1 falhou em todas as versões. A falha test_counts_match_the_report compara 1.674 lotes split no map.json com novos_terrenos=0 em public/data/lot-split-report.json. A divergência existe desde d01f444 e não foi introduzida pelas curvas.
+
+CALÇADAS: verificações estáticas passaram nas quatro versões. A comparação visual automatizada é inconclusiva: usa espera fixa de 2,5 segundos enquanto chunks ainda são carregados, então compara contagens diferentes de faixas e falha em todas as versões. Não classificar como regressão causada pelas curvas.

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-21",
+  "environment": "Chrome headless with SwiftShader, normal zoom 1.12, same route near Rotatoria Irineu Milani, six visible chunks with road cache active",
+  "measurementWindowSeconds": 5,
+  "cacheStateAtEnd": {
+    "dirty": false,
+    "cachedVisibleChunks": 6,
+    "cacheBytes": 30837148,
+    "cacheMiB": 29.41,
+    "cacheBudgetBytes": 41943040,
+    "cacheBudgetMiB": 40,
+    "budgetSelection": "The test produced 29.41 MiB of cached surfaces; this exceeded the conservative 20 MiB branch, so the >4 GiB device-memory branch selected 40 MiB."
+  },
+  "updateStaticRenderCaches": {
+    "calls": 1375,
+    "cleanFastPathCalls": 1366,
+    "dirtyProcessingCalls": 9,
+    "cleanFastPathTotalMs": 4.9,
+    "cleanFastPathAverageMicroseconds": 3.59,
+    "cleanFastPathMaxMs": 0.3,
+    "roadLayerBoundsCalculations": 6
+  },
+  "interpretation": "After the cache settled, 99.3% of calls took the immediate dirty=false return path. The 6 bounds calculations occurred only during the 9 dirty processing calls. The cache manager no longer filters/sorts visible chunks on every steady-state frame. The method is still invoked by updateVisible, but the clean path only checks the dirty flag and returns."
+}

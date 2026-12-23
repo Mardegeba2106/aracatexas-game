@@ -219,7 +219,7 @@ export function parseMods(payload, { expectedMapVersion = null } = {}) {
   if (!data.mods || typeof data.mods !== "object" || Array.isArray(data.mods)) throw new Error("Campo 'mods' ausente ou inválido.");
   const mods = {};
   for (const [id, entry] of Object.entries(data.mods)) {
-    if (!/^(building|house|tree|wall|gate|lot):/.test(id)) throw new Error(`ID de elemento inválido: "${id}".`);
+    if (!/^(building|house|tree|wall|gate|lot|prop):/.test(id)) throw new Error(`ID de elemento inválido: "${id}".`);
     const clean = cleanEntry(entry);
     if (clean) mods[id] = clean;
   }
@@ -308,44 +308,36 @@ export class ModPersistence {
 export function applyWallMods(plan, lotKey, store) {
   if (!plan) return null;
   if (!store || store.size === 0) {
-    return { faces: plan.faces, tops: plan.tops, pillars: plan.pillars, collisions: plan.collisions,
-      hiddenPieces: [], changed: false };
+    return { faces: plan.faces, tops: plan.tops, pillars: plan.pillars, collisions: plan.collisions, hiddenPieces: [], changed: false };
   }
   const wallId = ids.wall(lotKey);
   const gateId = ids.gate(lotKey);
   const garageGateId = ids.gate(lotKey, "garage");
   const pieceRendered = piece => store.isRendered(ids.wallPiece(lotKey, piece));
   const pieceCollides = piece => store.collisionEnabled(ids.wallPiece(lotKey, piece), true);
-
   const wallRendered = store.isRendered(wallId);
-  const faces = wallRendered
-    ? plan.faces.filter(f => f.piece === undefined || pieceRendered(f.piece))
-    : [];
-  const tops = wallRendered
-    ? plan.tops.filter(t => t.piece === undefined || pieceRendered(t.piece))
-    : [];
+  const faces = wallRendered ? plan.faces.filter(f => f.piece === undefined || pieceRendered(f.piece)) : [];
+  const tops = wallRendered ? plan.tops.filter(t => t.piece === undefined || pieceRendered(t.piece)) : [];
+  // Compatibilidade: o snapshot antigo gravava a garagem em wall:<lote>#garage.
+  // O renderizador moderno identifica o mesmo acesso como gate:<lote>:garage.
+  const gateRendered = store.isRendered(gateId) && pieceRendered("gate");
+  const garageGateRendered = store.isRendered(garageGateId) && pieceRendered("garage");
+  const gateCollisionEnabled = store.collisionEnabled(gateId, true) && pieceCollides("gate");
+  const garageGateCollisionEnabled = store.collisionEnabled(garageGateId, true) && pieceCollides("garage");
   const collisions = wallRendered ? plan.collisions.filter(c => {
-    if (c.piece === "gate") return store.collisionEnabled(gateId, true);
-    if (c.piece === "garage") return store.collisionEnabled(garageGateId, true);
+    if (c.piece === "gate") return gateCollisionEnabled;
+    if (c.piece === "garage") return garageGateCollisionEnabled;
     return c.piece === undefined || pieceCollides(c.piece);
   }) : [];
-
-  // Pilar: some se o muro/ponto de apoio for removido ou ocultado.
-  const gateRendered = store.isRendered(gateId);
-  const garageGateRendered = store.isRendered(garageGateId);
   const pillars = plan.pillars.filter(p => {
     if (!wallRendered) return false;
     if (p.gate) return p.gateKind === "garage" ? garageGateRendered : gateRendered;
-    // Os planos atuais associam cada pilar aos trechos adjacentes.
     if (Array.isArray(p.pieces)) return p.pieces.some(pieceRendered);
-    // Compatibilidade com planos antigos sem associação individual.
     if (p.edge === null || p.edge === undefined) return true;
-    const prefix = `${p.edge}.`;
+    const prefix = String(p.edge) + ".";
     const pieces = plan.collisions.filter(c => String(c.piece).startsWith(prefix)).map(c => c.piece);
     return pieces.length ? pieces.some(pieceRendered) : false;
   });
-
-  // Portões fechados por padrão. O Editor pode liberar cada acesso separadamente.
   const hiddenPieces = plan.collisions.filter(c => c.piece !== undefined && !pieceRendered(c.piece)).map(c => c.piece);
   return { faces, tops, pillars, collisions, hiddenPieces, changed: true };
 }

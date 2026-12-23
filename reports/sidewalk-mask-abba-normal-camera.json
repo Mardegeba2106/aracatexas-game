@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-21T04:12:08.124Z",
+  "environment": "Chrome headless SwiftShader uncapped; 1364x654 CSS viewport; exact roundabout scene; zoom 1.12; 36 loaded,6 visible,16 reserve; single persistent RAF sampler",
+  "maskInfo": {
+    "tiles": 27,
+    "visible": 15,
+    "masked": 27,
+    "masks": 27,
+    "graphics": 27,
+    "commands": 2630
+  },
+  "results": [
+    {
+      "label": "A1-mask-on",
+      "n": 346,
+      "fps": 101.01,
+      "frameMs": 9.9,
+      "p95": 11.4
+    },
+    {
+      "label": "B1-mask-off",
+      "n": 427,
+      "fps": 123.46,
+      "frameMs": 8.1,
+      "p95": 9
+    },
+    {
+      "label": "A2-mask-restored",
+      "n": 344,
+      "fps": 100,
+      "frameMs": 10,
+      "p95": 12
+    },
+    {
+      "label": "B2-mask-off-repeat",
+      "n": 419,
+      "fps": 123.46,
+      "frameMs": 8.1,
+      "p95": 10.4
+    }
+  ]
+}

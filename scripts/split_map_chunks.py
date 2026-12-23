@@ -450,7 +450,7 @@ def write_chunks(map_data, wall_skips=None, ownership_bytes=b""):
         total_bytes += path.stat().st_size
 
     source_bytes = SOURCE.read_bytes()
-    source_hash = hashlib.sha256(source_bytes + ownership_bytes).hexdigest()[:16]
+    source_hash = str(map_data.get("map_version") or hashlib.sha256(source_bytes + ownership_bytes).hexdigest()[:16])
     cache_version = hashlib.sha256(
         source_bytes + ownership_bytes + Path(__file__).read_bytes()
     ).hexdigest()[:16]
@@ -476,6 +476,7 @@ def write_chunks(map_data, wall_skips=None, ownership_bytes=b""):
         "map_version": map_version,
         "source_map_hash": source_hash,
         "cache_version": cache_version,
+        "world_mods": map_data.get("world_mods"),
         "chunk_size_m": CHUNK_METERS,
         "chunk_size_px": int(CHUNK_METERS * 16),
         "meta": map_data["meta"],
@@ -514,7 +515,7 @@ def main():
     missing = [key for key in required if key not in map_data]
     if missing:
         raise ValueError(f"map.json incompleto: {', '.join(missing)}")
-    map_hash = hashlib.sha256(SOURCE.read_bytes()).hexdigest()[:16]
+    map_hash = str(map_data.get("wall_ownership_hash") or hashlib.sha256(SOURCE.read_bytes()).hexdigest()[:16])
     wall_skips, ownership_bytes = load_wall_ownership(map_hash)
     write_chunks(map_data, wall_skips, ownership_bytes)
 

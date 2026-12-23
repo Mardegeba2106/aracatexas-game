@@ -825,6 +825,7 @@ export default class WorldChunkManager {
         if (this.modRendered(prop.id)) record.props.push({ ...prop, meta });
         else {
           record.editorHidden.push({
+            ...prop,
             id: prop.id, kind: prop.kind === "tree" ? "tree" : "prop",
             point: { x: prop.x, y: prop.y }, radius: prop.kind === "tree" ? 7 : 5
           });

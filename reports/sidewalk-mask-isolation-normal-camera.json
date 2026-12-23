@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-21T03:55:22.719Z",
+  "environment": "Chrome headless SwiftShader uncapped; 1364x654 CSS viewport; exact roundabout scene; zoom 1.12; 36 loaded,6 visible,16 reserve; single persistent RAF sampler",
+  "maskInfo": {
+    "tiles": 27,
+    "visible": 15,
+    "masked": 27,
+    "masks": 27,
+    "graphics": 27,
+    "commands": 2630
+  },
+  "results": [
+    {
+      "label": "baseline",
+      "n": 337,
+      "fps": 102.04,
+      "frameMs": 9.8,
+      "p95": 13.6
+    },
+    {
+      "label": "unmask-sidewalk-tiles",
+      "n": 428,
+      "fps": 123.46,
+      "frameMs": 8.1,
+      "p95": 8.9
+    },
+    {
+      "label": "hide-sidewalk-tiles",
+      "n": 425,
+      "fps": 123.46,
+      "frameMs": 8.1,
+      "p95": 10.2
+    }
+  ]
+}

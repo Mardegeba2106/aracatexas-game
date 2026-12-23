@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21T12:08:00.775Z",
+  "environment": "Chrome headless with SwiftShader; same region near Rotatoria Irineu Milani; 1364x653 viewport; zoom 1.12; screenshot before/after static road cache",
+  "comparison": "Before cache versus cache enabled, after the A/B/A/B FPS run",
+  "crop": {
+    "x": 0,
+    "y": 60,
+    "width": 1364,
+    "height": 553,
+    "reason": "Excludes the dynamic FPS/HUD overlay and bottom status overlay; compares the world-rendering area."
+  },
+  "pixels": 752928,
+  "changedPixels": 0,
+  "changedPercent": 0,
+  "meanChannelAbsoluteDifference": 0,
+  "maxChannelDifference": 0,
+  "result": "The world-rendering pixels were identical in the compared screenshots. Dynamic HUD content was intentionally excluded."
+}

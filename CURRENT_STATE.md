@@ -99,3 +99,33 @@ Não começar vários sistemas grandes em paralelo. Manter entregas pequenas, te
 - Divisas compartilhadas têm um único muro (dono = menor ID): a sobreposição de muros entre lotes caiu de ~30% para ~0%.
 - Pendências conhecidas: 101 terrenos sem plano de muro por regras antigas do `planLotWall` (anel inválido, recuo não converge, lote estreito); validação visual em GPU; faixas afuniladas hoje classificadas como especiais podem ser reavaliadas.
 - Comandos: `npm run split:lots`, `npm run test:data`, `npm run test:ownership`.
+
+
+## IA inicial de NPCs (22/12/2026)
+
+- Primeira integração jogável na `WorldScene`: 4 NPCs (pedestre, morador, comerciante e guarda), com sprites coloridos a partir do spritesheet do jogador, patrulha e reação básica à proximidade do protagonista.
+- Navegação gerada a partir de `roads-index.json`: 183 vias com calçada, 2.241 trilhas, 13.660 nós e 11.419 arestas no mapa atual. Cada trilha acompanha uma linha contínua de calçada; não há travessia entre ruas nos cruzamentos nesta versão.
+- A IA usa A* para destinos, estados de movimento/espera/reação/bloqueio e colisões existentes com raio individual do NPC.
+- Arquivos: `src/ai/navigation.js`, `NpcBrain.js`, `NpcProfiles.js`, `worldNavigation.js`; integração em `src/scenes/WorldScene.js`.
+- Limitações: relógio/rotinas ainda não ligados à cena; NPCs não colidem entre si; sem diálogo, missões, combate ou multiplayer; sprites próprios pendentes.
+- Testes aprovados: `npm.cmd run test:npc-ai`, `test:npc-world-navigation`, `test:npc-runtime`; build de produção aprovado.
+- `node scripts/e2e_dev_tools.mjs` passou com a URL de diagnóstico padrão: Inspector, câmera livre, seleção de lotes, medidor, LOD, streaming e colisões; sem exceções ou erros de console.
+- A desativação rápida está na chamada `this.createNpcPopulation()` em `WorldScene.buildWorld()`.
+
+
+## Povoamento dinâmico de NPCs (22/12/2026)
+
+- A população foi evoluída de spawn fixo para streaming dinâmico por região explorada.
+- Limite de 64 agentes; meta de 48 NPCs na vizinhança (raio de 3.400 px) e meta de 16 NPCs visíveis na área da câmera.
+- O spawn posiciona NPCs fora do enquadramento em calçadas seguras. Quando existe uma rota contínua até a câmera, o NPC caminha para dentro; a reserva distante permanece hibernando.
+- Uma trilha longa de calçada oferece vários slots de spawn, com distância mínima entre personagens; os pontos são rejeitados quando colidem com obstáculos já registrados.
+- O sistema reavalia a região a cada 800 ms. Quando o jogador avança mais de 520 px da última âncora, NPCs além de 3.760 px podem ser reciclados em novas calçadas, em lotes de até 16.
+- Reciclagem mantém o perfil visual do NPC, mas recria cérebro, patrulha e destino para a nova calçada. O limite fixo impede crescimento ilimitado.
+- LOD de simulação preservado: até 640 px por quadro; até 1.800 px a cada 100 ms; até 3.600 px a cada 250 ms; acima disso dorme.
+- Runtime automatizado confirmou 64 agentes, nenhum NPC no enquadramento no instante de spawn, entradas caminhando (3 no spawn, 8 na região remota e 4 no retorno no teste controlado), 50 NPCs locais após ida e volta, reciclagem nos dois sentidos, zero posições bloqueadas e zero erros de console.
+- Build e testes de IA, navegação, LOD, runtime, streaming, freecam, walls, ownership e properties aprovados em 22/12/2026.
+- Limitação: NPCs ainda não atravessam ruas nem conectam calçadas em cruzamentos; não há colisão física entre NPCs.
+- Ainda falta benchmark de FPS em GPU real com a população de 64; o teste automatizado de runtime usa Chromium headless/SwiftShader.
+- Documento: docs/NPC_POPULATION_STREAMING_V1.md.
+- Backup: C:\Users\guilh\Desktop\python\aracatexas-backups\npc-dynamic-population-2026-12-22.
+- Alterações permanecem locais na branch perf/static-chunk-cache-pilot; não foram commitadas nem enviadas ao GitHub.

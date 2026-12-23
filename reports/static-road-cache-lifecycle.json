@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21T12:27:06.182Z",
+  "environment": "Chrome headless SwiftShader; ?properties=all; zoom1.12; same route to Rotatoria Irineu Milani; rebuildChunk and return to spawn; dynamic source data retained",
+  "readyCache": {
+    "chunks": 6,
+    "complete": true,
+    "bytes": 26997924
+  },
+  "rebuild": {
+    "ok": true,
+    "key": "-7_-1",
+    "result": true,
+    "rawSame": true,
+    "roadCountBefore": 6,
+    "roadCountAfter": 6,
+    "oldGroups": 3,
+    "chunkBytesBefore": 5779724,
+    "managerBytesBefore": 26997924,
+    "cacheGroupsAfter": 0,
+    "chunkBytesAfter": 0,
+    "managerBytesAfter": 21218200,
+    "objects": 11
+  },
+  "rebuildAfter": {
+    "state": "loaded",
+    "groups": [
+      -1.5,
+      1,
+      -3
+    ],
+    "bytes": 5779724,
+    "raw": true,
+    "roadCount": 6
+  },
+  "away": {
+    "loaded": 36,
+    "states": {
+      "loaded": 36
+    },
+    "loading": 0,
+    "queued": 0,
+    "ready": 0,
+    "building": 0,
+    "visible": 6,
+    "roles": {
+      "prefetch": 14,
+      "reserve": 16,
+      "visible": 6
+    }
+  },
+  "releaseCheck": {
+    "managerBytes": 9780712,
+    "oldKeys": [
+      {
+        "key": "-7_-1",
+        "loaded": false,
+        "role": null,
+        "groups": 0,
+        "culled": false
+      },
+      {
+        "key": "-6_-1",
+        "loaded": true,
+        "role": "reserve",
+        "groups": 0,
+        "culled": true
+      },
+      {
+        "key": "-8_-2",
+        "loaded": false,
+        "role": null,
+        "groups": 0,
+        "culled": false
+      },
+      {
+        "key": "-7_-2",
+        "loaded": false,
+        "role": null,
+        "groups": 0,
+        "culled": false
+      },
+      {
+        "key": "-6_-2",
+        "loaded": false,
+        "role": null,
+        "groups": 0,
+        "culled": false
+      },
+      {
+        "key": "-8_-1",
+        "loaded": false,
+        "role": null,
+        "groups": 0,
+        "culled": false
+      }
+    ]
+  }
+}

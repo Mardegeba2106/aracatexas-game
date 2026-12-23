@@ -45,6 +45,7 @@ export async function loadPreparedMap() {
     meta: manifest.meta,
     chunkCacheKey,
     mapVersion: manifest.map_version || chunkCacheKey,
+    worldMods: manifest.world_mods || null,
     roads: minimap.roads,
     roadIndex,
     chunkManifest: manifest,
