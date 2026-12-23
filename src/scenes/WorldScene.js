@@ -22,8 +22,27 @@ const assetUrl = (path) => `${PUBLIC_BASE}${path}`;
 const PPM = 16;
 const MINIMAP_RANGE_MULTIPLIER = 3;
 const MINIMAP_REDRAW_INTERVAL_MS = 100;
-const WORLD_EXTENT = 710;
+const FALLBACK_WORLD_EXTENT = 710;
 const PLAYER_SPEED = 118;
+
+function getWorldCameraBounds(mapData) {
+  const bounds = mapData?.meta?.bounds_local;
+  if (Array.isArray(bounds) && bounds.length === 4 && bounds.every(Number.isFinite)) {
+    const [minX, minY, maxX, maxY] = bounds;
+    if (maxX > minX && maxY > minY) {
+      const paddingMeters = 48;
+      return {
+        x: (minX - paddingMeters) * PPM,
+        y: -(maxY + paddingMeters) * PPM,
+        width: (maxX - minX + paddingMeters * 2) * PPM,
+        height: (maxY - minY + paddingMeters * 2) * PPM
+      };
+    }
+  }
+  const extent = Math.max(1, Number(mapData?.meta?.radius_m) || FALLBACK_WORLD_EXTENT);
+  return { x: -extent * PPM, y: -extent * PPM,
+    width: extent * 2 * PPM, height: extent * 2 * PPM };
+}
 const PLAYER_RADIUS = 8;
 
 // População por streaming: mantém uma vizinhança povoada sem simular a cidade inteira.
@@ -323,9 +342,31 @@ export default class WorldScene extends Phaser.Scene {
   async loadMap() {
     try {
       this.mapData = await loadPreparedMap();
+      const builderPilotRequested = typeof window !== "undefined" &&
+        new URLSearchParams(window.location.search).get("builderResidential") === "1";
+      if (builderPilotRequested) {
+        try {
+          const baseUrl = import.meta.env.BASE_URL;
+          const response = await fetch(baseUrl + "data/worldbuilder-residential.json", { cache: "no-store" });
+          if (!response.ok) throw new Error("worldbuilder-residential.json: HTTP " + response.status);
+          const sidecar = await response.json();
+          if (sidecar.format !== "aracatexas-worldbuilder-residential-v1" ||
+              String(sidecar.map_version) !== String(this.mapData.mapVersion) ||
+              !Array.isArray(sidecar.properties)) {
+            throw new Error("Sidecar residencial ausente, incompleto ou de outra versão do mapa.");
+          }
+          this.mapData.builderResidential = sidecar;
+          console.info("[Araçatexas] Piloto residencial do World Builder habilitado.", sidecar.counts);
+        } catch (error) {
+          this.mapData.builderResidential = null;
+          console.warn("[Araçatexas] Piloto residencial desativado; mantendo HouseRenderer original.", error);
+        }
+      }
       this.buildWorld();
+      const mapCounts = this.mapData.meta.counts || {};
       this.statusText.setText(
-        `Araçatuba Shopping · Avenida Brasília |   ${this.mapData.meta.radius_m} m de raio`
+        "Área importada | " + (mapCounts.blocks || 0).toLocaleString("pt-BR") +
+        " quadras · " + (mapCounts.lots || 0).toLocaleString("pt-BR") + " lotes"
       );
       this.layoutHud();
     } catch (error) {
@@ -354,8 +395,9 @@ export default class WorldScene extends Phaser.Scene {
   }
 
   buildWorld() {
-    const worldPx = WORLD_EXTENT * 2 * PPM;
-    this.chunkManager = new WorldChunkManager(this, this.mapData, WORLD_EXTENT);
+    const cameraBounds = getWorldCameraBounds(this.mapData);
+    this.worldCameraBounds = cameraBounds;
+    this.chunkManager = new WorldChunkManager(this, this.mapData);
 
     // As modificações aprovadas fazem parte do próprio mapa/manifesto, sem override JSON externo.
     const bakedWorldMods = this.mapData.worldMods || null;
@@ -382,7 +424,7 @@ export default class WorldScene extends Phaser.Scene {
     this.createNpcPopulation();
 
     this.cameras.main.setBounds(
-      -WORLD_EXTENT * PPM, -WORLD_EXTENT * PPM, worldPx, worldPx
+      cameraBounds.x, cameraBounds.y, cameraBounds.width, cameraBounds.height
     );
     this.cameras.main.startFollow(this.player, true, 0.10, 0.10);
     this.cameras.main.setZoom(this.scale.width < 700 ? 1.0 : 1.12);
@@ -394,9 +436,6 @@ export default class WorldScene extends Phaser.Scene {
 
     if (import.meta.env.DEV) {
       // Dev Mode: camera livre (F6). O Vite remove este bloco do build de producao.
-      const cameraBounds = {
-        x: -WORLD_EXTENT * PPM, y: -WORLD_EXTENT * PPM, width: worldPx, height: worldPx
-      };
       import("../dev/FreeCamera.js").then(({ FreeCamera }) => {
         this.devFreeCam = new FreeCamera(this, { bounds: cameraBounds, pixelsPerMeter: PPM });
       });

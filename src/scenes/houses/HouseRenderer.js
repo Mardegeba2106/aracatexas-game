@@ -6,6 +6,7 @@
 //   houseDetail (1 Graphics): aberturas, fileiras do telhado, rodapé; só LOD 0
 //   houseFar    (1 Graphics): silhueta simples; só LOD 3
 import { buildHouseSpec } from "./houseSpec.js";
+import { applyBuilderResidentialSpec } from "./builderResidentialSpec.js";
 import { buildHouseFaces } from "./houseFaces.js";
 import { mixColor } from "../lotWalls.js";
 import { buildHouseQuads, packQuadStrip, roofColorOf, ATLAS_KEY } from "./houseQuads.js";
@@ -15,6 +16,12 @@ import { chooseMapMatchedCompactaProfileSprite } from "./compactaProfileSprites.
 import { chooseArchitectureFamilySprite } from "./architectureFamilySprites.js";
 import { makeHouseFootprintCollision } from "./houseCollision.js";
 const OUTLINE = 0x2b1c15;
+const BUILDER_PILOT_HOUSE_IDS = new Set([
+  "house:lot_a1ee8a3904e1_b:0",       // geminada_lote_estreito
+  "house:lot_c813b4e6b9dc_a:0",      // popular_varanda
+  "house:lot_f311d1efeeb3_a:0",   // terrea_contemporanea (sprite angle available)
+  "house:lot_f0a1df7a19b3_a:0"       // sobrado_contemporaneo
+]);
 
 function scaled(pts, k) {
   const c = pts.reduce((s, p) => ({ x: s.x + p.x / pts.length, y: s.y + p.y / pts.length }), { x: 0, y: 0 });
@@ -27,7 +34,17 @@ export default class HouseRenderer {
     this.specs = new Map();   // lotKey -> resultado de buildHouseSpec (determinístico, barato de guardar)
     this.faces = new Map();   // lotKey -> faces 2D
     this.v3LotKeys = null;    // V3 lot keys stay pinned to the exact HouseSpec used to bake their sprites.
-    this.stats = { specsBuilt: 0, specHits: 0, housesDrawn: 0, architectureSprites: 0, compactaProfileSprites: 0, compactaV3Sprites: 0, lastChunkMs: 0, totalMs: 0, chunks: 0, maxChunkMs: 0, over6ms: 0, slow: [], planMs: 0, specMs: 0, facesMs: 0, paintMs: 0 };
+    this.builderProperties = new Map();
+    for (const entry of manager.mapData?.builderResidential?.properties || []) {
+      const residential = entry?.residential;
+      const houseId = residential?.house?.id;
+      if (houseId && BUILDER_PILOT_HOUSE_IDS.has(String(houseId))) {
+        this.builderProperties.set(String(houseId), residential);
+      }
+    }
+    this.builderPilotEnabled = this.builderProperties.size > 0;
+    this.builderPilotWarnings = new Set();
+    this.stats = { specsBuilt: 0, specHits: 0, housesDrawn: 0, architectureSprites: 0, compactaProfileSprites: 0, compactaV3Sprites: 0, lastChunkMs: 0, totalMs: 0, chunks: 0, maxChunkMs: 0, over6ms: 0, slow: [], planMs: 0, specMs: 0, facesMs: 0, paintMs: 0, builderPilotPrepared: 0, builderPilotRendered: 0, builderPilotSpriteHits: 0, builderPilotFallbacks: 0, builderPilotRejected: 0 };
     this.tex = null; // atlas de texturas (modo ?housetex=1); null = desenho procedural
     this.initTexture();
   }
@@ -68,19 +85,54 @@ export default class HouseRenderer {
   specFor(lotKey, item, plan) {
     let res = this.specs.get(lotKey);
     if (res) { this.stats.specHits++; return res; }
+
     if (!this.v3LotKeys) {
       const catalog = this.manager.scene.cache?.json?.get("compacta-match-v3-catalog");
       this.v3LotKeys = new Set(
         Object.values(catalog?.variants || {}).flatMap(variant => variant.lot_keys || [])
       );
     }
-    // The pre-existing V3 atlas is keyed to exact compacta dimensions/openings.
-    // Reserve its lots so introducing new families cannot silently invalidate that mapping.
+
+    const houseId = "house:" + lotKey;
+    const builderResidential = this.builderPilotEnabled
+      ? this.builderProperties.get(houseId)
+      : null;
+    const builderPilot = !!builderResidential?.house;
     const pinnedModelId = this.v3LotKeys.has(lotKey) ? "popular_compacta" : null;
+    const preferredModelId = builderPilot
+      ? builderResidential.house.model_id
+      : pinnedModelId;
+
     res = buildHouseSpec({
       lotKey, lotKind: item.feature?.lot_kind ?? "regular", plan,
-      modelId: pinnedModelId, chunkSize: this.manager.chunkSize
+      modelId: preferredModelId, chunkSize: this.manager.chunkSize
     });
+
+    // A Python model can fit the Python footprint but fail the JS placement preflight.
+    // Use a valid base spec only for styling; the validated Python footprint controls placement.
+    if (!res.ok && builderPilot) {
+      res = buildHouseSpec({
+        lotKey, lotKind: item.feature?.lot_kind ?? "regular", plan,
+        chunkSize: this.manager.chunkSize
+      });
+    }
+
+    if (res.ok && builderPilot) {
+      const adapted = applyBuilderResidentialSpec(res.spec, builderResidential, 16);
+      if (adapted.ok) {
+        res = { ...res, spec: adapted.spec };
+        this.stats.builderPilotPrepared++;
+      } else {
+        this.stats.builderPilotRejected++;
+        if (!this.builderPilotWarnings.has(houseId)) {
+          this.builderPilotWarnings.add(houseId);
+          console.warn("[Araçatexas] Geometria Python não corresponde ao plano do lote; usando HouseSpec original.", {
+            houseId, reason: adapted.reason, maxCornerError: adapted.maxCornerError
+          });
+        }
+      }
+    }
+
     this.specs.set(lotKey, res);
     this.stats.specsBuilt++;
     return res;
@@ -181,6 +233,13 @@ export default class HouseRenderer {
             ? chooseHouseSprite(spec, catalog, { commercial: commercialLot })
             : null;
         const spriteAsset = architectureSprite || compactaProfileSprite || compactaSprite || legacySprite;
+        if (spec.builderResidential) {
+          if (architectureSprite && architectureSprite.modelId === spec.builderResidential.modelId) {
+            this.stats.builderPilotSpriteHits++;
+          } else {
+            this.stats.builderPilotFallbacks++;
+          }
+        }
 
         if (!far) {
           far = m.addWorldObject(chunk, m.scene.add.graphics().setDepth(31), "houseFar");
@@ -227,6 +286,7 @@ export default class HouseRenderer {
           this.paint(body, detail, far, spec, set);
         }
         br.paint += performance.now() - tg;
+        if (spec.builderResidential) this.stats.builderPilotRendered++;
         chunk.houseCount++;
       }
     }
