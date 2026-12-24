@@ -4,3 +4,6 @@ dist/
 __pycache__/
 *.pyc
 
+
+# Renders brutos de teste: mantidos localmente, fora do Git
+reports/osm-residential-sprite-renders-v1/

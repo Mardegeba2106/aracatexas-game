@@ -1,0 +1,28 @@
+{
+  "format": "aracatexas-osm-residential-blender-renders-v1",
+  "camera": {
+    "resolution": [
+      512,
+      512
+    ],
+    "samples": 4,
+    "ortho_scale_m": 24.0,
+    "game_pixels_per_metre": 16.0,
+    "vertical_compensation": 1.4142135623730951,
+    "angle_convention": "0 degrees = front facing South; model rotates around local/world Z"
+  },
+  "frames": {
+    "popular_varanda_a0180_nx": {
+      "frame": "popular_varanda_a0180_nx",
+      "model_id": "popular_varanda",
+      "angle_deg": 18.0,
+      "angle_tenths": 180,
+      "mirror_local_x": false,
+      "source_x": 285.00640869140625,
+      "source_y": 355.3290557861328,
+      "render": "raw/popular_varanda/popular_varanda_a0180_nx.png",
+      "canvas_size": null,
+      "origin": null
+    }
+  }
+}

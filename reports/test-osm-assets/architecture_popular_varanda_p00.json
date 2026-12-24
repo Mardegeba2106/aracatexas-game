@@ -1,0 +1,35 @@
+{
+  "frames": {
+    "popular_varanda_a0180_nx": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 179,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 179,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 179,
+        "h": 250
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas OSM residential sprite baker",
+    "version": "1.0",
+    "image": "architecture_popular_varanda_p00.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1432,
+      "h": 250
+    },
+    "scale": "1"
+  }
+}

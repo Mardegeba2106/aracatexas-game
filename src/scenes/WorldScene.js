@@ -257,14 +257,15 @@ export default class WorldScene extends Phaser.Scene {
       "architecture-family-v1-catalog",
       assetUrl(architectureFamilyBase + "candidate_sprite_catalog.json")
     );
-    const optimizedFamilyIds = new Set(["casa_ampla_varanda", "terrea_intermediaria"]);
+    // Page zero keeps the original runtime key. Additional GPU-safe pages
+    // are loaded after the catalog is available in loadMap().
     for (const familyId of ARCHITECTURE_FAMILY_IDS) {
       const key = "architecture-family-v1-" + familyId;
       const file = "architecture_candidate_" + familyId;
       this.load.atlas(
         key,
-        assetUrl((optimizedFamilyIds.has(familyId) ? "assets/environment/optimized-atlases-v1/architecture-families-v1/" : architectureFamilyBase) + file + ".png"),
-        assetUrl((optimizedFamilyIds.has(familyId) ? "assets/environment/optimized-atlases-v1/architecture-families-v1/" : architectureFamilyBase) + file + ".json")
+        assetUrl(architectureFamilyBase + file + ".png"),
+        assetUrl(architectureFamilyBase + file + ".json")
       );
     }
 
@@ -339,9 +340,111 @@ export default class WorldScene extends Phaser.Scene {
     this.loadMap();
   }
 
+  async loadOsmResidentialSpriteAtlases() {
+    const enabled = typeof window === "undefined" ||
+      new URLSearchParams(window.location.search).get("legacyHomes") !== "1";
+    if (!enabled) return null;
+
+    const baseUrl = import.meta.env.BASE_URL;
+    const catalogUrl = baseUrl + "assets/environment/osm-residential-v1/catalog.json";
+    try {
+      const response = await fetch(catalogUrl, { cache: "no-store" });
+      if (!response.ok) {
+        console.info("[Araçatexas] Sprites de ângulo sob demanda ainda não foram gerados; usando os ângulos 3D já disponíveis.", {
+          status: response.status
+        });
+        return null;
+      }
+
+      const catalog = await response.json();
+      if (catalog.format !== "aracatexas-osm-residential-sprites-v1" ||
+          !Array.isArray(catalog.pages) || !catalog.pages.length) {
+        throw new Error("Catálogo de sprites OSM inválido ou sem atlas.");
+      }
+
+      const missing = catalog.pages.filter(page => !this.textures.exists(page.key));
+      if (missing.length) {
+        for (const page of missing) {
+          this.load.atlas(page.key, baseUrl + page.png, baseUrl + page.json);
+        }
+        await new Promise((resolve, reject) => {
+          let failed = false;
+          this.load.once("loaderror", file => {
+            failed = true;
+            reject(new Error("Falha ao carregar atlas OSM: " + (file?.src || file?.key || "desconhecido")));
+          });
+          this.load.once("complete", () => {
+            if (!failed) resolve();
+          });
+          this.load.start();
+        });
+      }
+
+      const unloaded = catalog.pages.filter(page => !this.textures.exists(page.key));
+      if (unloaded.length) {
+        throw new Error("Atlas OSM não carregado: " + unloaded.map(page => page.key).join(", "));
+      }
+      this.mapData.osmResidentialSprites = catalog;
+      console.info("[Araçatexas] Sprites 3D OSM exatos carregados.", catalog.counts);
+      return catalog;
+    } catch (error) {
+      console.error("[Araçatexas] Não foi possível carregar o cache de sprites OSM; usando catálogo 3D estático.", error);
+      return null;
+    }
+  }
+
+  async loadArchitectureFamilyAtlasPages() {
+    const catalog = this.cache.json.get("architecture-family-v1-catalog");
+    if (!catalog?.families) return null;
+
+    const baseUrl = import.meta.env.BASE_URL;
+    const pending = [];
+    for (const familyId of ARCHITECTURE_FAMILY_IDS) {
+      const family = catalog.families[familyId];
+      const pages = Array.isArray(family?.atlases)
+        ? family.atlases
+        : (family?.atlas ? [family.atlas] : []);
+      for (const page of pages) {
+        if (!page?.key || !page.png || !page.json || this.textures.exists(page.key)) continue;
+        pending.push(page);
+        this.load.atlas(page.key, baseUrl + page.png, baseUrl + page.json);
+      }
+    }
+
+    if (pending.length) {
+      await new Promise((resolve, reject) => {
+        let failed = false;
+        this.load.once("loaderror", file => {
+          failed = true;
+          reject(new Error("Falha ao carregar atlas arquitetônico: " +
+            (file?.src || file?.key || "desconhecido")));
+        });
+        this.load.once("complete", () => {
+          if (!failed) resolve();
+        });
+        this.load.start();
+      });
+    }
+
+    const missing = [];
+    for (const familyId of ARCHITECTURE_FAMILY_IDS) {
+      const family = catalog.families[familyId];
+      const pages = Array.isArray(family?.atlases)
+        ? family.atlases
+        : (family?.atlas ? [family.atlas] : []);
+      for (const page of pages) {
+        if (page?.key && !this.textures.exists(page.key)) missing.push(page.key);
+      }
+    }
+    if (missing.length) throw new Error("Atlas arquitetônico não carregado: " + missing.join(", "));
+    return catalog;
+  }
+
   async loadMap() {
     try {
       this.mapData = await loadPreparedMap();
+      await this.loadOsmResidentialSpriteAtlases();
+      await this.loadArchitectureFamilyAtlasPages();
       const builderPilotRequested = typeof window !== "undefined" &&
         new URLSearchParams(window.location.search).get("builderResidential") === "1";
       if (builderPilotRequested) {
@@ -364,9 +467,11 @@ export default class WorldScene extends Phaser.Scene {
       }
       this.buildWorld();
       const mapCounts = this.mapData.meta.counts || {};
+      const osmModelMode = this.chunkManager?.osmResidentialModels === true;
       this.statusText.setText(
         "Área importada | " + (mapCounts.blocks || 0).toLocaleString("pt-BR") +
-        " quadras · " + (mapCounts.lots || 0).toLocaleString("pt-BR") + " lotes"
+        " quadras · " + (mapCounts.lots || 0).toLocaleString("pt-BR") + " lotes" +
+        (osmModelMode ? " · casas 3D OSM" : "")
       );
       this.layoutHud();
     } catch (error) {

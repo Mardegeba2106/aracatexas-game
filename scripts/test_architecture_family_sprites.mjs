@@ -25,7 +25,7 @@ assert.equal(demand.map.unique_family_angle_variants,
   Object.values(demand.families).reduce((sum, family) => sum + family.variants.length, 0));
 assert.equal(catalog.camera.game_pixels_per_metre, 16);
 assert.equal(catalog.camera.vertical_compensation, Math.SQRT2);
-assert.equal(catalog.world_pixel_scale, 0.5);
+assert.equal(catalog.world_pixel_scale, catalog.camera.game_pixels_per_metre / (catalog.camera.resolution[0] / catalog.camera.ortho_scale_m));
 
 assert.deepEqual(Object.keys(demand.families).sort(), [...ARCHITECTURE_FAMILY_IDS].sort());
 
@@ -36,31 +36,34 @@ for (const familyId of ARCHITECTURE_FAMILY_IDS) {
   assert.ok(family, "Missing family in atlas catalog: " + familyId);
   assert.equal(Object.keys(family.frames).length, expected.length,
     familyId + " must contain only map-demanded angles");
-  assert.equal(family.atlas.frame_count, expected.length);
+  const pages = Array.isArray(family.atlases) ? family.atlases : [family.atlas];
+  assert.ok(pages.length > 0, familyId + " must expose at least one atlas page");
+  assert.equal(pages.reduce((sum, page) => sum + page.frame_count, 0), expected.length);
   assert.equal(family.phaser_scale, 1);
   assert.ok(family.canvas_size.every(value => Number.isInteger(value) && value > 0));
-  assert.ok(family.atlas.size[0] <= 4096 && family.atlas.size[1] <= 4096,
-    familyId + " atlas exceeds common GPU texture limit");
 
-  const atlasBase = "architecture_candidate_" + familyId;
-  const atlasPng = path.join(ASSETS, atlasBase + ".png");
-  const atlasJsonPath = path.join(ASSETS, atlasBase + ".json");
-  assert.ok(fs.existsSync(atlasPng), "Missing atlas PNG " + atlasPng);
-  assert.ok(fs.existsSync(atlasJsonPath), "Missing atlas JSON " + atlasJsonPath);
-  const atlasJson = JSON.parse(fs.readFileSync(atlasJsonPath, "utf8"));
-  assert.equal(Object.keys(atlasJson.frames).length, expected.length);
-  assert.deepEqual(
-    [atlasJson.meta.size.w, atlasJson.meta.size.h],
-    family.atlas.size
-  );
+  const frameNamesByPage = new Map();
+  for (const page of pages) {
+    assert.ok(page.size[0] <= 4096 && page.size[1] <= 4096,
+      familyId + " atlas page exceeds common GPU texture limit");
+    const atlasPng = path.join(ROOT, "public", page.png);
+    const atlasJsonPath = path.join(ROOT, "public", page.json);
+    assert.ok(fs.existsSync(atlasPng), "Missing atlas PNG " + atlasPng);
+    assert.ok(fs.existsSync(atlasJsonPath), "Missing atlas JSON " + atlasJsonPath);
+    const atlasJson = JSON.parse(fs.readFileSync(atlasJsonPath, "utf8"));
+    const names = Object.keys(atlasJson.frames);
+    assert.equal(names.length, page.frame_count);
+    assert.deepEqual([atlasJson.meta.size.w, atlasJson.meta.size.h], page.size);
+    for (const name of names) frameNamesByPage.set(name, page.key);
+  }
 
-  const names = new Set();
   for (const item of expected) {
     const frameName = item.frame_id;
-    names.add(frameName);
     const frame = family.frames[frameName];
     assert.ok(frame, "Missing demanded frame " + frameName);
-    assert.ok(Object.hasOwn(atlasJson.frames, frameName));
+    assert.ok(frameNamesByPage.has(frameName), "Frame absent from all atlas pages: " + frameName);
+    assert.equal(frame.atlas_key, frameNamesByPage.get(frameName),
+      "Frame points to wrong atlas page: " + frameName);
     assert.equal(frame.mirror_local_x, item.mirror_local_x);
     assert.equal(frame.phaser_scale, 1);
     assert.equal(frame.max_angle_error_deg <= 0.250001, true);

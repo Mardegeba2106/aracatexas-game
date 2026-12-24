@@ -34,6 +34,10 @@
         "analyze:sprite-eligibility": "node scripts/analyze_sprite_eligibility.mjs",
         "test:sidewalks:unified": "node scripts/test_sidewalks_unified.mjs",
         "test:architecture-family": "node scripts/test_architecture_family_sprites.mjs",
+        "test:osm-residential-renderer": "node scripts/test_osm_residential_renderer.mjs",
+        "test:house-demand-sprites": "node scripts/test_house_demand_sprites.mjs",
+        "bake:osm-residential": "node scripts/bake_osm_residential_sprites.mjs",
+        "bake:osm-residential:scan": "node scripts/bake_osm_residential_sprites.mjs --scan-only",
         "generate:architecture-angle-demand": "node scripts/generate_architecture_angle_demand.mjs"
     },
     "dependencies": {

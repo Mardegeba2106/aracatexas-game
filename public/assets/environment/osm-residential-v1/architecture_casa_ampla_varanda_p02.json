@@ -1,0 +1,615 @@
+{
+  "frames": {
+    "casa_ampla_varanda_a1460_nx": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1480_nx": {
+      "frame": {
+        "x": 300,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1500_nx": {
+      "frame": {
+        "x": 600,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1520_nx": {
+      "frame": {
+        "x": 900,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1540_nx": {
+      "frame": {
+        "x": 1200,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1600_nx": {
+      "frame": {
+        "x": 1500,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1620_nx": {
+      "frame": {
+        "x": 0,
+        "y": 346,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1640_nx": {
+      "frame": {
+        "x": 300,
+        "y": 346,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1660_nx": {
+      "frame": {
+        "x": 600,
+        "y": 346,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1680_nx": {
+      "frame": {
+        "x": 900,
+        "y": 346,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1720_nx": {
+      "frame": {
+        "x": 1200,
+        "y": 346,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1760_nx": {
+      "frame": {
+        "x": 1500,
+        "y": 346,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1780_nx": {
+      "frame": {
+        "x": 0,
+        "y": 692,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1820_nx": {
+      "frame": {
+        "x": 300,
+        "y": 692,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1840_nx": {
+      "frame": {
+        "x": 600,
+        "y": 692,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1860_nx": {
+      "frame": {
+        "x": 900,
+        "y": 692,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1880_nx": {
+      "frame": {
+        "x": 1200,
+        "y": 692,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1900_nx": {
+      "frame": {
+        "x": 1500,
+        "y": 692,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1920_nx": {
+      "frame": {
+        "x": 0,
+        "y": 1038,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1940_nx": {
+      "frame": {
+        "x": 300,
+        "y": 1038,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1960_nx": {
+      "frame": {
+        "x": 600,
+        "y": 1038,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a1980_nx": {
+      "frame": {
+        "x": 900,
+        "y": 1038,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a2020_nx": {
+      "frame": {
+        "x": 1200,
+        "y": 1038,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a2040_nx": {
+      "frame": {
+        "x": 1500,
+        "y": 1038,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a2060_nx": {
+      "frame": {
+        "x": 0,
+        "y": 1384,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a2180_nx": {
+      "frame": {
+        "x": 300,
+        "y": 1384,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a2240_nx": {
+      "frame": {
+        "x": 600,
+        "y": 1384,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a2280_nx": {
+      "frame": {
+        "x": 900,
+        "y": 1384,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a2300_nx": {
+      "frame": {
+        "x": 1200,
+        "y": 1384,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    },
+    "casa_ampla_varanda_a2400_nx": {
+      "frame": {
+        "x": 1500,
+        "y": 1384,
+        "w": 300,
+        "h": 346
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 346
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 346
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas OSM residential sprite baker",
+    "version": "1.0",
+    "image": "architecture_casa_ampla_varanda_p02.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1800,
+      "h": 1730
+    },
+    "scale": "1"
+  }
+}

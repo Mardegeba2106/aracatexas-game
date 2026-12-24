@@ -1,0 +1,1135 @@
+{
+  "frames": {
+    "terrea_contemporanea_a1540_nx": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a1560_nx": {
+      "frame": {
+        "x": 239,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a1580_nx": {
+      "frame": {
+        "x": 478,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a1600_nx": {
+      "frame": {
+        "x": 717,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a1620_nx": {
+      "frame": {
+        "x": 956,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a1640_nx": {
+      "frame": {
+        "x": 1195,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a1660_nx": {
+      "frame": {
+        "x": 1434,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a1760_nx": {
+      "frame": {
+        "x": 1673,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a1820_nx": {
+      "frame": {
+        "x": 0,
+        "y": 291,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a1840_nx": {
+      "frame": {
+        "x": 239,
+        "y": 291,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2040_nx": {
+      "frame": {
+        "x": 478,
+        "y": 291,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2060_nx": {
+      "frame": {
+        "x": 717,
+        "y": 291,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2080_nx": {
+      "frame": {
+        "x": 956,
+        "y": 291,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2100_nx": {
+      "frame": {
+        "x": 1195,
+        "y": 291,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2120_nx": {
+      "frame": {
+        "x": 1434,
+        "y": 291,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2140_nx": {
+      "frame": {
+        "x": 1673,
+        "y": 291,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2200_nx": {
+      "frame": {
+        "x": 0,
+        "y": 582,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2220_nx": {
+      "frame": {
+        "x": 239,
+        "y": 582,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2240_nx": {
+      "frame": {
+        "x": 478,
+        "y": 582,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2260_nx": {
+      "frame": {
+        "x": 717,
+        "y": 582,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2280_nx": {
+      "frame": {
+        "x": 956,
+        "y": 582,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2300_nx": {
+      "frame": {
+        "x": 1195,
+        "y": 582,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2340_nx": {
+      "frame": {
+        "x": 1434,
+        "y": 582,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2360_nx": {
+      "frame": {
+        "x": 1673,
+        "y": 582,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2400_nx": {
+      "frame": {
+        "x": 0,
+        "y": 873,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2440_nx": {
+      "frame": {
+        "x": 239,
+        "y": 873,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2480_nx": {
+      "frame": {
+        "x": 478,
+        "y": 873,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2560_nx": {
+      "frame": {
+        "x": 717,
+        "y": 873,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2600_nx": {
+      "frame": {
+        "x": 956,
+        "y": 873,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2620_nx": {
+      "frame": {
+        "x": 1195,
+        "y": 873,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2640_nx": {
+      "frame": {
+        "x": 1434,
+        "y": 873,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2660_nx": {
+      "frame": {
+        "x": 1673,
+        "y": 873,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2680_nx": {
+      "frame": {
+        "x": 0,
+        "y": 1164,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2700_nx": {
+      "frame": {
+        "x": 239,
+        "y": 1164,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2720_nx": {
+      "frame": {
+        "x": 478,
+        "y": 1164,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2740_nx": {
+      "frame": {
+        "x": 717,
+        "y": 1164,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2940_nx": {
+      "frame": {
+        "x": 956,
+        "y": 1164,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2960_nx": {
+      "frame": {
+        "x": 1195,
+        "y": 1164,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a2980_nx": {
+      "frame": {
+        "x": 1434,
+        "y": 1164,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3000_nx": {
+      "frame": {
+        "x": 1673,
+        "y": 1164,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3040_nx": {
+      "frame": {
+        "x": 0,
+        "y": 1455,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3060_nx": {
+      "frame": {
+        "x": 239,
+        "y": 1455,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3080_nx": {
+      "frame": {
+        "x": 478,
+        "y": 1455,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3100_nx": {
+      "frame": {
+        "x": 717,
+        "y": 1455,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3120_nx": {
+      "frame": {
+        "x": 956,
+        "y": 1455,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3140_nx": {
+      "frame": {
+        "x": 1195,
+        "y": 1455,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3160_nx": {
+      "frame": {
+        "x": 1434,
+        "y": 1455,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3180_nx": {
+      "frame": {
+        "x": 1673,
+        "y": 1455,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3200_nx": {
+      "frame": {
+        "x": 0,
+        "y": 1746,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3220_nx": {
+      "frame": {
+        "x": 239,
+        "y": 1746,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3240_nx": {
+      "frame": {
+        "x": 478,
+        "y": 1746,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3260_nx": {
+      "frame": {
+        "x": 717,
+        "y": 1746,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3280_nx": {
+      "frame": {
+        "x": 956,
+        "y": 1746,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3300_nx": {
+      "frame": {
+        "x": 1195,
+        "y": 1746,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3320_nx": {
+      "frame": {
+        "x": 1434,
+        "y": 1746,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3340_nx": {
+      "frame": {
+        "x": 1673,
+        "y": 1746,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas OSM residential sprite baker",
+    "version": "1.0",
+    "image": "architecture_terrea_contemporanea_p01.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1912,
+      "h": 2037
+    },
+    "scale": "1"
+  }
+}

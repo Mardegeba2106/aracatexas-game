@@ -142,6 +142,7 @@ export default class PropertyRenderer {
       }
       for (const { polygonIndex, polygon } of sources) {
         const lotKey = `${item.feature?.id ?? "lote"}:${polygonIndex}`;
+        if (record.osmOccupiedLotKeys?.has(lotKey)) continue;
         if (!this.all && !PILOT_LOTS.has(lotKey)) continue;
         const plan = m.getLotWallPlan(item, polygonIndex, polygon);
         if (!plan) continue;

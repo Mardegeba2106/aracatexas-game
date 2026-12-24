@@ -1,0 +1,915 @@
+{
+  "frames": {
+    "geminada_lote_estreito_a0180_nx": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0200_nx": {
+      "frame": {
+        "x": 198,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0220_nx": {
+      "frame": {
+        "x": 396,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0240_nx": {
+      "frame": {
+        "x": 594,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0260_nx": {
+      "frame": {
+        "x": 792,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0300_nx": {
+      "frame": {
+        "x": 990,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0320_nx": {
+      "frame": {
+        "x": 1188,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0340_nx": {
+      "frame": {
+        "x": 1386,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0400_nx": {
+      "frame": {
+        "x": 0,
+        "y": 248,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0420_nx": {
+      "frame": {
+        "x": 198,
+        "y": 248,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0440_nx": {
+      "frame": {
+        "x": 396,
+        "y": 248,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0460_nx": {
+      "frame": {
+        "x": 594,
+        "y": 248,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0480_nx": {
+      "frame": {
+        "x": 792,
+        "y": 248,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0540_nx": {
+      "frame": {
+        "x": 990,
+        "y": 248,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0560_nx": {
+      "frame": {
+        "x": 1188,
+        "y": 248,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0580_nx": {
+      "frame": {
+        "x": 1386,
+        "y": 248,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0600_nx": {
+      "frame": {
+        "x": 0,
+        "y": 496,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a0940_nx": {
+      "frame": {
+        "x": 198,
+        "y": 496,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a1280_nx": {
+      "frame": {
+        "x": 396,
+        "y": 496,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a1300_nx": {
+      "frame": {
+        "x": 594,
+        "y": 496,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a1320_nx": {
+      "frame": {
+        "x": 792,
+        "y": 496,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a1340_nx": {
+      "frame": {
+        "x": 990,
+        "y": 496,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a1360_nx": {
+      "frame": {
+        "x": 1188,
+        "y": 496,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a1380_nx": {
+      "frame": {
+        "x": 1386,
+        "y": 496,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a1500_nx": {
+      "frame": {
+        "x": 0,
+        "y": 744,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a1520_nx": {
+      "frame": {
+        "x": 198,
+        "y": 744,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a2000_nx": {
+      "frame": {
+        "x": 396,
+        "y": 744,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a2020_nx": {
+      "frame": {
+        "x": 594,
+        "y": 744,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a2040_nx": {
+      "frame": {
+        "x": 792,
+        "y": 744,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a2060_nx": {
+      "frame": {
+        "x": 990,
+        "y": 744,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a2100_nx": {
+      "frame": {
+        "x": 1188,
+        "y": 744,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a2360_nx": {
+      "frame": {
+        "x": 1386,
+        "y": 744,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a2380_nx": {
+      "frame": {
+        "x": 0,
+        "y": 992,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a2400_nx": {
+      "frame": {
+        "x": 198,
+        "y": 992,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a2520_nx": {
+      "frame": {
+        "x": 396,
+        "y": 992,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3080_nx": {
+      "frame": {
+        "x": 594,
+        "y": 992,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3100_nx": {
+      "frame": {
+        "x": 792,
+        "y": 992,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3120_nx": {
+      "frame": {
+        "x": 990,
+        "y": 992,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3140_nx": {
+      "frame": {
+        "x": 1188,
+        "y": 992,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3160_nx": {
+      "frame": {
+        "x": 1386,
+        "y": 992,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3180_nx": {
+      "frame": {
+        "x": 0,
+        "y": 1240,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3200_nx": {
+      "frame": {
+        "x": 198,
+        "y": 1240,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3300_nx": {
+      "frame": {
+        "x": 396,
+        "y": 1240,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3320_nx": {
+      "frame": {
+        "x": 594,
+        "y": 1240,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    },
+    "geminada_lote_estreito_a3340_nx": {
+      "frame": {
+        "x": 792,
+        "y": 1240,
+        "w": 198,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 248
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas OSM residential sprite baker",
+    "version": "1.0",
+    "image": "architecture_geminada_lote_estreito_p00.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1584,
+      "h": 1488
+    },
+    "scale": "1"
+  }
+}

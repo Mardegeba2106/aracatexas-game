@@ -1,1 +1,1 @@
-{"cx":8,"cy":-5,"blocks":[],"lots":[],"roads":[{"id":181009893,"name":"Avenida Joaquim Pompeu de Toledo","highway":"secondary","width_m":12.0,"lines":[[[288.0,131.15],[277.564,128.0]]]}],"buildings":[],"trees":[],"labels":[]}
+{"cx":8,"cy":-5,"blocks":[],"lots":[],"roads":[{"id":"osm_way:181009893","name":"Avenida Joaquim Pompeu de Toledo","highway":"secondary","width_m":12.0,"lines":[[[288.0,131.233],[276.944,128.0]]]}],"buildings":[],"trees":[],"labels":[]}

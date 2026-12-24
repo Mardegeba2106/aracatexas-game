@@ -1,1 +1,1 @@
-{"cx":-6,"cy":-2,"blocks":[],"lots":[],"roads":[{"id":888773158,"name":"Rotatória Irineu Milani","highway":"secondary","width_m":12.0,"lines":[[[-187.528,64.0],[-192.0,60.848]]]}],"buildings":[],"trees":[],"labels":[]}
+{"cx":-6,"cy":-2,"blocks":[],"lots":[],"roads":[{"id":"osm_way:888773158","name":"RotatÃ³ria Irineu Milani","highway":"secondary","width_m":12.0,"lines":[[[-187.528,64.0],[-192.0,60.848]]]}],"buildings":[],"trees":[],"labels":[]}

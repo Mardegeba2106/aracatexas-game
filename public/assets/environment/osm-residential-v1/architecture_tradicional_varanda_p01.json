@@ -1,0 +1,175 @@
+{
+  "frames": {
+    "tradicional_varanda_a3220_nx": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 248,
+        "h": 288
+      }
+    },
+    "tradicional_varanda_a3240_nx": {
+      "frame": {
+        "x": 248,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 248,
+        "h": 288
+      }
+    },
+    "tradicional_varanda_a3260_nx": {
+      "frame": {
+        "x": 496,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 248,
+        "h": 288
+      }
+    },
+    "tradicional_varanda_a3280_nx": {
+      "frame": {
+        "x": 744,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 248,
+        "h": 288
+      }
+    },
+    "tradicional_varanda_a3300_nx": {
+      "frame": {
+        "x": 992,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 248,
+        "h": 288
+      }
+    },
+    "tradicional_varanda_a3320_nx": {
+      "frame": {
+        "x": 1240,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 248,
+        "h": 288
+      }
+    },
+    "tradicional_varanda_a3400_nx": {
+      "frame": {
+        "x": 1488,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 248,
+        "h": 288
+      }
+    },
+    "tradicional_varanda_a3500_nx": {
+      "frame": {
+        "x": 1736,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 248,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 248,
+        "h": 288
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas OSM residential sprite baker",
+    "version": "1.0",
+    "image": "architecture_tradicional_varanda_p01.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1984,
+      "h": 288
+    },
+    "scale": "1"
+  }
+}

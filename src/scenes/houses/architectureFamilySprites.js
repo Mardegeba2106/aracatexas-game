@@ -53,7 +53,9 @@ export function chooseArchitectureFamilySprite(spec, catalog) {
   return {
     id: frameName,
     modelId: spec.modelId,
-    atlasKey: "architecture-family-v1-" + spec.modelId,
+    atlasKey: typeof variant.atlas_key === "string" && variant.atlas_key.startsWith("architecture-family-v1-")
+      ? variant.atlas_key
+      : "architecture-family-v1-" + spec.modelId,
     frameName,
     origin: variant.origin,
     phaserScale: 1,

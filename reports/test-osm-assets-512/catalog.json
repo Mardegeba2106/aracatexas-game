@@ -1,0 +1,75 @@
+{
+  "format": "aracatexas-osm-residential-sprites-v1",
+  "source": "Blender 4.5.5 exact-angle renders, post-processed into Phaser atlases",
+  "sourceMapVersion": null,
+  "generatedAt": "2026-12-23T19:32:36.460Z",
+  "camera": {
+    "resolution": [
+      512,
+      512
+    ],
+    "samples": 4,
+    "ortho_scale_m": 24.0,
+    "game_pixels_per_metre": 16.0,
+    "vertical_compensation": 1.4142135623730951,
+    "angle_convention": "0 degrees = front facing South; model rotates around local/world Z"
+  },
+  "worldPixelScale": 0.75,
+  "pages": [
+    {
+      "key": "osm-residential-popular_varanda-p00",
+      "png": "assets/environment/osm-residential-v1/architecture_popular_varanda_p00.png",
+      "json": "assets/environment/osm-residential-v1/architecture_popular_varanda_p00.json",
+      "frame_count": 1,
+      "size": [
+        1440,
+        251
+      ]
+    }
+  ],
+  "families": {
+    "popular_varanda": {
+      "frames": {
+        "popular_varanda_a0180_nx": {
+          "frame": "popular_varanda_a0180_nx",
+          "frameName": "popular_varanda_a0180_nx",
+          "atlasKey": "osm-residential-popular_varanda-p00",
+          "origin": [
+            0.619471,
+            0.857941
+          ],
+          "phaserScale": 1.0,
+          "canvas_size": [
+            180,
+            251
+          ],
+          "angle_deg": 18.0,
+          "angle_tenths": 180,
+          "mirror_local_x": false
+        }
+      },
+      "pages": [
+        "osm-residential-popular_varanda-p00"
+      ],
+      "frame_count": 1
+    }
+  },
+  "buildings": {
+    "osm_way:1467122867:0": {
+      "modelId": "popular_varanda",
+      "frameName": "popular_varanda_a0180_nx",
+      "fitScale": 0.72,
+      "angleDeg": 18.0,
+      "mirrorLocalX": false,
+      "widthM": 6.3434634124469085,
+      "depthM": 8.868020292361507,
+      "areaM2": 42.9,
+      "buildingType": "yes"
+    }
+  },
+  "counts": {
+    "uniqueResidentialBuildings": 1,
+    "uniqueSpriteFrames": 1,
+    "atlasPages": 1
+  }
+}

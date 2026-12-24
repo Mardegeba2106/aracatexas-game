@@ -1,6 +1,6 @@
 # Piloto de casas residenciais do World Builder
 
-Data: 23/12/2026
+Data: 23/12/2026  
 Status: camada experimental implementada, opt-in e validada em cópia isolada do Game.
 
 ## Objetivo

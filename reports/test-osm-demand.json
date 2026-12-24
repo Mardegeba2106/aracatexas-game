@@ -1,0 +1,47 @@
+{
+  "format": "aracatexas-osm-residential-sprite-demand-v1",
+  "sourceMapVersion": null,
+  "generatedAt": "2026-12-23T19:32:36.460Z",
+  "camera": {
+    "resolution": 768,
+    "samples": 16,
+    "orthoScaleM": 24,
+    "pixelsPerMetre": 16
+  },
+  "totals": {
+    "sourceChunks": 55760,
+    "chunksWithBuildings": 4064,
+    "uniqueResidentialBuildings": 3762,
+    "uniqueSpriteRequests": 472,
+    "ignoredGeometry": 1
+  },
+  "buildingTypeCounts": {
+    "house": 2799,
+    "yes": 964
+  },
+  "requests": [
+    {
+      "modelId": "popular_varanda",
+      "frameName": "popular_varanda_a0180_nx",
+      "angleDeg": 18,
+      "angleTenths": 180,
+      "mirrorLocalX": false
+    }
+  ],
+  "buildings": {
+    "osm_way:1467122867:0": {
+      "id": "osm_way:1467122867",
+      "key": "osm_way:1467122867:0",
+      "modelId": "popular_varanda",
+      "frameName": "popular_varanda_a0180_nx",
+      "angleDeg": 18,
+      "angleTenths": 180,
+      "mirrorLocalX": false,
+      "fitScale": 0.72,
+      "widthM": 6.3434634124469085,
+      "depthM": 8.868020292361507,
+      "areaM2": 42.9,
+      "buildingType": "yes"
+    }
+  }
+}

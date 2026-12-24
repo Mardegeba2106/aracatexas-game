@@ -6,6 +6,7 @@ import WorldLODManager from "./WorldLODManager.js";
 import { ids as modIds, applyWallMods } from "./worldMods.js";
 import HouseRenderer from "./houses/HouseRenderer.js";
 import PropertyRenderer from "./houses/PropertyRenderer.js";
+import OSMResidentialRenderer from "./houses/OSMResidentialRenderer.js";
 import { getAssetMeta, getAssetOrigin, treeSpriteForSeed, overheadCutY, propCollisionShape } from "./environmentAssets.js";
 import { planStreetProps } from "./streetProps.js";
 import { DEPTH, ySortDepth } from "./depthLayers.js";
@@ -305,8 +306,12 @@ export default class WorldChunkManager {
     this.mapData = mapData;
     // Construções ficam temporariamente ocultas enquanto a arte residencial é refeita.
     // ?buildings=1 permite comparar a camada antiga sem alterar os dados do mapa.
-    this.showBuildings = typeof window !== "undefined" &&
-      new URLSearchParams(window.location.search).get("buildings") === "1";
+    const params = typeof window !== "undefined"
+      ? new URLSearchParams(window.location.search) : null;
+    // Nesta cópia OSM, os modelos 3D são o padrão. Só ativa a geração antiga
+    // explicitamente para comparação com ?legacyHomes=1.
+    this.osmResidentialModels = params?.get("legacyHomes") !== "1";
+    this.showBuildings = params?.get("buildings") === "1";
     this.chunkSize = mapData.chunkManifest.chunk_size_px || CHUNK_SIZE;
     this.marginChunks = 1;
     this.available = new Set(mapData.chunkManifest.chunks);
@@ -332,10 +337,12 @@ export default class WorldChunkManager {
     this.staticRenderCacheMaxTextureSize = 2048;
     this.staticRenderCacheMaxLayerBytes = 12 * 1024 * 1024;
     this.lodManager = new WorldLODManager();
-    // Modelo principal: casas procedurais e propriedades completas em todos os lotes elegiveis.
-    // Nao depende de flags na URL: o jogador sempre ve a versao atual do mundo.
+    // Renderização híbrida: construções OSM reais têm prioridade; os lotes sem
+    // uma construção mapeada continuam recebendo HouseSpec/HouseRenderer.
     this.houses = new HouseRenderer(this);
     this.properties = new PropertyRenderer(this, this.houses, "all");
+    this.osmResidentialRenderer = this.osmResidentialModels
+      ? new OSMResidentialRenderer(this) : null;
     this.visibleKeys = new Set();
     this.prefetchKeys = new Set();
     this.streamTick = 0;
@@ -1328,10 +1335,33 @@ export default class WorldChunkManager {
     };
   }
 
+  getStaticObjectLayerBounds(sources) {
+    const bounds = { minX: Infinity, minY: Infinity, maxX: -Infinity, maxY: -Infinity };
+    let found = false;
+    for (const source of sources) {
+      const b = source.getBounds?.();
+      if (!b || ![b.x, b.y, b.width, b.height].every(Number.isFinite)) continue;
+      bounds.minX = Math.min(bounds.minX, b.x);
+      bounds.minY = Math.min(bounds.minY, b.y);
+      bounds.maxX = Math.max(bounds.maxX, b.x + b.width);
+      bounds.maxY = Math.max(bounds.maxY, b.y + b.height);
+      found = true;
+    }
+    if (!found) return null;
+    return {
+      minX: Math.floor(bounds.minX) - 4,
+      minY: Math.floor(bounds.minY) - 4,
+      maxX: Math.ceil(bounds.maxX) + 4,
+      maxY: Math.ceil(bounds.maxY) + 4
+    };
+  }
+
   createStaticRoadLayerCache(chunk, group, sources) {
     const depth = sources[0]?.depth;
     if (!Number.isFinite(depth) || sources.some(source => source.depth !== depth)) return false;
-    const bounds = this.getStaticRoadLayerBounds(chunk, depth);
+    const bounds = group === "residential-buildings"
+      ? this.getStaticObjectLayerBounds(sources)
+      : this.getStaticRoadLayerBounds(chunk, depth);
     if (!bounds || !sources.length) return false;
 
     const x = bounds.minX;
@@ -1354,7 +1384,10 @@ export default class WorldChunkManager {
       texture.camera.setScroll(x, y);
       texture.camera.setZoom(1);
       texture.draw(sources);
-      this.addWorldObject(chunk, texture);
+      this.addWorldObject(
+        chunk, texture,
+        group === "residential-buildings" ? "houseBody" : undefined
+      );
 
       for (const source of sources) {
         source.__staticCacheHidden = true;
@@ -1427,7 +1460,7 @@ export default class WorldChunkManager {
       this.getChunkDistance(a, centerX, centerY) -
       this.getChunkDistance(b, centerX, centerY)
     );
-    const preferredGroups = ["road-rim", "road-asphalt", "road-curb"];
+    const preferredGroups = ["residential-buildings", "road-rim", "road-asphalt", "road-curb"];
 
     for (const group of preferredGroups) {
       for (const chunk of visibleChunks) {
@@ -1438,7 +1471,10 @@ export default class WorldChunkManager {
         if (skippedAt === this.staticRenderCacheEpoch) continue;
 
         const sources = (chunk.objects || []).filter(object =>
-          object?.scene && object.type === "Graphics" &&
+          object?.scene &&
+          (group === "residential-buildings"
+            ? object.type === "Image"
+            : object.type === "Graphics") &&
           object.__staticRenderCacheGroup === group &&
           !object.__staticCacheHidden && object.visible !== false
         );
@@ -2571,9 +2607,20 @@ export default class WorldChunkManager {
   }
 
   drawBuildings(chunk, record, rect) {
-    this.houses?.drawChunk(chunk, record);
-    this.properties?.drawChunk(chunk, record);
     chunk.buildingsRendered = false;
+    if (this.osmResidentialModels) {
+      // Prioriza a geometria real do OSM. Em seguida, HouseRenderer gera casas
+      // somente nos lotes que nao foram ocupados por uma construcao mapeada.
+      this.osmResidentialRenderer?.drawChunk(chunk, record, rect);
+      this.houses?.drawChunk(chunk, record);
+      this.properties?.drawChunk(chunk, record);
+    } else {
+      // ?legacyHomes=1 preserva o caminho antigo para comparacao A/B.
+      this.houses?.drawChunk(chunk, record);
+      this.properties?.drawChunk(chunk, record);
+    }
+    chunk.buildingsRendered = (chunk.osmResidentialCount || 0) +
+      (chunk.houseCount || 0) > 0;
     if (!this.showBuildings || !record.buildings.length) return;
     chunk.buildingsRendered = true;
     const g = this.addWorldObject(chunk, this.scene.add.graphics().setDepth(30));
@@ -2608,6 +2655,12 @@ export default class WorldChunkManager {
           "house", "residential", "detached", "semidetached_house",
           "terrace", "bungalow"
         ].includes(type) || /residential/.test(type);
+
+        // As residências OSM já foram desenhadas pelos sprites dos modelos 3D.
+        // Nunca deixa o renderer antigo colocar a textura de telhado por cima.
+        if (this.osmResidentialModels && (isHouse ||
+            (type === "yes" && !String(item.feature.name || "").trim() &&
+              Number(item.feature.area_m2 || 0) <= 220))) continue;
 
         if (isHouse) {
           // Retain a cheap footprint so LOD 3 can hide the complete property sprite

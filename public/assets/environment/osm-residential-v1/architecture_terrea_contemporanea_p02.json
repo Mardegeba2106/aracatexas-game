@@ -1,0 +1,195 @@
+{
+  "frames": {
+    "terrea_contemporanea_a3360_nx": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3380_nx": {
+      "frame": {
+        "x": 239,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3400_nx": {
+      "frame": {
+        "x": 478,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3420_nx": {
+      "frame": {
+        "x": 717,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3440_nx": {
+      "frame": {
+        "x": 956,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3460_nx": {
+      "frame": {
+        "x": 1195,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3480_nx": {
+      "frame": {
+        "x": 1434,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3540_nx": {
+      "frame": {
+        "x": 1673,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    },
+    "terrea_contemporanea_a3580_nx": {
+      "frame": {
+        "x": 0,
+        "y": 291,
+        "w": 239,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 291
+      }
+    }
+  },
+  "meta": {
+    "app": "Ara\u00e7atexas OSM residential sprite baker",
+    "version": "1.0",
+    "image": "architecture_terrea_contemporanea_p02.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1912,
+      "h": 582
+    },
+    "scale": "1"
+  }
+}
